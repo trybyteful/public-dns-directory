@@ -4,10 +4,37 @@
     "country_name": "Venezuela",
     "continent_code": "sa",
     "continent_name": "South America",
-    "generated_at": "2026-11-28T06:16:47Z",
-    "total_servers": 6
+    "generated_at": "2026-11-28T18:02:20Z",
+    "total_servers": 7
   },
   "resolvers": [
+    {
+      "ip": "138.122.4.226",
+      "version": 4,
+      "country_code": "ve",
+      "country": "Venezuela",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Lan-online C.A",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 81.82,
+        "30d": 85.39,
+        "90d": 82.45,
+        "1y": 90.05
+      }
+    },
     {
       "ip": "200.74.203.116",
       "version": 4,
@@ -25,13 +52,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 92.31,
-        "30d": 85.42,
-        "90d": 92.72,
+        "24h": 90.91,
+        "30d": 85.39,
+        "90d": 92.68,
         "1y": 97.38
       }
     },
@@ -51,14 +78,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 64.29,
-        "30d": 65.91,
-        "90d": 61.13,
+        "24h": 63.64,
+        "30d": 66.05,
+        "90d": 61.26,
         "1y": 61.24
       }
     },
@@ -78,30 +105,30 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 84.62,
-        "30d": 71.66,
-        "90d": 71.62,
-        "1y": 76.29
+        "24h": 90.91,
+        "30d": 71.81,
+        "90d": 71.63,
+        "1y": 76.3
       }
     },
     {
-      "ip": "138.122.6.5",
+      "ip": "201.249.140.166",
       "version": 4,
       "country_code": "ve",
       "country": "Venezuela",
       "continent_code": "sa",
       "continent": "South America",
-      "organization": "Lan-online C.A",
-      "domain": null,
+      "organization": "CANTV Servicios, Venezuela",
+      "domain": "201-249-140-166.chc-00.rai.cantv.net",
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
@@ -110,10 +137,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 46.15,
-        "30d": 77.82,
-        "90d": 72.65,
-        "1y": 77.32
+        "24h": 27.27,
+        "30d": 48.1,
+        "90d": 39.12,
+        "1y": 34.75
       }
     },
     {
@@ -139,7 +166,7 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.79,
-        "90d": 99.05,
+        "90d": 99.04,
         "1y": 99.19
       }
     },
@@ -160,14 +187,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 69.23,
-        "30d": 75.15,
-        "90d": 76.38,
-        "1y": 71.2
+        "24h": 63.64,
+        "30d": 75.26,
+        "90d": 76.46,
+        "1y": 71.21
       }
     }
   ]

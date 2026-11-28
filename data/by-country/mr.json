@@ -4,7 +4,7 @@
     "country_name": "Mauritania",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-11-28T06:16:47Z",
+    "generated_at": "2026-11-28T18:02:20Z",
     "total_servers": 2
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 92.86,
-        "30d": 97.95,
+        "24h": 90.91,
+        "30d": 97.94,
         "90d": 92.6,
-        "1y": 93.15
+        "1y": 93.16
       }
     },
     {
@@ -51,15 +51,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 55.22,
-        "90d": 82.73,
-        "1y": 72.39
+        "30d": 56.1,
+        "90d": 82.83,
+        "1y": 72.45
       }
     }
   ]
