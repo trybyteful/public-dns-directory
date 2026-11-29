@@ -4,8 +4,8 @@
     "country_name": "Mongolia",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-11-28T18:02:20Z",
-    "total_servers": 8
+    "generated_at": "2026-11-29T06:16:32Z",
+    "total_servers": 9
   },
   "resolvers": [
     {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.79,
-        "90d": 99.63,
-        "1y": 99.41
+        "90d": 99.62,
+        "1y": 99.42
       }
     },
     {
@@ -53,13 +53,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 88.89,
+        "30d": 98.77,
+        "90d": 96.57,
+        "1y": 95.56
+      }
+    },
+    {
+      "ip": "103.20.152.11",
+      "version": 4,
+      "country_code": "mn",
+      "country": "Mongolia",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "ISATCOM",
+      "domain": "mail.isatcom.mn",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.97,
-        "90d": 96.51,
-        "1y": 95.57
+        "24h": 44.44,
+        "30d": 58.35,
+        "90d": 65.06,
+        "1y": 87.31
       }
     },
     {
@@ -78,15 +105,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 90.91,
-        "30d": 93.2,
-        "90d": 95.01,
-        "1y": 92.33
+        "24h": 100.0,
+        "30d": 93.42,
+        "90d": 94.99,
+        "1y": 92.34
       }
     },
     {
@@ -138,9 +165,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.26,
-        "90d": 97.96,
-        "1y": 96.83
+        "30d": 95.27,
+        "90d": 97.95,
+        "1y": 96.84
       }
     },
     {
@@ -159,15 +186,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.33,
-        "90d": 94.09,
-        "1y": 92.02
+        "30d": 97.32,
+        "90d": 94.07,
+        "1y": 92.03
       }
     },
     {
@@ -186,9 +213,9 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
+        "ads": false,
+        "malware": false,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
@@ -219,9 +246,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 85.75,
-        "90d": 42.97,
-        "1y": 82.55
+        "30d": 86.62,
+        "90d": 42.68,
+        "1y": 82.56
       }
     }
   ]
