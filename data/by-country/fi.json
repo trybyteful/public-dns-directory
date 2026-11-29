@@ -4,8 +4,8 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-11-29T06:16:32Z",
-    "total_servers": 6
+    "generated_at": "2026-11-29T18:02:37Z",
+    "total_servers": 7
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.44,
-        "90d": 95.32,
-        "1y": 97.1
+        "30d": 94.46,
+        "90d": 95.3,
+        "1y": 97.11
       }
     },
     {
@@ -53,13 +53,40 @@
       "blocking": {
         "ads": false,
         "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 57.83,
+        "90d": 68.35,
+        "1y": 72.18
+      }
+    },
+    {
+      "ip": "84.249.85.95",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TeliaSonera Finland Oyj",
+      "domain": "dsl-tkubng12-54f955-95.dhcp.inet.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 88.89,
-        "30d": 56.71,
-        "90d": 68.29,
-        "1y": 72.15
+        "24h": 58.33,
+        "30d": 48.67,
+        "90d": 52.79,
+        "1y": 53.68
       }
     },
     {
@@ -78,15 +105,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 66.67,
-        "30d": 70.99,
-        "90d": 82.73,
-        "1y": 87.17
+        "30d": 71.25,
+        "90d": 82.68,
+        "1y": 87.15
       }
     },
     {
@@ -105,14 +132,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.88,
-        "90d": 98.79,
+        "30d": 95.89,
+        "90d": 98.78,
         "1y": 99.32
       }
     },
@@ -134,12 +161,12 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 88.89,
-        "30d": 77.98,
-        "90d": 82.19,
+        "24h": 91.67,
+        "30d": 78.23,
+        "90d": 82.18,
         "1y": 84.5
       }
     },
@@ -156,7 +183,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -165,8 +192,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 90.95,
-        "90d": 92.77,
+        "30d": 90.97,
+        "90d": 92.74,
         "1y": 92.92
       }
     }
