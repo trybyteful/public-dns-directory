@@ -4,8 +4,8 @@
     "country_name": "Saudi Arabia",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-11-30T06:25:35Z",
-    "total_servers": 6
+    "generated_at": "2026-11-30T18:02:47Z",
+    "total_servers": 5
   },
   "resolvers": [
     {
@@ -25,8 +25,8 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -52,41 +52,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.18,
+        "30d": 99.2,
         "90d": 98.99,
         "1y": 99.64
-      }
-    },
-    {
-      "ip": "87.101.204.72",
-      "version": 4,
-      "country_code": "sa",
-      "country": "Saudi Arabia",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Khalid Ali AlTurki and Sons Co",
-      "domain": "hrpms.alturkigroup.net",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 100.0,
-        "30d": 94.49,
-        "90d": 97.22,
-        "1y": 98.94
       }
     },
     {
@@ -133,14 +106,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.96,
+        "30d": 97.99,
         "90d": 97.98,
-        "1y": 64.76
+        "1y": 64.81
       }
     },
     {
@@ -159,13 +132,13 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 93.33,
-        "30d": 98.98,
+        "24h": 100.0,
+        "30d": 98.99,
         "90d": 99.16,
         "1y": 99.68
       }
