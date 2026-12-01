@@ -4,7 +4,7 @@
     "country_name": "El Salvador",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-01T06:24:33Z",
+    "generated_at": "2026-12-01T18:03:06Z",
     "total_servers": 3
   },
   "resolvers": [
@@ -20,19 +20,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 85.71,
-        "30d": 87.16,
-        "90d": 82.11,
-        "1y": 92.6
+        "24h": 89.83,
+        "30d": 87.93,
+        "90d": 82.36,
+        "1y": 92.62
       }
     },
     {
@@ -79,14 +79,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 87.7,
-        "90d": 81.08,
-        "1y": 73.86
+        "30d": 88.38,
+        "90d": 81.36,
+        "1y": 74.19
       }
     }
   ]

@@ -2,10 +2,37 @@
   "metadata": {
     "continent_code": "oc",
     "continent_name": "Oceania",
-    "generated_at": "2026-12-01T06:24:33Z",
+    "generated_at": "2026-12-01T18:03:06Z",
     "total_servers": 51
   },
   "resolvers": [
+    {
+      "ip": "103.99.26.110",
+      "version": 4,
+      "country_code": "tl",
+      "country": "Timor-Leste",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Gardamor, Lda",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 49.15,
+        "30d": 65.63,
+        "90d": 81.44,
+        "1y": 88.91
+      }
+    },
     {
       "ip": "103.83.33.13",
       "version": 4,
@@ -24,11 +51,11 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.95,
+        "30d": 97.1,
         "90d": 99.03,
         "1y": 99.23
       }
@@ -49,15 +76,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 90.48,
-        "30d": 73.18,
-        "90d": 65.24,
-        "1y": 73.44
+        "24h": 88.14,
+        "30d": 73.86,
+        "90d": 65.79,
+        "1y": 73.51
       }
     },
     {
@@ -76,42 +103,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 88.1,
-        "30d": 90.61,
-        "90d": 92.73,
-        "1y": 93.54
-      }
-    },
-    {
-      "ip": "203.86.200.253",
-      "version": 4,
-      "country_code": "nz",
-      "country": "New Zealand",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "Tasman Solutions Ltd",
-      "domain": "email.techsystems.net.nz",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 95.24,
-        "30d": 83.52,
-        "90d": 83.15,
-        "1y": 85.42
+        "24h": 93.22,
+        "30d": 90.68,
+        "90d": 92.69,
+        "1y": 93.53
       }
     },
     {
@@ -135,10 +135,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 89.85,
-        "90d": 81.03,
-        "1y": 81.65
+        "24h": 98.31,
+        "30d": 90.31,
+        "90d": 81.55,
+        "1y": 81.72
       }
     },
     {
@@ -159,13 +159,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 97.62,
-        "30d": 92.53,
-        "90d": 85.24,
-        "1y": 77.75
+        "24h": 96.61,
+        "30d": 92.87,
+        "90d": 85.51,
+        "1y": 77.83
       }
     },
     {
@@ -185,41 +185,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 64.29,
-        "30d": 69.35,
-        "90d": 65.08,
-        "1y": 68.42
-      }
-    },
-    {
-      "ip": "27.33.60.66",
-      "version": 4,
-      "country_code": "au",
-      "country": "Australia",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "TPG Internet Pty Ltd.",
-      "domain": "27-33-60-66.tpgi.com.au",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 83.72,
-        "30d": 79.54,
-        "90d": 50.58,
-        "1y": 56.92
+        "24h": 67.8,
+        "30d": 69.84,
+        "90d": 65.26,
+        "1y": 68.44
       }
     },
     {
@@ -244,7 +217,7 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.81,
+        "30d": 99.82,
         "90d": 99.96,
         "1y": 99.29
       }
@@ -271,7 +244,7 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.81,
+        "30d": 99.82,
         "90d": 99.96,
         "1y": 99.84
       }
@@ -289,18 +262,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.62,
+        "30d": 99.63,
         "90d": 99.92,
-        "1y": 96.17
+        "1y": 96.19
       }
     },
     {
@@ -325,9 +298,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 89.81,
-        "90d": 83.86,
-        "1y": 82.23
+        "30d": 90.37,
+        "90d": 84.39,
+        "1y": 82.32
       }
     },
     {
@@ -352,7 +325,7 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.81,
+        "30d": 99.82,
         "90d": 99.96,
         "1y": 99.79
       }
@@ -374,41 +347,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 73.81,
-        "30d": 83.91,
-        "90d": 79.18,
-        "1y": 54.97
-      }
-    },
-    {
-      "ip": "60.242.246.234",
-      "version": 4,
-      "country_code": "au",
-      "country": "Australia",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "TPG Internet Pty Ltd.",
-      "domain": "60-242-246-234.static.tpgi.com.au",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 85.71,
-        "30d": 86.97,
-        "90d": 85.16,
-        "1y": 86.56
+        "24h": 72.88,
+        "30d": 83.36,
+        "90d": 79.41,
+        "1y": 55.05
       }
     },
     {
@@ -459,37 +405,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 97.67,
-        "30d": 92.93,
-        "90d": 90.84,
-        "1y": 94.04
-      }
-    },
-    {
-      "ip": "20.92.135.165",
-      "version": 4,
-      "country_code": "au",
-      "country": "Australia",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "Microsoft Azure Cloud (australiaeast)",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 85.71,
-        "30d": 74.33,
-        "90d": 73.15,
-        "1y": 73.48
+        "24h": 96.61,
+        "30d": 93.24,
+        "90d": 91.08,
+        "1y": 94.05
       }
     },
     {
@@ -540,10 +459,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 97.13,
-        "90d": 97.07,
-        "1y": 97.82
+        "24h": 96.61,
+        "30d": 97.26,
+        "90d": 97.14,
+        "1y": 97.83
       }
     },
     {
@@ -558,19 +477,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
-        "validating": true
+        "aware": false,
+        "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 89.85,
-        "90d": 88.62,
-        "1y": 86.6
+        "24h": 93.33,
+        "30d": 90.13,
+        "90d": 88.75,
+        "1y": 86.61
       }
     },
     {
@@ -590,14 +509,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": true
+        "malware": true,
+        "adult": false
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 92.28,
-        "90d": 93.18,
-        "1y": 90.45
+        "24h": 93.22,
+        "30d": 92.46,
+        "90d": 93.19,
+        "1y": 90.44
       }
     },
     {
@@ -617,8 +536,8 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -640,18 +559,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 95.35,
-        "30d": 89.87,
-        "90d": 89.63,
-        "1y": 91.97
+        "24h": 91.53,
+        "30d": 90.13,
+        "90d": 89.75,
+        "1y": 91.96
       }
     },
     {
@@ -670,15 +589,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 91.0,
-        "90d": 89.88,
-        "1y": 91.73
+        "24h": 86.44,
+        "30d": 90.49,
+        "90d": 89.83,
+        "1y": 91.67
       }
     },
     {
@@ -709,6 +628,33 @@
       }
     },
     {
+      "ip": "120.88.120.137",
+      "version": 4,
+      "country_code": "au",
+      "country": "Australia",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Aussie Broadband",
+      "domain": "120-88-120-137.785878.bne.static.aussiebb.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 40.68,
+        "30d": 61.06,
+        "90d": 78.55,
+        "1y": 80.33
+      }
+    },
+    {
       "ip": "139.134.5.51",
       "version": 4,
       "country_code": "au",
@@ -726,7 +672,7 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -752,14 +698,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 65.27,
-        "90d": 56.12,
-        "1y": 77.03
+        "24h": 95.0,
+        "30d": 67.2,
+        "90d": 56.93,
+        "1y": 77.1
       }
     },
     {
@@ -784,36 +730,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.33,
-        "90d": 78.2,
-        "1y": 81.28
-      }
-    },
-    {
-      "ip": "210.8.28.194",
-      "version": 4,
-      "country_code": "au",
-      "country": "Australia",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "Vocus AAPT",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 92.86,
-        "30d": 93.49,
-        "90d": 91.26,
-        "1y": 92.77
+        "30d": 97.55,
+        "90d": 78.79,
+        "1y": 81.46
       }
     },
     {
@@ -856,18 +775,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.51,
-        "90d": 96.36,
-        "1y": 98.31
+        "30d": 97.62,
+        "90d": 96.47,
+        "1y": 98.32
       }
     },
     {
@@ -892,9 +811,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.32,
-        "90d": 81.28,
-        "1y": 56.43
+        "30d": 99.36,
+        "90d": 82.32,
+        "1y": 57.18
       }
     },
     {
@@ -920,7 +839,7 @@
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
-        "90d": 99.87,
+        "90d": 99.88,
         "1y": 99.8
       }
     },
@@ -941,7 +860,7 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -973,8 +892,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.21,
-        "90d": 98.91,
+        "30d": 95.43,
+        "90d": 98.92,
         "1y": 99.58
       }
     },
@@ -995,7 +914,7 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -1023,13 +942,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 97.67,
-        "30d": 92.93,
-        "90d": 90.18,
-        "1y": 89.69
+        "24h": 96.61,
+        "30d": 93.24,
+        "90d": 90.22,
+        "1y": 89.7
+      }
+    },
+    {
+      "ip": "144.137.210.182",
+      "version": 4,
+      "country_code": "au",
+      "country": "Australia",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Telstra Internet",
+      "domain": "cpe-144-137-210-182.static.nsw.asp.telstra.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 69.49,
+        "30d": 68.92,
+        "90d": 61.56,
+        "1y": 60.23
       }
     },
     {
@@ -1054,9 +1000,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.02,
-        "90d": 92.6,
-        "1y": 83.01
+        "30d": 95.25,
+        "90d": 92.82,
+        "1y": 83.09
       }
     },
     {
@@ -1076,14 +1022,41 @@
       },
       "blocking": {
         "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 98.31,
+        "30d": 95.43,
+        "90d": 92.7,
+        "1y": 96.07
+      }
+    },
+    {
+      "ip": "180.150.105.246",
+      "version": 4,
+      "country_code": "au",
+      "country": "Australia",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Aussie Broadband",
+      "domain": "180-150-105-246.b49669.bne.static.aussiebb.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 97.62,
-        "30d": 95.21,
-        "90d": 92.56,
-        "1y": 96.06
+        "24h": 83.05,
+        "30d": 81.72,
+        "90d": 79.0,
+        "1y": 82.77
       }
     },
     {
@@ -1099,7 +1072,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
@@ -1108,9 +1081,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.62,
+        "30d": 99.63,
         "90d": 99.92,
-        "1y": 96.24
+        "1y": 96.25
       }
     },
     {
@@ -1161,10 +1134,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 95.24,
-        "30d": 80.08,
-        "90d": 74.58,
-        "1y": 89.61
+        "24h": 98.31,
+        "30d": 81.54,
+        "90d": 74.84,
+        "1y": 89.65
       }
     },
     {
@@ -1222,6 +1195,33 @@
       }
     },
     {
+      "ip": "58.162.206.206",
+      "version": 4,
+      "country_code": "au",
+      "country": "Australia",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Telstra Corporation",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 76.27,
+        "30d": 78.79,
+        "90d": 85.1,
+        "1y": 93.74
+      }
+    },
+    {
       "ip": "1.0.0.3",
       "version": 4,
       "country_code": "au",
@@ -1249,33 +1249,6 @@
       }
     },
     {
-      "ip": "220.245.192.186",
-      "version": 4,
-      "country_code": "au",
-      "country": "Australia",
-      "continent_code": "oc",
-      "continent": "Oceania",
-      "organization": "TPG Internet Pty Ltd.",
-      "domain": "220-245-192-186.tpgi.com.au",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 97.62,
-        "30d": 84.87,
-        "90d": 77.38,
-        "1y": 57.99
-      }
-    },
-    {
       "ip": "123.243.55.86",
       "version": 4,
       "country_code": "au",
@@ -1288,7 +1261,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -1296,10 +1269,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 90.48,
-        "30d": 95.02,
-        "90d": 95.53,
-        "1y": 97.94
+        "24h": 98.31,
+        "30d": 95.43,
+        "90d": 95.68,
+        "1y": 97.95
       }
     },
     {
@@ -1351,9 +1324,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.81,
-        "90d": 69.66,
-        "1y": 88.6
+        "30d": 98.0,
+        "90d": 70.1,
+        "1y": 88.66
       }
     },
     {
@@ -1377,10 +1350,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 85.06,
-        "90d": 76.38,
-        "1y": 88.85
+        "24h": 91.53,
+        "30d": 84.72,
+        "90d": 76.7,
+        "1y": 88.83
+      }
+    },
+    {
+      "ip": "203.147.94.71",
+      "version": 4,
+      "country_code": "au",
+      "country": "Australia",
+      "continent_code": "oc",
+      "continent": "Oceania",
+      "organization": "Mobilizer Pty Ltd",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 66.67,
+        "30d": 53.63,
+        "90d": 55.28,
+        "1y": 56.72
       }
     }
   ]
