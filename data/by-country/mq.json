@@ -4,8 +4,8 @@
     "country_name": "Martinique",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-11-30T06:25:35Z",
-    "total_servers": 1
+    "generated_at": "2026-12-01T06:24:33Z",
+    "total_servers": 2
   },
   "resolvers": [
     {
@@ -15,7 +15,7 @@
       "country": "Martinique",
       "continent_code": "na",
       "continent": "North America",
-      "organization": "IDOM-TECH",
+      "organization": "Idom Technologies SAS",
       "domain": "94-124-152-158.ip.idom.fr",
       "trusted": false,
       "anycast": false,
@@ -26,13 +26,40 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 80.0,
-        "30d": 59.3,
-        "90d": 70.53,
-        "1y": 73.49
+        "24h": 71.43,
+        "30d": 59.83,
+        "90d": 70.58,
+        "1y": 73.47
+      }
+    },
+    {
+      "ip": "81.248.1.164",
+      "version": 4,
+      "country_code": "mq",
+      "country": "Martinique",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "Orange S.A.",
+      "domain": "llamentin-656-1-42-164.w81-248.abo.wanadoo.fr",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 28.57,
+        "30d": 21.09,
+        "90d": 11.88,
+        "1y": 12.0
       }
     }
   ]
