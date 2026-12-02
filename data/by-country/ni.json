@@ -4,10 +4,37 @@
     "country_name": "Nicaragua",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-01T18:03:06Z",
-    "total_servers": 1
+    "generated_at": "2026-12-02T06:23:29Z",
+    "total_servers": 2
   },
   "resolvers": [
+    {
+      "ip": "45.170.224.187",
+      "version": 4,
+      "country_code": "ni",
+      "country": "Nicaragua",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "EMPRESA NACIONAL DE TRANSMISIÓN ELÉCTRICA",
+      "domain": "dns1.energias-renovables.gob.ni",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 31.15,
+        "30d": 69.51,
+        "90d": 43.96,
+        "1y": 76.73
+      }
+    },
     {
       "ip": "190.124.39.34",
       "version": 4,
@@ -24,15 +51,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 93.22,
-        "30d": 85.01,
-        "90d": 87.82,
-        "1y": 86.48
+        "24h": 72.13,
+        "30d": 83.36,
+        "90d": 87.32,
+        "1y": 86.35
       }
     }
   ]

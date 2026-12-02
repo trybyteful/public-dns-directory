@@ -4,8 +4,8 @@
     "country_name": "Zimbabwe",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-01T18:03:06Z",
-    "total_servers": 4
+    "generated_at": "2026-12-02T06:23:29Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -20,7 +20,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
@@ -29,10 +29,37 @@
         "adult": true
       },
       "uptime": {
-        "24h": 77.97,
-        "30d": 60.47,
-        "90d": 43.22,
-        "1y": 63.56
+        "24h": 85.25,
+        "30d": 61.72,
+        "90d": 43.9,
+        "1y": 63.63
+      }
+    },
+    {
+      "ip": "196.27.106.21",
+      "version": 4,
+      "country_code": "zw",
+      "country": "Zimbabwe",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Zimbabwe Online",
+      "domain": "521243.customer.zol.co.zw",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 51.67,
+        "30d": 64.07,
+        "90d": 67.75,
+        "1y": 80.19
       }
     },
     {
@@ -52,68 +79,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 100.0,
-        "30d": 93.78,
-        "90d": 89.38,
-        "1y": 86.45
-      }
-    },
-    {
-      "ip": "41.173.23.150",
-      "version": 4,
-      "country_code": "zw",
-      "country": "Zimbabwe",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Liquid Telecommunications Operations Limited",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 59.32,
-        "30d": 49.32,
-        "90d": 44.26,
-        "1y": 44.99
-      }
-    },
-    {
-      "ip": "41.174.182.214",
-      "version": 4,
-      "country_code": "zw",
-      "country": "Zimbabwe",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Liquid Telecommunications Operations Limited",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 69.49,
-        "30d": 68.19,
-        "90d": 66.9,
-        "1y": 67.37
+        "24h": 100.0,
+        "30d": 94.07,
+        "90d": 89.46,
+        "1y": 86.53
       }
     }
   ]

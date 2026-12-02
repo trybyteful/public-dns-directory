@@ -4,10 +4,37 @@
     "country_name": "Honduras",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-01T18:03:06Z",
-    "total_servers": 3
+    "generated_at": "2026-12-02T06:23:29Z",
+    "total_servers": 5
   },
   "resolvers": [
+    {
+      "ip": "190.124.166.45",
+      "version": 4,
+      "country_code": "hn",
+      "country": "Honduras",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "REYTEL",
+      "domain": "block166-static45.reytelhn.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 72.13,
+        "30d": 74.69,
+        "90d": 78.57,
+        "1y": 77.28
+      }
+    },
     {
       "ip": "190.11.225.2",
       "version": 4,
@@ -26,13 +53,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.72,
-        "90d": 95.98,
-        "1y": 92.69
+        "24h": 96.72,
+        "30d": 98.43,
+        "90d": 95.92,
+        "1y": 92.7
+      }
+    },
+    {
+      "ip": "190.92.7.76",
+      "version": 4,
+      "country_code": "hn",
+      "country": "Honduras",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "UNIPOLE",
+      "domain": "maicabe.tecnocolor.hn",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.07,
+        "30d": 33.33,
+        "90d": 17.0,
+        "1y": 21.09
       }
     },
     {
@@ -56,9 +110,9 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.33,
-        "30d": 90.86,
-        "90d": 82.98,
+        "24h": 96.72,
+        "30d": 90.94,
+        "90d": 83.15,
         "1y": 93.71
       }
     },
@@ -79,14 +133,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 59.32,
-        "30d": 73.13,
-        "90d": 65.0,
-        "1y": 67.25
+        "24h": 70.49,
+        "30d": 72.47,
+        "90d": 65.04,
+        "1y": 67.24
       }
     }
   ]
