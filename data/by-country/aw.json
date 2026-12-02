@@ -4,7 +4,7 @@
     "country_name": "Aruba",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-02T06:23:29Z",
+    "generated_at": "2026-12-02T18:03:11Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 80.33,
-        "30d": 75.44,
-        "90d": 79.56,
-        "1y": 75.57
+        "24h": 77.05,
+        "30d": 75.25,
+        "90d": 79.37,
+        "1y": 75.54
       }
     }
   ]
