@@ -4,7 +4,7 @@
     "country_name": "U.S. Virgin Islands",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-02T18:03:11Z",
+    "generated_at": "2026-12-03T06:23:33Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 40.98,
-        "30d": 72.29,
-        "90d": 67.07,
-        "1y": 66.7
+        "24h": 64.52,
+        "30d": 72.48,
+        "90d": 67.15,
+        "1y": 66.74
       }
     }
   ]

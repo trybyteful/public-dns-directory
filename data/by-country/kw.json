@@ -4,7 +4,7 @@
     "country_name": "Kuwait",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-02T18:03:11Z",
+    "generated_at": "2026-12-03T06:23:33Z",
     "total_servers": 3
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 96.72,
-        "30d": 98.16,
-        "90d": 97.13,
-        "1y": 97.46
+        "24h": 98.39,
+        "30d": 98.24,
+        "90d": 97.2,
+        "1y": 97.47
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 40.98,
-        "30d": 40.0,
-        "90d": 29.4,
-        "1y": 35.19
+        "24h": 41.94,
+        "30d": 39.9,
+        "90d": 29.56,
+        "1y": 35.22
       }
     },
     {
@@ -83,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.36,
-        "30d": 98.7,
-        "90d": 97.2,
-        "1y": 91.76
+        "24h": 100.0,
+        "30d": 99.12,
+        "90d": 97.26,
+        "1y": 91.83
       }
     }
   ]
