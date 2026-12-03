@@ -4,8 +4,8 @@
     "country_name": "Maldives",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-03T06:23:33Z",
-    "total_servers": 1
+    "generated_at": "2026-12-03T18:03:14Z",
+    "total_servers": 2
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 73.85,
+        "30d": 65.78,
+        "90d": 66.55,
+        "1y": 64.59
+      }
+    },
+    {
+      "ip": "216.183.210.171",
+      "version": 4,
+      "country_code": "mv",
+      "country": "Maldives",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Ooredoo Maldives Plc",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 66.13,
-        "30d": 65.31,
-        "90d": 66.43,
-        "1y": 64.55
+        "24h": 62.5,
+        "30d": 28.17,
+        "90d": 16.25,
+        "1y": 20.02
       }
     }
   ]

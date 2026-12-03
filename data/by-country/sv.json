@@ -4,7 +4,7 @@
     "country_name": "El Salvador",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-03T06:23:33Z",
+    "generated_at": "2026-12-03T18:03:14Z",
     "total_servers": 3
   },
   "resolvers": [
@@ -16,7 +16,7 @@
       "continent_code": "na",
       "continent": "North America",
       "organization": "SVNet",
-      "domain": "distributions.telecam.net",
+      "domain": "ns.symtek.com.sv",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -24,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
+        "ads": true,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 93.55,
-        "30d": 88.48,
-        "90d": 82.57,
-        "1y": 92.59
+        "24h": 96.92,
+        "30d": 88.99,
+        "90d": 82.96,
+        "1y": 92.6
       }
     },
     {
@@ -51,8 +51,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -83,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 96.77,
-        "30d": 89.33,
-        "90d": 81.65,
-        "1y": 75.0
+        "24h": 96.92,
+        "30d": 90.05,
+        "90d": 81.85,
+        "1y": 75.33
       }
     }
   ]
