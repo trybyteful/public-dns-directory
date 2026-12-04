@@ -4,37 +4,10 @@
     "country_name": "Cambodia",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-04T06:18:02Z",
-    "total_servers": 4
+    "generated_at": "2026-12-04T18:02:34Z",
+    "total_servers": 3
   },
   "resolvers": [
-    {
-      "ip": "103.242.58.167",
-      "version": 4,
-      "country_code": "kh",
-      "country": "Cambodia",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "SOUTH EAST ASIA TELECOM (Cambodia) Co., LTD",
-      "domain": "SEATEL-CACHE-1",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 88.57,
-        "30d": 86.44,
-        "90d": 85.31,
-        "1y": 64.66
-      }
-    },
     {
       "ip": "36.37.181.118",
       "version": 4,
@@ -51,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 57.14,
-        "30d": 65.01,
-        "90d": 59.44,
-        "1y": 56.03
+        "24h": 63.77,
+        "30d": 65.59,
+        "90d": 59.86,
+        "1y": 56.14
       }
     },
     {
@@ -79,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 30.0,
-        "30d": 43.45,
-        "90d": 30.91,
-        "1y": 38.11
+        "24h": 55.07,
+        "30d": 45.95,
+        "90d": 31.77,
+        "1y": 38.33
       }
     },
     {
@@ -106,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 94.29,
-        "30d": 80.0,
-        "90d": 75.27,
-        "1y": 60.94
+        "24h": 89.86,
+        "30d": 80.29,
+        "90d": 75.81,
+        "1y": 61.06
       }
     }
   ]
