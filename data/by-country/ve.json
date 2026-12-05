@@ -4,10 +4,37 @@
     "country_name": "Venezuela",
     "continent_code": "sa",
     "continent_name": "South America",
-    "generated_at": "2026-12-05T06:16:20Z",
-    "total_servers": 6
+    "generated_at": "2026-12-05T18:02:46Z",
+    "total_servers": 7
   },
   "resolvers": [
+    {
+      "ip": "138.122.4.226",
+      "version": 4,
+      "country_code": "ve",
+      "country": "Venezuela",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Lan-online C.A",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 86.15,
+        "30d": 85.16,
+        "90d": 81.96,
+        "1y": 89.84
+      }
+    },
     {
       "ip": "200.74.203.116",
       "version": 4,
@@ -25,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 70.15,
-        "30d": 85.85,
-        "90d": 91.63,
-        "1y": 97.01
+        "24h": 100.0,
+        "30d": 86.33,
+        "90d": 91.69,
+        "1y": 97.03
       }
     },
     {
@@ -56,37 +83,37 @@
         "adult": true
       },
       "uptime": {
-        "24h": 59.7,
+        "24h": 55.38,
         "30d": 62.94,
-        "90d": 61.6,
-        "1y": 61.17
+        "90d": 61.72,
+        "1y": 61.19
       }
     },
     {
-      "ip": "201.249.140.166",
+      "ip": "190.202.135.58",
       "version": 4,
       "country_code": "ve",
       "country": "Venezuela",
       "continent_code": "sa",
       "continent": "South America",
       "organization": "CANTV Servicios, Venezuela",
-      "domain": "201-249-140-166.chc-00.rai.cantv.net",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
-        "validating": false
+        "aware": false,
+        "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 73.13,
-        "30d": 58.32,
-        "90d": 43.46,
-        "1y": 36.1
+        "24h": 67.69,
+        "30d": 65.62,
+        "90d": 69.23,
+        "1y": 75.53
       }
     },
     {
@@ -107,13 +134,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 55.22,
-        "30d": 65.9,
-        "90d": 68.92,
-        "1y": 75.45
+        "24h": 63.08,
+        "30d": 66.32,
+        "90d": 68.94,
+        "1y": 75.47
       }
     },
     {
@@ -132,7 +159,7 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
@@ -164,10 +191,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 74.63,
-        "30d": 74.29,
-        "90d": 76.46,
-        "1y": 71.29
+        "24h": 75.38,
+        "30d": 74.35,
+        "90d": 76.43,
+        "1y": 71.31
       }
     }
   ]

@@ -4,8 +4,8 @@
     "country_name": "Iran",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-05T06:16:20Z",
-    "total_servers": 7
+    "generated_at": "2026-12-05T18:02:46Z",
+    "total_servers": 8
   },
   "resolvers": [
     {
@@ -21,17 +21,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.46,
-        "90d": 99.76,
+        "30d": 99.48,
+        "90d": 99.77,
         "1y": 99.71
       }
     },
@@ -51,15 +51,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.19,
+        "30d": 99.22,
         "90d": 99.65,
         "1y": 99.06
+      }
+    },
+    {
+      "ip": "2.189.44.44",
+      "version": 4,
+      "country_code": "ir",
+      "country": "Iran",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Iran Information Technology Company PJSC",
+      "domain": "anycast.ticdns.ir",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 55.38,
+        "30d": 65.15,
+        "90d": 88.8,
+        "1y": 94.18
       }
     },
     {
@@ -79,14 +106,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.3,
-        "90d": 93.06,
-        "1y": 75.0
+        "30d": 97.4,
+        "90d": 93.19,
+        "1y": 75.13
       }
     },
     {
@@ -102,17 +129,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.38,
-        "90d": 99.37,
+        "30d": 98.44,
+        "90d": 99.38,
         "1y": 99.5
       }
     },
@@ -134,7 +161,7 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
@@ -161,13 +188,13 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 96.72,
-        "90d": 96.72,
-        "1y": 96.72
+        "24h": 98.46,
+        "30d": 96.73,
+        "90d": 96.73,
+        "1y": 96.73
       }
     },
     {
@@ -183,11 +210,11 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
