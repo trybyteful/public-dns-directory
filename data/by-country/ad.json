@@ -4,8 +4,8 @@
     "country_name": "Andorra",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-06T06:16:13Z",
-    "total_servers": 3
+    "generated_at": "2026-12-06T18:02:36Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 76.56,
+        "30d": 77.76,
+        "90d": 81.17,
+        "1y": 79.34
+      }
+    },
+    {
+      "ip": "109.111.112.58",
+      "version": 4,
+      "country_code": "ad",
+      "country": "Andorra",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "ANDORRA TELECOM, S.A.U",
+      "domain": "static-109.111.112.58.andorpac.ad",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 76.92,
-        "30d": 78.02,
-        "90d": 81.37,
-        "1y": 79.37
+        "24h": 59.38,
+        "30d": 44.31,
+        "90d": 41.81,
+        "1y": 44.48
       }
     },
     {
@@ -48,18 +75,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 61.54,
-        "30d": 71.36,
-        "90d": 83.69,
-        "1y": 85.67
+        "24h": 50.0,
+        "30d": 70.63,
+        "90d": 83.17,
+        "1y": 85.52
       }
     },
     {
@@ -84,9 +111,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.23,
-        "90d": 95.91,
-        "1y": 94.96
+        "30d": 95.54,
+        "90d": 95.94,
+        "1y": 94.98
       }
     }
   ]
