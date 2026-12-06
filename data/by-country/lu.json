@@ -4,8 +4,8 @@
     "country_name": "Luxembourg",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-05T18:02:46Z",
-    "total_servers": 3
+    "generated_at": "2026-12-06T06:16:13Z",
+    "total_servers": 2
   },
   "resolvers": [
     {
@@ -36,33 +36,6 @@
       }
     },
     {
-      "ip": "92.223.105.162",
-      "version": 4,
-      "country_code": "lu",
-      "country": "Luxembourg",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "GCL",
-      "domain": "lux.1c1g",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 84.62,
-        "30d": 91.55,
-        "90d": 92.35,
-        "1y": 92.56
-      }
-    },
-    {
       "ip": "95.85.95.85",
       "version": 4,
       "country_code": "lu",
@@ -78,8 +51,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
