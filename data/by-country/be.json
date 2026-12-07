@@ -4,37 +4,10 @@
     "country_name": "Belgium",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-06T18:02:36Z",
-    "total_servers": 3
+    "generated_at": "2026-12-07T06:25:14Z",
+    "total_servers": 2
   },
   "resolvers": [
-    {
-      "ip": "84.199.93.50",
-      "version": 4,
-      "country_code": "be",
-      "country": "Belgium",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Carestel",
-      "domain": "d54c75d32.static.telenet.be",
-      "trusted": true,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 71.88,
-        "30d": 56.94,
-        "90d": 84.93,
-        "1y": 94.41
-      }
-    },
     {
       "ip": "81.246.99.1",
       "version": 4,
@@ -51,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.6,
-        "90d": 93.97,
-        "1y": 97.13
+        "30d": 96.71,
+        "90d": 94.01,
+        "1y": 97.14
       }
     },
     {
@@ -79,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 85.92,
-        "90d": 87.03,
-        "1y": 92.75
+        "24h": 96.92,
+        "30d": 86.28,
+        "90d": 87.14,
+        "1y": 92.77
       }
     }
   ]

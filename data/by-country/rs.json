@@ -4,8 +4,8 @@
     "country_name": "Serbia",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-06T18:02:36Z",
-    "total_servers": 60
+    "generated_at": "2026-12-07T06:25:14Z",
+    "total_servers": 50
   },
   "resolvers": [
     {
@@ -21,45 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 46.88,
-        "30d": 62.33,
-        "90d": 64.51,
-        "1y": 65.86
-      }
-    },
-    {
-      "ip": "93.86.255.186",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TELEKOM-SRBIJA",
-      "domain": "93-86-255-186.static.isp.telekom.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
         "validating": true
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 37.5,
-        "30d": 62.09,
-        "90d": 75.48,
-        "1y": 80.01
+        "24h": 64.62,
+        "30d": 62.49,
+        "90d": 64.6,
+        "1y": 65.87
       }
     },
     {
@@ -75,7 +48,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -84,9 +57,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.28,
-        "90d": 98.28,
-        "1y": 98.28
+        "30d": 98.37,
+        "90d": 98.37,
+        "1y": 98.37
       }
     },
     {
@@ -111,9 +84,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.48,
-        "90d": 97.62,
-        "1y": 96.99
+        "30d": 96.6,
+        "90d": 97.64,
+        "1y": 97.0
       }
     },
     {
@@ -137,37 +110,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 64.62,
-        "30d": 67.11,
-        "90d": 62.53,
-        "1y": 58.97
-      }
-    },
-    {
-      "ip": "89.216.62.4",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Serbia BroadBand-Srpske Kablovske mreze d.o.o.",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 23.44,
-        "30d": 22.93,
-        "90d": 20.4,
-        "1y": 15.84
+        "24h": 66.15,
+        "30d": 66.71,
+        "90d": 62.39,
+        "1y": 58.96
       }
     },
     {
@@ -188,13 +134,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 47.69,
-        "30d": 56.02,
-        "90d": 49.08,
-        "1y": 45.46
+        "24h": 76.92,
+        "30d": 57.54,
+        "90d": 49.72,
+        "1y": 45.66
       }
     },
     {
@@ -213,69 +159,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 56.25,
-        "30d": 48.55,
-        "90d": 38.81,
-        "1y": 32.85
-      }
-    },
-    {
-      "ip": "85.222.191.244",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Sat-Trakt D.O.O",
-      "domain": "244-191.222.85.dynamic.stcable.net",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 50.77,
-        "30d": 36.89,
-        "90d": 30.88,
-        "1y": 18.23
-      }
-    },
-    {
-      "ip": "46.40.0.5",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "SAT-TRAKT Telecommunications",
-      "domain": "5-0-40-46.cpe.sattrakt.net",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 76.92,
-        "30d": 79.13,
-        "90d": 76.52,
-        "1y": 75.81
+        "24h": 66.15,
+        "30d": 49.33,
+        "90d": 39.42,
+        "1y": 33.02
       }
     },
     {
@@ -294,42 +186,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 95.31,
-        "30d": 89.19,
-        "90d": 95.12,
-        "1y": 97.48
-      }
-    },
-    {
-      "ip": "89.216.118.100",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Serbia Broadband",
-      "domain": "cable-89-216-118-100.static.sbb.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
         "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 51.56,
-        "30d": 49.7,
-        "90d": 45.73,
-        "1y": 43.24
+        "24h": 100.0,
+        "30d": 89.57,
+        "90d": 95.16,
+        "1y": 97.49
       }
     },
     {
@@ -353,10 +218,64 @@
         "adult": false
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 93.45,
-        "90d": 89.43,
+        "24h": 87.69,
+        "30d": 93.32,
+        "90d": 89.44,
         "1y": 90.66
+      }
+    },
+    {
+      "ip": "89.216.25.76",
+      "version": 4,
+      "country_code": "rs",
+      "country": "Serbia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Serbia Broadband",
+      "domain": "cable-89-216-25-76.static.sbb.rs",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 24.62,
+        "30d": 36.09,
+        "90d": 30.37,
+        "1y": 29.76
+      }
+    },
+    {
+      "ip": "178.220.230.54",
+      "version": 4,
+      "country_code": "rs",
+      "country": "Serbia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Merkur Games",
+      "domain": "178-220-230-54.static.isp.telekom.rs",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.92,
+        "30d": 59.09,
+        "90d": 61.97,
+        "1y": 59.3
       }
     },
     {
@@ -377,13 +296,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 71.88,
-        "30d": 77.4,
-        "90d": 77.98,
-        "1y": 77.9
+        "24h": 72.31,
+        "30d": 77.37,
+        "90d": 77.9,
+        "1y": 77.91
       }
     },
     {
@@ -402,15 +321,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 58.46,
-        "30d": 54.61,
-        "90d": 56.99,
-        "1y": 52.69
+        "24h": 67.69,
+        "30d": 54.98,
+        "90d": 57.01,
+        "1y": 52.74
       }
     },
     {
@@ -434,10 +353,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 95.31,
-        "30d": 86.53,
-        "90d": 93.04,
-        "1y": 92.87
+        "24h": 98.46,
+        "30d": 86.99,
+        "90d": 93.18,
+        "1y": 92.9
       }
     },
     {
@@ -457,14 +376,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 95.31,
-        "30d": 92.48,
-        "90d": 92.24,
-        "1y": 78.7
+        "24h": 95.38,
+        "30d": 92.61,
+        "90d": 92.26,
+        "1y": 78.81
       }
     },
     {
@@ -484,14 +403,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.51,
-        "90d": 92.96,
-        "1y": 97.83
+        "30d": 99.53,
+        "90d": 93.04,
+        "1y": 97.84
       }
     },
     {
@@ -512,13 +431,13 @@
       "blocking": {
         "ads": true,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.79,
-        "90d": 98.92,
-        "1y": 79.77
+        "30d": 98.83,
+        "90d": 98.93,
+        "1y": 79.85
       }
     },
     {
@@ -542,10 +461,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 56.92,
-        "30d": 66.14,
+        "24h": 76.92,
+        "30d": 66.35,
         "90d": 69.25,
-        "1y": 70.51
+        "1y": 70.53
       }
     },
     {
@@ -570,9 +489,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.39,
-        "90d": 98.92,
-        "1y": 97.37
+        "30d": 99.41,
+        "90d": 99.05,
+        "1y": 97.38
       }
     },
     {
@@ -596,10 +515,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.44,
-        "30d": 99.39,
-        "90d": 93.9,
-        "1y": 62.61
+        "24h": 96.92,
+        "30d": 99.3,
+        "90d": 93.99,
+        "1y": 62.94
       }
     },
     {
@@ -623,37 +542,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 30.77,
-        "30d": 35.5,
-        "90d": 31.67,
-        "1y": 29.21
-      }
-    },
-    {
-      "ip": "82.117.212.246",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "SBB Zona Wifi",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 46.88,
-        "30d": 58.49,
-        "90d": 57.15,
-        "1y": 56.79
+        "24h": 27.69,
+        "30d": 35.0,
+        "90d": 31.63,
+        "1y": 29.19
       }
     },
     {
@@ -672,15 +564,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 57.81,
-        "30d": 58.08,
-        "90d": 71.75,
-        "1y": 77.5
+        "24h": 53.85,
+        "30d": 57.68,
+        "90d": 71.38,
+        "1y": 77.39
       }
     },
     {
@@ -704,10 +596,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.44,
-        "30d": 99.39,
-        "90d": 93.9,
-        "1y": 62.61
+        "24h": 96.92,
+        "30d": 99.3,
+        "90d": 93.99,
+        "1y": 62.94
       }
     },
     {
@@ -728,40 +620,40 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 75.0,
-        "30d": 58.41,
-        "90d": 63.55,
-        "1y": 67.47
+        "24h": 69.23,
+        "30d": 58.74,
+        "90d": 63.43,
+        "1y": 67.45
       }
     },
     {
-      "ip": "93.86.62.127",
+      "ip": "93.87.43.226",
       "version": 4,
       "country_code": "rs",
       "country": "Serbia",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "TELEKOM-SRBIJA",
-      "domain": "93-86-62-127.static.isp.telekom.rs",
+      "organization": "Pukos Alteko Petrovac",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
-        "validating": false
+        "aware": true,
+        "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 56.25,
-        "30d": 66.71,
-        "90d": 67.56,
-        "1y": 66.85
+        "24h": 75.38,
+        "30d": 79.48,
+        "90d": 77.1,
+        "1y": 59.8
       }
     },
     {
@@ -777,18 +669,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 100.0,
-        "90d": 99.88,
-        "1y": 99.86
+        "24h": 96.92,
+        "30d": 99.77,
+        "90d": 99.81,
+        "1y": 99.84
       }
     },
     {
@@ -812,10 +704,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.39,
-        "90d": 99.54,
-        "1y": 99.56
+        "24h": 98.46,
+        "30d": 99.3,
+        "90d": 99.5,
+        "1y": 99.55
       }
     },
     {
@@ -831,7 +723,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -839,10 +731,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 35.38,
-        "30d": 51.21,
-        "90d": 49.54,
-        "1y": 48.58
+        "24h": 43.08,
+        "30d": 50.41,
+        "90d": 49.16,
+        "1y": 48.51
       }
     },
     {
@@ -866,10 +758,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 78.12,
-        "30d": 76.82,
-        "90d": 85.63,
-        "1y": 86.22
+        "24h": 75.38,
+        "30d": 76.91,
+        "90d": 85.52,
+        "1y": 86.19
       }
     },
     {
@@ -889,13 +781,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.33,
-        "90d": 97.73,
+        "24h": 98.46,
+        "30d": 97.3,
+        "90d": 97.71,
         "1y": 98.41
       }
     },
@@ -912,18 +804,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.27,
-        "90d": 98.81,
-        "1y": 97.69
+        "30d": 99.3,
+        "90d": 98.93,
+        "1y": 97.7
       }
     },
     {
@@ -942,15 +834,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.91,
-        "90d": 92.75,
-        "1y": 97.96
+        "30d": 98.94,
+        "90d": 92.87,
+        "1y": 97.97
       }
     },
     {
@@ -975,90 +867,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.18,
-        "90d": 97.89,
-        "1y": 97.4
-      }
-    },
-    {
-      "ip": "82.117.201.6",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Serbia BroadBand",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 65.62,
-        "30d": 74.15,
-        "90d": 75.02,
-        "1y": 58.0
-      }
-    },
-    {
-      "ip": "82.117.213.70",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "SBB Zona Wifi",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 54.69,
-        "30d": 34.15,
-        "90d": 25.51,
-        "1y": 21.04
-      }
-    },
-    {
-      "ip": "77.46.138.33",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TELEKOM-SRBIJA",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 51.56,
-        "30d": 63.91,
-        "90d": 64.07,
-        "1y": 56.6
+        "30d": 98.24,
+        "90d": 97.94,
+        "1y": 97.41
       }
     },
     {
@@ -1079,13 +890,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 93.69,
-        "90d": 95.77,
-        "1y": 95.78
+        "30d": 93.9,
+        "90d": 95.81,
+        "1y": 95.79
       }
     },
     {
@@ -1104,15 +915,42 @@
         "validating": false
       },
       "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 46.15,
+        "30d": 51.52,
+        "90d": 46.53,
+        "1y": 38.81
+      }
+    },
+    {
+      "ip": "89.216.107.102",
+      "version": 4,
+      "country_code": "rs",
+      "country": "Serbia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Serbia Broadband",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
         "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 56.25,
-        "30d": 52.31,
-        "90d": 46.66,
-        "1y": 38.83
+        "24h": 53.85,
+        "30d": 47.19,
+        "90d": 37.26,
+        "1y": 32.8
       }
     },
     {
@@ -1138,8 +976,8 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.88,
-        "90d": 94.37,
-        "1y": 83.81
+        "90d": 94.62,
+        "1y": 84.08
       }
     },
     {
@@ -1163,10 +1001,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 100.0,
-        "90d": 99.88,
-        "1y": 99.63
+        "24h": 92.31,
+        "30d": 99.41,
+        "90d": 99.7,
+        "1y": 99.57
       }
     },
     {
@@ -1182,18 +1020,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 56.92,
-        "30d": 68.2,
-        "90d": 81.82,
-        "1y": 79.97
+        "24h": 63.08,
+        "30d": 67.88,
+        "90d": 81.48,
+        "1y": 79.89
       }
     },
     {
@@ -1217,10 +1055,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 64.62,
-        "30d": 82.77,
-        "90d": 87.16,
-        "1y": 86.69
+        "24h": 63.08,
+        "30d": 81.59,
+        "90d": 86.7,
+        "1y": 86.56
       }
     },
     {
@@ -1240,14 +1078,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 60.94,
-        "30d": 71.0,
-        "90d": 76.4,
-        "1y": 74.36
+        "24h": 72.31,
+        "30d": 71.19,
+        "90d": 76.49,
+        "1y": 74.38
       }
     },
     {
@@ -1266,8 +1104,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -1294,41 +1132,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 89.23,
-        "30d": 86.04,
-        "90d": 86.36,
-        "1y": 87.89
-      }
-    },
-    {
-      "ip": "77.46.136.160",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TELEKOM-SRBIJA",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 67.19,
-        "30d": 72.33,
-        "90d": 73.94,
-        "1y": 53.7
+        "24h": 87.69,
+        "30d": 86.05,
+        "90d": 86.28,
+        "1y": 87.87
       }
     },
     {
@@ -1347,15 +1158,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 89.23,
-        "30d": 88.47,
-        "90d": 90.89,
-        "1y": 90.43
+        "30d": 88.39,
+        "90d": 90.82,
+        "1y": 90.42
       }
     },
     {
@@ -1374,96 +1185,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 38.46,
-        "30d": 58.25,
-        "90d": 56.15,
-        "1y": 49.92
-      }
-    },
-    {
-      "ip": "93.86.242.63",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TELEKOM SRBIJA a.d.",
-      "domain": "93-86-242-63.static.isp.telekom.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 62.5,
-        "30d": 71.14,
-        "90d": 65.65,
-        "1y": 84.76
-      }
-    },
-    {
-      "ip": "79.101.39.65",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Novosadska Fabrika Kabela AD",
-      "domain": "79-101-39-65.static.isp.telekom.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 13.85,
-        "30d": 21.75,
-        "90d": 18.08,
-        "1y": 20.76
-      }
-    },
-    {
-      "ip": "79.101.104.162",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TELEKOM-SRBIJA",
-      "domain": "79-101-104-162.static.isp.telekom.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
         "ads": true,
         "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 87.5,
-        "30d": 83.84,
-        "90d": 85.05,
-        "1y": 87.33
+        "24h": 50.77,
+        "30d": 58.15,
+        "90d": 56.29,
+        "1y": 49.96
       }
     },
     {
@@ -1482,15 +1212,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 95.38,
+        "30d": 90.97,
+        "90d": 96.95,
+        "1y": 93.46
+      }
+    },
+    {
+      "ip": "93.87.29.22",
+      "version": 4,
+      "country_code": "rs",
+      "country": "Serbia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TELEKOM SRBIJA a.d.",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 92.31,
-        "30d": 90.66,
-        "90d": 96.85,
-        "1y": 93.43
+        "24h": 44.62,
+        "30d": 33.38,
+        "90d": 23.34,
+        "1y": 19.65
       }
     },
     {
@@ -1514,64 +1271,37 @@
         "adult": true
       },
       "uptime": {
-        "24h": 59.38,
-        "30d": 74.36,
-        "90d": 72.75,
-        "1y": 73.68
+        "24h": 67.69,
+        "30d": 74.06,
+        "90d": 72.63,
+        "1y": 73.66
       }
     },
     {
-      "ip": "89.216.107.221",
+      "ip": "93.87.43.227",
       "version": 4,
       "country_code": "rs",
       "country": "Serbia",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Serbia Broadband",
+      "organization": "Pukos Alteko Petrovac",
       "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
-        "validating": false
+        "aware": true,
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 49.23,
-        "30d": 61.89,
-        "90d": 75.4,
-        "1y": 76.42
-      }
-    },
-    {
-      "ip": "89.216.103.45",
-      "version": 4,
-      "country_code": "rs",
-      "country": "Serbia",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Serbia Broadband",
-      "domain": "cable-89-216-103-45.static.sbb.rs",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 53.12,
-        "30d": 57.65,
-        "90d": 59.26,
-        "1y": 58.21
+        "24h": 55.38,
+        "30d": 61.24,
+        "90d": 52.98,
+        "1y": 57.22
       }
     },
     {
@@ -1595,10 +1325,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 92.19,
-        "30d": 89.67,
-        "90d": 87.59,
-        "1y": 89.63
+        "24h": 92.31,
+        "30d": 89.8,
+        "90d": 87.63,
+        "1y": 89.66
       }
     },
     {
@@ -1617,15 +1347,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
+        "ads": true,
+        "malware": true,
+        "adult": false
       },
       "uptime": {
-        "24h": 61.54,
-        "30d": 50.73,
-        "90d": 45.37,
-        "1y": 58.62
+        "24h": 44.62,
+        "30d": 49.71,
+        "90d": 45.21,
+        "1y": 58.48
       }
     }
   ]
