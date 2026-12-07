@@ -4,8 +4,8 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-07T06:25:14Z",
-    "total_servers": 6
+    "generated_at": "2026-12-07T18:02:56Z",
+    "total_servers": 7
   },
   "resolvers": [
     {
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 95.38,
-        "30d": 95.19,
-        "90d": 95.16,
-        "1y": 96.99
+        "24h": 96.92,
+        "30d": 95.35,
+        "90d": 95.2,
+        "1y": 97.0
       }
     },
     {
@@ -57,9 +57,9 @@
       },
       "uptime": {
         "24h": 93.85,
-        "30d": 78.22,
-        "90d": 71.81,
-        "1y": 73.22
+        "30d": 78.63,
+        "90d": 71.98,
+        "1y": 73.29
       }
     },
     {
@@ -78,15 +78,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 60.0,
-        "30d": 48.42,
-        "90d": 51.33,
-        "1y": 53.32
+        "24h": 69.23,
+        "30d": 48.92,
+        "90d": 51.57,
+        "1y": 53.38
       }
     },
     {
@@ -105,15 +105,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 56.92,
+        "24h": 66.15,
         "30d": 59.48,
-        "90d": 77.13,
-        "1y": 85.14
+        "90d": 76.9,
+        "1y": 85.06
       }
     },
     {
@@ -137,10 +137,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 96.92,
-        "30d": 97.42,
-        "90d": 98.7,
+        "24h": 100.0,
+        "30d": 97.51,
+        "90d": 98.72,
         "1y": 99.3
+      }
+    },
+    {
+      "ip": "89.236.106.156",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TNNet Oy",
+      "domain": "89-236-106-156.net.tnnet.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 80.0,
+        "30d": 69.05,
+        "90d": 77.97,
+        "1y": 83.12
       }
     },
     {
@@ -164,10 +191,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 98.46,
-        "30d": 92.85,
-        "90d": 93.64,
-        "1y": 93.05
+        "24h": 96.92,
+        "30d": 92.96,
+        "90d": 93.65,
+        "1y": 93.06
       }
     }
   ]

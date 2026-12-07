@@ -4,10 +4,64 @@
     "country_name": "Belgium",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-07T06:25:14Z",
-    "total_servers": 2
+    "generated_at": "2026-12-07T18:02:56Z",
+    "total_servers": 4
   },
   "resolvers": [
+    {
+      "ip": "81.82.250.182",
+      "version": 4,
+      "country_code": "be",
+      "country": "Belgium",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Telenet",
+      "domain": "d5152fab6.static.telenet.be",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 24.62,
+        "30d": 22.12,
+        "90d": 19.68,
+        "1y": 15.3
+      }
+    },
+    {
+      "ip": "84.198.165.234",
+      "version": 4,
+      "country_code": "be",
+      "country": "Belgium",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Telenet",
+      "domain": "d54c6a5ea.static.telenet.be",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 95.45,
+        "30d": 23.21,
+        "90d": 41.67,
+        "1y": 27.42
+      }
+    },
     {
       "ip": "81.246.99.1",
       "version": 4,
@@ -24,15 +78,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.71,
-        "90d": 94.01,
-        "1y": 97.14
+        "30d": 96.82,
+        "90d": 94.06,
+        "1y": 97.15
       }
     },
     {
@@ -52,14 +106,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 96.92,
-        "30d": 86.28,
-        "90d": 87.14,
-        "1y": 92.77
+        "30d": 86.83,
+        "90d": 87.21,
+        "1y": 92.79
       }
     }
   ]
