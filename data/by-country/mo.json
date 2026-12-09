@@ -4,10 +4,37 @@
     "country_name": "Macao",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-09T06:21:01Z",
-    "total_servers": 4
+    "generated_at": "2026-12-09T18:02:32Z",
+    "total_servers": 5
   },
   "resolvers": [
+    {
+      "ip": "202.86.149.18",
+      "version": 4,
+      "country_code": "mo",
+      "country": "Macao",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "CTM",
+      "domain": "n20286z149l18.static.ctmip.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 32.0,
+        "30d": 80.06,
+        "90d": 84.35,
+        "1y": 83.55
+      }
+    },
     {
       "ip": "103.237.127.20",
       "version": 4,
@@ -52,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 87.72,
-        "30d": 91.02,
-        "90d": 83.63,
-        "1y": 85.0
+        "24h": 90.2,
+        "30d": 90.89,
+        "90d": 83.66,
+        "1y": 85.01
       }
     },
     {
@@ -83,10 +110,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 98.25,
-        "30d": 99.16,
-        "90d": 98.44,
-        "1y": 97.89
+        "24h": 96.0,
+        "30d": 99.08,
+        "90d": 98.41,
+        "1y": 97.88
       }
     },
     {
@@ -105,15 +132,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 94.74,
-        "30d": 81.63,
-        "90d": 80.36,
-        "1y": 90.4
+        "24h": 92.0,
+        "30d": 82.09,
+        "90d": 80.43,
+        "1y": 90.42
       }
     }
   ]
