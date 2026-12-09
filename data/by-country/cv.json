@@ -4,10 +4,37 @@
     "country_name": "Cabo Verde",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-08T18:02:21Z",
-    "total_servers": 1
+    "generated_at": "2026-12-09T06:21:01Z",
+    "total_servers": 2
   },
   "resolvers": [
+    {
+      "ip": "41.221.192.167",
+      "version": 4,
+      "country_code": "cv",
+      "country": "Cabo Verde",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "CABO VERDE TELECOM, S.A",
+      "domain": "ns.cvtelecom.cv",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 98.25,
+        "30d": 99.9,
+        "90d": 98.3,
+        "1y": 98.38
+      }
+    },
     {
       "ip": "197.255.136.136",
       "version": 4,
@@ -25,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 94.12,
-        "30d": 34.78,
-        "90d": 14.29,
-        "1y": 4.57
+        "24h": 100.0,
+        "30d": 58.33,
+        "90d": 30.66,
+        "1y": 11.17
       }
     }
   ]

@@ -1,407 +1,491 @@
 {
-  "last_updated": "2026-12-08T18:02:21Z",
+  "last_updated": "2026-12-09T06:21:01Z",
   "update_frequency": "twice daily",
   "data_source": "https://dnsdirectory.com",
   "totals": {
-    "servers": 4788,
-    "servers_ipv4": 4788,
+    "servers": 7087,
+    "servers_ipv4": 7087,
     "servers_ipv6": 0,
-    "countries": 125,
+    "countries": 142,
     "continents": 6,
-    "organizations": 1751
+    "organizations": 2923
   },
   "by_feature": {
-    "online": 4788,
-    "trusted": 16,
-    "dnssec_aware": 3327,
-    "dnssec_validating": 2145,
-    "ad_blocking": 822,
-    "malware_blocking": 1028,
-    "adult_blocking": 1035,
-    "anycast": 1516,
-    "high_uptime_30d": 2010
+    "online": 7087,
+    "trusted": 19,
+    "dnssec_aware": 3864,
+    "dnssec_validating": 2603,
+    "ad_blocking": 2268,
+    "malware_blocking": 2747,
+    "adult_blocking": 2625,
+    "anycast": 1339,
+    "high_uptime_30d": 2022
   },
   "by_continent": {
     "af": {
       "name": "Africa",
-      "count": 76
+      "count": 131
     },
     "as": {
       "name": "Asia",
-      "count": 1175
+      "count": 1777
     },
     "eu": {
       "name": "Europe",
-      "count": 1402
+      "count": 2669
     },
     "na": {
       "name": "North America",
-      "count": 1867
+      "count": 2057
     },
     "oc": {
       "name": "Oceania",
-      "count": 31
+      "count": 54
     },
     "sa": {
       "name": "South America",
-      "count": 237
+      "count": 399
     }
   },
   "by_country": {
     "us": {
       "name": "United States",
-      "count": 1641
+      "count": 1766
     },
     "ru": {
       "name": "Russia",
-      "count": 599
+      "count": 1133
     },
     "bd": {
       "name": "Bangladesh",
-      "count": 269
+      "count": 295
     },
     "kr": {
       "name": "South Korea",
-      "count": 178
+      "count": 259
+    },
+    "pl": {
+      "name": "Poland",
+      "count": 185
     },
     "ca": {
       "name": "Canada",
-      "count": 161
+      "count": 177
+    },
+    "ph": {
+      "name": "Philippines",
+      "count": 172
+    },
+    "fr": {
+      "name": "France",
+      "count": 157
+    },
+    "de": {
+      "name": "Germany",
+      "count": 146
+    },
+    "gb": {
+      "name": "United Kingdom",
+      "count": 123
+    },
+    "br": {
+      "name": "Brazil",
+      "count": 122
+    },
+    "ar": {
+      "name": "Argentina",
+      "count": 111
+    },
+    "id": {
+      "name": "Indonesia",
+      "count": 108
+    },
+    "th": {
+      "name": "Thailand",
+      "count": 103
     },
     "cn": {
       "name": "China",
       "count": 99
     },
-    "de": {
-      "name": "Germany",
-      "count": 98
-    },
-    "fr": {
-      "name": "France",
+    "jp": {
+      "name": "Japan",
       "count": 96
-    },
-    "ar": {
-      "name": "Argentina",
-      "count": 90
-    },
-    "gb": {
-      "name": "United Kingdom",
-      "count": 81
-    },
-    "id": {
-      "name": "Indonesia",
-      "count": 75
-    },
-    "pl": {
-      "name": "Poland",
-      "count": 69
     },
     "in": {
       "name": "India",
-      "count": 63
-    },
-    "th": {
-      "name": "Thailand",
-      "count": 62
-    },
-    "ph": {
-      "name": "Philippines",
-      "count": 61
-    },
-    "br": {
-      "name": "Brazil",
-      "count": 61
-    },
-    "vn": {
-      "name": "Vietnam",
-      "count": 47
-    },
-    "hk": {
-      "name": "Hong Kong",
-      "count": 47
-    },
-    "mx": {
-      "name": "Mexico",
-      "count": 44
-    },
-    "jp": {
-      "name": "Japan",
-      "count": 42
-    },
-    "sg": {
-      "name": "Singapore",
-      "count": 41
-    },
-    "it": {
-      "name": "Italy",
-      "count": 41
-    },
-    "ro": {
-      "name": "Romania",
-      "count": 40
-    },
-    "tw": {
-      "name": "Taiwan",
-      "count": 37
+      "count": 94
     },
     "co": {
       "name": "Colombia",
-      "count": 37
+      "count": 91
     },
-    "rs": {
-      "name": "Serbia",
-      "count": 35
+    "it": {
+      "name": "Italy",
+      "count": 84
+    },
+    "vn": {
+      "name": "Vietnam",
+      "count": 83
+    },
+    "tw": {
+      "name": "Taiwan",
+      "count": 78
     },
     "bg": {
       "name": "Bulgaria",
-      "count": 33
+      "count": 75
     },
-    "za": {
-      "name": "South Africa",
-      "count": 29
-    },
-    "au": {
-      "name": "Australia",
-      "count": 29
+    "mx": {
+      "name": "Mexico",
+      "count": 73
     },
     "ua": {
       "name": "Ukraine",
-      "count": 28
+      "count": 72
     },
-    "nl": {
-      "name": "The Netherlands",
-      "count": 26
+    "ro": {
+      "name": "Romania",
+      "count": 70
     },
-    "ch": {
-      "name": "Switzerland",
-      "count": 24
+    "hk": {
+      "name": "Hong Kong",
+      "count": 70
     },
     "es": {
       "name": "Spain",
-      "count": 23
+      "count": 61
     },
-    "hr": {
-      "name": "Croatia",
-      "count": 22
+    "sg": {
+      "name": "Singapore",
+      "count": 59
+    },
+    "rs": {
+      "name": "Serbia",
+      "count": 54
+    },
+    "za": {
+      "name": "South Africa",
+      "count": 50
+    },
+    "au": {
+      "name": "Australia",
+      "count": 50
+    },
+    "nl": {
+      "name": "The Netherlands",
+      "count": 48
+    },
+    "cz": {
+      "name": "Czechia",
+      "count": 39
     },
     "se": {
       "name": "Sweden",
-      "count": 19
+      "count": 37
+    },
+    "hu": {
+      "name": "Hungary",
+      "count": 37
+    },
+    "lt": {
+      "name": "Lithuania",
+      "count": 34
+    },
+    "ch": {
+      "name": "Switzerland",
+      "count": 30
+    },
+    "tr": {
+      "name": "Turkey",
+      "count": 25
     },
     "no": {
       "name": "Norway",
-      "count": 19
+      "count": 25
+    },
+    "my": {
+      "name": "Malaysia",
+      "count": 25
+    },
+    "lv": {
+      "name": "Latvia",
+      "count": 25
     },
     "sk": {
       "name": "Slovakia",
+      "count": 24
+    },
+    "pk": {
+      "name": "Pakistan",
+      "count": 24
+    },
+    "hr": {
+      "name": "Croatia",
+      "count": 24
+    },
+    "gr": {
+      "name": "Greece",
+      "count": 22
+    },
+    "il": {
+      "name": "Israel",
+      "count": 20
+    },
+    "dk": {
+      "name": "Denmark",
+      "count": 20
+    },
+    "cl": {
+      "name": "Chile",
+      "count": 20
+    },
+    "pt": {
+      "name": "Portugal",
+      "count": 18
+    },
+    "ke": {
+      "name": "Kenya",
+      "count": 18
+    },
+    "pe": {
+      "name": "Peru",
       "count": 17
     },
     "om": {
       "name": "Oman",
       "count": 17
     },
-    "my": {
-      "name": "Malaysia",
-      "count": 17
-    },
-    "tr": {
-      "name": "Turkey",
-      "count": 16
-    },
-    "cl": {
-      "name": "Chile",
-      "count": 16
-    },
-    "lv": {
-      "name": "Latvia",
-      "count": 14
-    },
-    "il": {
-      "name": "Israel",
-      "count": 13
-    },
-    "hu": {
-      "name": "Hungary",
-      "count": 13
-    },
-    "cz": {
-      "name": "Czechia",
-      "count": 13
-    },
-    "pk": {
-      "name": "Pakistan",
-      "count": 12
-    },
-    "pe": {
-      "name": "Peru",
-      "count": 12
-    },
-    "gr": {
-      "name": "Greece",
-      "count": 12
-    },
-    "pt": {
-      "name": "Portugal",
-      "count": 10
-    },
     "ge": {
       "name": "Georgia",
-      "count": 10
-    },
-    "ir": {
-      "name": "Iran",
-      "count": 9
+      "count": 17
     },
     "ec": {
       "name": "Ecuador",
+      "count": 17
+    },
+    "al": {
+      "name": "Albania",
+      "count": 17
+    },
+    "ae": {
+      "name": "United Arab Emirates",
+      "count": 16
+    },
+    "cy": {
+      "name": "Cyprus",
+      "count": 15
+    },
+    "ye": {
+      "name": "Yemen",
+      "count": 14
+    },
+    "by": {
+      "name": "Belarus",
+      "count": 13
+    },
+    "at": {
+      "name": "Austria",
+      "count": 12
+    },
+    "am": {
+      "name": "Armenia",
+      "count": 12
+    },
+    "si": {
+      "name": "Slovenia",
+      "count": 11
+    },
+    "do": {
+      "name": "Dominican Republic",
+      "count": 11
+    },
+    "kz": {
+      "name": "Kazakhstan",
+      "count": 10
+    },
+    "ba": {
+      "name": "Bosnia and Herzegovina",
+      "count": 10
+    },
+    "md": {
+      "name": "Moldova",
       "count": 9
     },
-    "dk": {
-      "name": "Denmark",
+    "kg": {
+      "name": "Kyrgyzstan",
       "count": 9
     },
     "tn": {
       "name": "Tunisia",
       "count": 8
     },
-    "by": {
-      "name": "Belarus",
-      "count": 8
-    },
     "mn": {
       "name": "Mongolia",
+      "count": 8
+    },
+    "mk": {
+      "name": "North Macedonia",
+      "count": 8
+    },
+    "cr": {
+      "name": "Costa Rica",
+      "count": 8
+    },
+    "bo": {
+      "name": "Bolivia",
+      "count": 8
+    },
+    "ve": {
+      "name": "Venezuela",
       "count": 7
     },
-    "ke": {
-      "name": "Kenya",
+    "tj": {
+      "name": "Tajikistan",
       "count": 7
     },
-    "cy": {
-      "name": "Cyprus",
+    "ng": {
+      "name": "Nigeria",
       "count": 7
     },
-    "do": {
-      "name": "Dominican Republic",
+    "ir": {
+      "name": "Iran",
+      "count": 7
+    },
+    "iq": {
+      "name": "Iraq",
+      "count": 7
+    },
+    "xk": {
+      "name": "Kosovo",
       "count": 6
     },
-    "at": {
-      "name": "Austria",
+    "fi": {
+      "name": "Finland",
       "count": 6
     },
-    "ye": {
-      "name": "Yemen",
+    "zw": {
+      "name": "Zimbabwe",
       "count": 5
     },
     "tt": {
       "name": "Trinidad and Tobago",
       "count": 5
     },
-    "si": {
-      "name": "Slovenia",
-      "count": 5
-    },
-    "md": {
-      "name": "Moldova",
-      "count": 5
-    },
-    "lt": {
-      "name": "Lithuania",
-      "count": 5
-    },
-    "kz": {
-      "name": "Kazakhstan",
-      "count": 5
-    },
-    "am": {
-      "name": "Armenia",
-      "count": 5
-    },
-    "tj": {
-      "name": "Tajikistan",
-      "count": 4
-    },
     "sa": {
       "name": "Saudi Arabia",
+      "count": 5
+    },
+    "ma": {
+      "name": "Morocco",
+      "count": 5
+    },
+    "gh": {
+      "name": "Ghana",
+      "count": 5
+    },
+    "mo": {
+      "name": "Macao",
       "count": 4
     },
-    "py": {
-      "name": "Paraguay",
+    "ly": {
+      "name": "Libya",
       "count": 4
     },
-    "ng": {
-      "name": "Nigeria",
+    "lb": {
+      "name": "Lebanon",
       "count": 4
     },
-    "iq": {
-      "name": "Iraq",
+    "hn": {
+      "name": "Honduras",
       "count": 4
     },
     "eg": {
       "name": "Egypt",
       "count": 4
     },
-    "al": {
-      "name": "Albania",
+    "ad": {
+      "name": "Andorra",
       "count": 4
     },
-    "zw": {
-      "name": "Zimbabwe",
+    "uz": {
+      "name": "Uzbekistan",
       "count": 3
     },
-    "ve": {
-      "name": "Venezuela",
+    "sv": {
+      "name": "El Salvador",
       "count": 3
     },
-    "mo": {
-      "name": "Macao",
+    "py": {
+      "name": "Paraguay",
       "count": 3
     },
-    "mk": {
-      "name": "North Macedonia",
+    "ps": {
+      "name": "Palestine",
       "count": 3
     },
-    "ma": {
-      "name": "Morocco",
+    "na": {
+      "name": "Namibia",
+      "count": 3
+    },
+    "mv": {
+      "name": "Maldives",
       "count": 3
     },
     "la": {
       "name": "Laos",
       "count": 3
     },
-    "kg": {
-      "name": "Kyrgyzstan",
+    "kh": {
+      "name": "Cambodia",
       "count": 3
     },
-    "gh": {
-      "name": "Ghana",
+    "jo": {
+      "name": "Jordan",
+      "count": 3
+    },
+    "ie": {
+      "name": "Ireland",
       "count": 3
     },
     "ee": {
       "name": "Estonia",
       "count": 3
     },
-    "cr": {
-      "name": "Costa Rica",
+    "bj": {
+      "name": "Benin",
       "count": 3
     },
-    "bo": {
-      "name": "Bolivia",
+    "be": {
+      "name": "Belgium",
       "count": 3
     },
-    "sv": {
-      "name": "El Salvador",
+    "uy": {
+      "name": "Uruguay",
+      "count": 2
+    },
+    "ug": {
+      "name": "Uganda",
+      "count": 2
+    },
+    "sy": {
+      "name": "Syria",
+      "count": 2
+    },
+    "pa": {
+      "name": "Panama",
       "count": 2
     },
     "np": {
       "name": "Nepal",
       "count": 2
     },
-    "na": {
-      "name": "Namibia",
-      "count": 2
-    },
     "mr": {
       "name": "Mauritania",
+      "count": 2
+    },
+    "ml": {
+      "name": "Mali",
       "count": 2
     },
     "lu": {
@@ -412,76 +496,36 @@
       "name": "Kuwait",
       "count": 2
     },
-    "kh": {
-      "name": "Cambodia",
+    "gt": {
+      "name": "Guatemala",
       "count": 2
     },
-    "jo": {
-      "name": "Jordan",
-      "count": 2
-    },
-    "ie": {
-      "name": "Ireland",
-      "count": 2
-    },
-    "hn": {
-      "name": "Honduras",
-      "count": 2
-    },
-    "fi": {
-      "name": "Finland",
+    "cv": {
+      "name": "Cabo Verde",
       "count": 2
     },
     "bs": {
       "name": "Bahamas",
       "count": 2
     },
-    "bn": {
-      "name": "Brunei",
-      "count": 2
-    },
     "bh": {
       "name": "Bahrain",
       "count": 2
     },
-    "be": {
-      "name": "Belgium",
+    "bf": {
+      "name": "Burkina Faso",
       "count": 2
     },
     "ao": {
       "name": "Angola",
       "count": 2
     },
-    "ae": {
-      "name": "United Arab Emirates",
-      "count": 2
-    },
-    "ad": {
-      "name": "Andorra",
-      "count": 2
-    },
     "zm": {
       "name": "Zambia",
       "count": 1
     },
-    "xk": {
-      "name": "Kosovo",
-      "count": 1
-    },
-    "uy": {
-      "name": "Uruguay",
-      "count": 1
-    },
-    "ug": {
-      "name": "Uganda",
-      "count": 1
-    },
     "sz": {
       "name": "Eswatini",
-      "count": 1
-    },
-    "sy": {
-      "name": "Syria",
       "count": 1
     },
     "sr": {
@@ -492,6 +536,22 @@
       "name": "Senegal",
       "count": 1
     },
+    "sm": {
+      "name": "San Marino",
+      "count": 1
+    },
+    "rw": {
+      "name": "Rwanda",
+      "count": 1
+    },
+    "re": {
+      "name": "Réunion",
+      "count": 1
+    },
+    "qa": {
+      "name": "Qatar",
+      "count": 1
+    },
     "pg": {
       "name": "Papua New Guinea",
       "count": 1
@@ -500,20 +560,24 @@
       "name": "French Polynesia",
       "count": 1
     },
-    "pa": {
-      "name": "Panama",
+    "nz": {
+      "name": "New Zealand",
+      "count": 1
+    },
+    "ni": {
+      "name": "Nicaragua",
       "count": 1
     },
     "mz": {
       "name": "Mozambique",
       "count": 1
     },
-    "mv": {
-      "name": "Maldives",
+    "mq": {
+      "name": "Martinique",
       "count": 1
     },
-    "ml": {
-      "name": "Mali",
+    "mm": {
+      "name": "Myanmar",
       "count": 1
     },
     "me": {
@@ -524,28 +588,32 @@
       "name": "Liechtenstein",
       "count": 1
     },
-    "lb": {
-      "name": "Lebanon",
-      "count": 1
-    },
     "is": {
       "name": "Iceland",
       "count": 1
     },
-    "cv": {
-      "name": "Cabo Verde",
+    "gu": {
+      "name": "Guam",
       "count": 1
     },
-    "bj": {
-      "name": "Benin",
+    "cu": {
+      "name": "Cuba",
       "count": 1
     },
-    "bf": {
-      "name": "Burkina Faso",
+    "bn": {
+      "name": "Brunei",
       "count": 1
     },
-    "ba": {
-      "name": "Bosnia and Herzegovina",
+    "bi": {
+      "name": "Burundi",
+      "count": 1
+    },
+    "az": {
+      "name": "Azerbaijan",
+      "count": 1
+    },
+    "aw": {
+      "name": "Aruba",
       "count": 1
     }
   },
@@ -559,16 +627,24 @@
       "count": 382
     },
     {
-      "name": "nextdns, Inc",
-      "count": 158
+      "name": "Akamai Technologies, Inc.",
+      "count": 132
     },
     {
-      "name": "Akamai Technologies, Inc.",
-      "count": 128
+      "name": "Philippine Long Distance Telephone Company",
+      "count": 89
     },
     {
       "name": "Aliyun Computing Co., LTD",
       "count": 87
+    },
+    {
+      "name": "Kornet",
+      "count": 69
+    },
+    {
+      "name": "Chunghwa Telecom Co. Ltd.",
+      "count": 66
     },
     {
       "name": "Amecom SRL",
@@ -576,6 +652,10 @@
     },
     {
       "name": "Level 3, LLC",
+      "count": 63
+    },
+    {
+      "name": "Akamai",
       "count": 59
     },
     {
@@ -583,52 +663,40 @@
       "count": 55
     },
     {
-      "name": "Akamai",
-      "count": 54
-    },
-    {
-      "name": "Vercara, LLC",
+      "name": "OJSC Rostelecom Macroregional Branch South",
       "count": 53
     },
     {
-      "name": "Kornet",
-      "count": 42
-    },
-    {
-      "name": "OJSC Rostelecom Macroregional Branch South",
+      "name": "Comcast Cable Communications, LLC",
       "count": 33
     },
     {
-      "name": "Chunghwa Telecom Co. Ltd.",
-      "count": 29
+      "name": "Md Masud",
+      "count": 31
+    },
+    {
+      "name": "Hotwire Business Solutions",
+      "count": 30
     },
     {
       "name": "JSC North-West Telecom",
-      "count": 27
+      "count": 29
     },
     {
-      "name": "Md Masud",
-      "count": 25
+      "name": "Hotwire Fision",
+      "count": 28
     },
     {
-      "name": "broadNnet",
-      "count": 24
-    },
-    {
-      "name": "Philippine Long Distance Telephone Company",
-      "count": 23
-    },
-    {
-      "name": "F-Jogajog",
-      "count": 23
+      "name": "Korea Telecom",
+      "count": 28
     },
     {
       "name": "OJSC Rostelecom",
-      "count": 22
+      "count": 27
     },
     {
-      "name": "OJSC Sibirtelecom",
-      "count": 21
+      "name": "Spectrum",
+      "count": 25
     }
   ]
 }

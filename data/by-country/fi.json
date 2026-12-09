@@ -4,8 +4,8 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-08T18:02:21Z",
-    "total_servers": 2
+    "generated_at": "2026-12-09T06:21:01Z",
+    "total_servers": 6
   },
   "resolvers": [
     {
@@ -25,14 +25,122 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 94.74,
+        "30d": 95.3,
+        "90d": 95.14,
+        "1y": 96.98
+      }
+    },
+    {
+      "ip": "84.249.85.95",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TeliaSonera Finland Oyj",
+      "domain": "dsl-tkubng12-54f955-95.dhcp.inet.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 98.39,
-        "30d": 95.51,
-        "90d": 95.23,
-        "1y": 97.01
+        "24h": 57.89,
+        "30d": 50.0,
+        "90d": 52.0,
+        "1y": 53.45
+      }
+    },
+    {
+      "ip": "80.186.145.164",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Elisa Oyj",
+      "domain": "80-186-145-164.elisa-mobile.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 71.93,
+        "30d": 58.6,
+        "90d": 75.95,
+        "1y": 84.71
+      }
+    },
+    {
+      "ip": "91.197.209.222",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "ZDC-NETWORK",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 92.98,
+        "30d": 97.18,
+        "90d": 98.55,
+        "1y": 99.25
+      }
+    },
+    {
+      "ip": "89.236.106.156",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TNNet Oy",
+      "domain": "89-236-106-156.net.tnnet.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 82.46,
+        "30d": 70.56,
+        "90d": 78.43,
+        "1y": 83.15
       }
     },
     {
@@ -48,7 +156,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -56,9 +164,9 @@
         "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 93.48,
-        "90d": 93.85,
+        "24h": 96.49,
+        "30d": 93.43,
+        "90d": 93.81,
         "1y": 93.11
       }
     }
