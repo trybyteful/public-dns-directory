@@ -4,8 +4,8 @@
     "country_name": "Argentina",
     "continent_code": "sa",
     "continent_name": "South America",
-    "generated_at": "2026-12-09T18:02:32Z",
-    "total_servers": 112
+    "generated_at": "2026-12-10T06:21:27Z",
+    "total_servers": 121
   },
   "resolvers": [
     {
@@ -21,18 +21,45 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
+        "24h": 98.0,
+        "30d": 98.57,
+        "90d": 98.57,
+        "1y": 98.57
+      }
+    },
+    {
+      "ip": "190.210.127.98",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "NSS S.A.",
+      "domain": "customer-static-210-127-98.iplannetworks.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 64.0,
+        "30d": 65.73,
+        "90d": 45.77,
+        "1y": 42.13
       }
     },
     {
@@ -48,18 +75,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.51,
-        "90d": 98.51,
-        "1y": 98.51
+        "24h": 98.0,
+        "30d": 98.41,
+        "90d": 98.41,
+        "1y": 98.41
       }
     },
     {
@@ -84,36 +111,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.84,
-        "90d": 98.84,
-        "1y": 98.84
-      }
-    },
-    {
-      "ip": "190.120.188.98",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Coseidi S.A",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 29.41,
-        "30d": 27.69,
-        "90d": 19.75,
-        "1y": 12.62
+        "30d": 98.89,
+        "90d": 98.89,
+        "1y": 98.89
       }
     },
     {
@@ -129,18 +129,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
+        "ads": false,
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 43.14,
-        "30d": 61.76,
-        "90d": 64.18,
-        "1y": 60.37
+        "24h": 58.0,
+        "30d": 61.91,
+        "90d": 64.49,
+        "1y": 60.44
       }
     },
     {
@@ -183,7 +183,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -192,36 +192,9 @@
       },
       "uptime": {
         "24h": 98.0,
-        "30d": 84.54,
-        "90d": 81.37,
-        "1y": 68.12
-      }
-    },
-    {
-      "ip": "161.0.66.210",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Comunicaciones Y Servicios SRL",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 74.0,
-        "30d": 52.11,
-        "90d": 52.11,
-        "1y": 52.11
+        "30d": 84.72,
+        "90d": 81.74,
+        "1y": 68.61
       }
     },
     {
@@ -242,13 +215,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 96.99,
-        "90d": 87.95,
-        "1y": 77.15
+        "24h": 98.0,
+        "30d": 96.96,
+        "90d": 88.37,
+        "1y": 77.28
       }
     },
     {
@@ -273,9 +246,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
@@ -291,12 +264,12 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -306,14 +279,41 @@
       }
     },
     {
-      "ip": "190.247.213.20",
+      "ip": "170.150.155.85",
       "version": 4,
       "country_code": "ar",
       "country": "Argentina",
       "continent_code": "sa",
       "continent": "South America",
-      "organization": "Fibertel",
-      "domain": "20-213-247-190.fibertel.com.ar",
+      "organization": "CPS",
+      "domain": "static.85.155.150.170.cps.com.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 46.0,
+        "30d": 47.05,
+        "90d": 56.88,
+        "1y": 60.16
+      }
+    },
+    {
+      "ip": "181.209.72.90",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Daniel Alejandro Villagrán",
+      "domain": "90.72.209.181.in-addr.arpa",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -321,15 +321,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 58.33,
-        "30d": 31.31,
-        "90d": 19.04,
-        "1y": 12.68
+        "24h": 12.0,
+        "30d": 33.85,
+        "90d": 58.1,
+        "1y": 57.93
       }
     },
     {
@@ -349,14 +349,41 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 54.0,
-        "30d": 67.08,
-        "90d": 72.46,
-        "1y": 70.0
+        "24h": 68.0,
+        "30d": 67.04,
+        "90d": 72.66,
+        "1y": 70.02
+      }
+    },
+    {
+      "ip": "181.209.86.250",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Roberto Osvaldo Barontini",
+      "domain": "250.86.209.181.in-addr.arpa",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 26.0,
+        "30d": 27.54,
+        "90d": 29.04,
+        "1y": 31.62
       }
     },
     {
@@ -376,14 +403,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.01,
-        "90d": 98.01,
-        "1y": 98.01
+        "24h": 98.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
       }
     },
     {
@@ -399,45 +426,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 100.0,
         "1y": 100.0
-      }
-    },
-    {
-      "ip": "181.191.223.59",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Conexionsur ISP S.R.L",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 96.0,
-        "30d": 86.2,
-        "90d": 81.15,
-        "1y": 66.64
       }
     },
     {
@@ -457,12 +457,12 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.52,
+        "30d": 98.55,
         "90d": 98.81,
         "1y": 98.7
       }
@@ -480,7 +480,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -489,9 +489,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.51,
-        "90d": 98.51,
-        "1y": 98.51
+        "30d": 98.57,
+        "90d": 98.57,
+        "1y": 98.57
       }
     },
     {
@@ -507,7 +507,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -515,10 +515,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -534,7 +534,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -543,9 +543,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
       }
     },
     {
@@ -569,37 +569,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
-      }
-    },
-    {
-      "ip": "200.5.115.26",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Telefonica de Argentina",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 36.0,
-        "30d": 51.12,
-        "90d": 36.27,
-        "1y": 33.97
+        "24h": 98.0,
+        "30d": 98.57,
+        "90d": 98.57,
+        "1y": 98.57
       }
     },
     {
@@ -623,10 +596,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "24h": 98.0,
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
+      }
+    },
+    {
+      "ip": "181.114.62.1",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "INTERAIR",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 60.0,
+        "30d": 65.53,
+        "90d": 70.13,
+        "1y": 75.31
       }
     },
     {
@@ -669,18 +669,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.18,
-        "90d": 98.18,
-        "1y": 98.18
+        "24h": 96.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
       }
     },
     {
@@ -704,10 +704,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 97.51,
-        "90d": 97.51,
-        "1y": 97.51
+        "24h": 98.0,
+        "30d": 97.46,
+        "90d": 97.46,
+        "1y": 97.46
       }
     },
     {
@@ -731,10 +731,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -750,18 +750,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 72.55,
-        "30d": 65.92,
-        "90d": 62.48,
-        "1y": 63.97
+        "24h": 80.0,
+        "30d": 66.43,
+        "90d": 62.98,
+        "1y": 64.08
       }
     },
     {
@@ -785,10 +785,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -804,7 +804,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -812,10 +812,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -835,14 +835,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.18,
-        "90d": 98.18,
-        "1y": 98.18
+        "24h": 98.0,
+        "30d": 98.09,
+        "90d": 98.09,
+        "1y": 98.09
       }
     },
     {
@@ -888,15 +888,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 74.0,
-        "30d": 76.97,
-        "90d": 75.66,
-        "1y": 72.7
+        "24h": 88.0,
+        "30d": 77.39,
+        "90d": 75.74,
+        "1y": 72.75
       }
     },
     {
@@ -915,15 +915,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 100.0,
         "1y": 100.0
+      }
+    },
+    {
+      "ip": "190.123.85.89",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Pogliotti & Construcciones S.A",
+      "domain": "host89.190-123-85.sitsanetworks.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 64.0,
+        "30d": 59.1,
+        "90d": 57.85,
+        "1y": 40.57
       }
     },
     {
@@ -947,10 +974,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 96.73,
-        "90d": 85.46,
-        "1y": 93.09
+        "24h": 98.0,
+        "30d": 96.88,
+        "90d": 85.89,
+        "1y": 93.12
       }
     },
     {
@@ -971,12 +998,12 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 62.75,
-        "30d": 60.08,
-        "90d": 55.11,
+        "24h": 54.0,
+        "30d": 59.7,
+        "90d": 55.27,
         "1y": 56.51
       }
     },
@@ -997,8 +1024,8 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -1035,13 +1062,13 @@
       }
     },
     {
-      "ip": "161.0.66.212",
+      "ip": "190.107.244.155",
       "version": 4,
       "country_code": "ar",
       "country": "Argentina",
       "continent_code": "sa",
       "continent": "South America",
-      "organization": "Comunicaciones Y Servicios SRL",
+      "organization": "RperezNet",
       "domain": null,
       "trusted": false,
       "anycast": false,
@@ -1050,15 +1077,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 62.0,
-        "30d": 51.1,
-        "90d": 51.1,
-        "1y": 51.1
+        "24h": 82.0,
+        "30d": 73.47,
+        "90d": 76.28,
+        "1y": 76.28
       }
     },
     {
@@ -1082,10 +1109,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "24h": 98.0,
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
+      }
+    },
+    {
+      "ip": "190.111.246.128",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "CPS",
+      "domain": "static.128.246.111.190.cps.com.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 51.02,
+        "30d": 61.59,
+        "90d": 66.92,
+        "1y": 63.14
       }
     },
     {
@@ -1101,10 +1155,10 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
@@ -1113,6 +1167,33 @@
         "30d": 100.0,
         "90d": 100.0,
         "1y": 100.0
+      }
+    },
+    {
+      "ip": "181.209.95.2",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Lozano Omar Vicente",
+      "domain": "2.95.209.181.in-addr.arpa",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 68.0,
+        "30d": 62.41,
+        "90d": 62.74,
+        "1y": 61.47
       }
     },
     {
@@ -1131,15 +1212,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 99.56,
-        "90d": 93.03,
-        "1y": 74.73
+        "24h": 100.0,
+        "30d": 99.68,
+        "90d": 93.21,
+        "1y": 75.26
       }
     },
     {
@@ -1164,9 +1245,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
@@ -1190,37 +1271,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 66.0,
-        "30d": 59.41,
-        "90d": 58.21,
-        "1y": 59.5
-      }
-    },
-    {
-      "ip": "190.216.56.107",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Cirion Technologies Argentina S.A",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 66.0,
-        "30d": 68.2,
-        "90d": 76.93,
-        "1y": 80.37
+        "24h": 70.0,
+        "30d": 59.5,
+        "90d": 58.47,
+        "1y": 59.54
       }
     },
     {
@@ -1236,18 +1290,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.01,
-        "90d": 98.01,
-        "1y": 98.01
+        "24h": 98.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
       }
     },
     {
@@ -1266,14 +1320,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
+        "ads": false,
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 24.0,
-        "30d": 53.68,
-        "90d": 64.06,
+        "24h": 44.0,
+        "30d": 53.77,
+        "90d": 64.12,
         "1y": 73.71
       }
     },
@@ -1293,15 +1347,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 54.0,
-        "30d": 60.84,
-        "90d": 63.31,
-        "1y": 63.35
+        "24h": 72.0,
+        "30d": 61.31,
+        "90d": 63.73,
+        "1y": 63.43
       }
     },
     {
@@ -1317,18 +1371,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.18,
-        "90d": 98.18,
-        "1y": 98.18
+        "24h": 98.0,
+        "30d": 98.09,
+        "90d": 98.09,
+        "1y": 98.09
       }
     },
     {
@@ -1347,15 +1401,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 98.01,
-        "90d": 98.01,
-        "1y": 98.01
+        "24h": 98.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
+      }
+    },
+    {
+      "ip": "190.183.128.74",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Depot Express S.R.L",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 72.0,
+        "30d": 65.33,
+        "90d": 65.16,
+        "1y": 63.07
       }
     },
     {
@@ -1375,13 +1456,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 92.16,
-        "30d": 97.59,
-        "90d": 93.8,
+        "24h": 96.0,
+        "30d": 97.55,
+        "90d": 93.9,
         "1y": 96.1
       }
     },
@@ -1402,14 +1483,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
       }
     },
     {
@@ -1425,72 +1506,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 100.0,
         "1y": 100.0
-      }
-    },
-    {
-      "ip": "200.49.1.8",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Level 3 Argentina S.A",
-      "domain": "200-49-1-8.static.impsat.net.ar",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 17.65,
-        "30d": 20.78,
-        "90d": 15.77,
-        "1y": 14.62
-      }
-    },
-    {
-      "ip": "161.0.66.211",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Comunicaciones Y Servicios SRL",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 82.0,
-        "30d": 55.71,
-        "90d": 55.71,
-        "1y": 55.71
       }
     },
     {
@@ -1509,15 +1536,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.84,
-        "90d": 98.84,
-        "1y": 98.84
+        "30d": 98.89,
+        "90d": 98.89,
+        "1y": 98.89
       }
     },
     {
@@ -1536,15 +1563,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.18,
-        "90d": 98.18,
-        "1y": 98.18
+        "24h": 98.0,
+        "30d": 98.09,
+        "90d": 98.09,
+        "1y": 98.09
       }
     },
     {
@@ -1565,13 +1592,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 78.43,
-        "30d": 71.44,
-        "90d": 73.61,
-        "1y": 70.69
+        "24h": 88.0,
+        "30d": 71.96,
+        "90d": 74.05,
+        "1y": 70.78
       }
     },
     {
@@ -1591,41 +1618,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 52.0,
-        "30d": 68.47,
-        "90d": 79.03,
-        "1y": 83.31
-      }
-    },
-    {
-      "ip": "181.209.119.114",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Cooperativa LA Ganadera Gral. Ramirez Ltda.agrop De Serv PU",
-      "domain": "114.119.209.181.in-addr.arpa",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 60.0,
-        "30d": 68.4,
-        "90d": 67.32,
-        "1y": 68.23
+        "24h": 66.0,
+        "30d": 68.54,
+        "90d": 78.98,
+        "1y": 83.31
       }
     },
     {
@@ -1641,18 +1641,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
@@ -1668,18 +1668,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.18,
-        "90d": 98.18,
-        "1y": 98.18
+        "24h": 98.0,
+        "30d": 98.09,
+        "90d": 98.09,
+        "1y": 98.09
       }
     },
     {
@@ -1722,18 +1722,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -1780,14 +1780,41 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
+        "30d": 98.73,
+        "90d": 98.73,
+        "1y": 98.73
+      }
+    },
+    {
+      "ip": "190.184.224.206",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Neophone Argentina SRL",
+      "domain": "190-184-224-206.giles.com.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 77.55,
+        "30d": 71.69,
+        "90d": 78.33,
+        "1y": 83.53
       }
     },
     {
@@ -1808,13 +1835,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.28,
-        "90d": 90.57,
-        "1y": 90.81
+        "30d": 97.44,
+        "90d": 90.61,
+        "1y": 90.84
       }
     },
     {
@@ -1830,18 +1857,45 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 86.0,
+        "30d": 72.86,
+        "90d": 78.28,
+        "1y": 77.79
+      }
+    },
+    {
+      "ip": "161.0.66.213",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Comunicaciones Y Servicios SRL",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 64.0,
-        "30d": 72.29,
-        "90d": 78.0,
-        "1y": 77.72
+        "24h": 58.0,
+        "30d": 53.58,
+        "90d": 53.58,
+        "1y": 53.58
       }
     },
     {
@@ -1860,15 +1914,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 54.0,
-        "30d": 56.03,
-        "90d": 49.36,
-        "1y": 53.94
+        "24h": 70.0,
+        "30d": 56.58,
+        "90d": 49.64,
+        "1y": 54.04
       }
     },
     {
@@ -1888,14 +1942,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 86.0,
-        "30d": 73.39,
-        "90d": 72.56,
-        "1y": 74.18
+        "24h": 88.0,
+        "30d": 73.57,
+        "90d": 72.8,
+        "1y": 74.22
       }
     },
     {
@@ -1919,10 +1973,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.84,
-        "90d": 98.84,
-        "1y": 98.84
+        "24h": 98.0,
+        "30d": 98.73,
+        "90d": 98.73,
+        "1y": 98.73
       }
     },
     {
@@ -1942,8 +1996,8 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -1969,8 +2023,8 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -1995,15 +2049,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
       }
     },
     {
@@ -2027,10 +2081,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 58.0,
-        "30d": 57.06,
-        "90d": 49.1,
-        "1y": 44.43
+        "24h": 60.0,
+        "30d": 57.09,
+        "90d": 49.43,
+        "1y": 44.63
       }
     },
     {
@@ -2049,42 +2103,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
-      }
-    },
-    {
-      "ip": "181.209.125.66",
-      "version": 4,
-      "country_code": "ar",
-      "country": "Argentina",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "Vicente Claudio Orlando",
-      "domain": "66.125.209.181.in-addr.arpa",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 50.98,
-        "30d": 54.5,
-        "90d": 48.0,
-        "1y": 43.5
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
@@ -2105,13 +2132,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.54,
+        "30d": 97.59,
         "90d": 98.71,
         "1y": 99.32
+      }
+    },
+    {
+      "ip": "181.209.104.234",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Guazu Group S.R.L",
+      "domain": "234.104.209.181.in-addr.arpa",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 78.0,
+        "30d": 78.49,
+        "90d": 80.78,
+        "1y": 81.88
       }
     },
     {
@@ -2127,7 +2181,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -2136,9 +2190,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
       }
     },
     {
@@ -2157,15 +2211,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 41.18,
-        "30d": 69.4,
-        "90d": 74.01,
-        "1y": 74.01
+        "24h": 76.0,
+        "30d": 70.15,
+        "90d": 74.3,
+        "1y": 74.3
+      }
+    },
+    {
+      "ip": "190.15.193.168",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Informática y Telecomunicaciones S.A",
+      "domain": "static.193.168.itcsa.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 66.0,
+        "30d": 69.55,
+        "90d": 70.71,
+        "1y": 49.9
       }
     },
     {
@@ -2181,7 +2262,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -2190,9 +2271,63 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.5,
-        "90d": 99.5,
-        "1y": 99.5
+        "30d": 99.52,
+        "90d": 99.52,
+        "1y": 99.52
+      }
+    },
+    {
+      "ip": "200.89.134.202",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Fibertel",
+      "domain": "mail.santamonica.com.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 62.0,
+        "30d": 63.22,
+        "90d": 59.26,
+        "1y": 59.04
+      }
+    },
+    {
+      "ip": "181.105.120.94",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Apolo -Gold-Telecom-Per",
+      "domain": "host94.181-105-120.telecom.net.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.0,
+        "30d": 38.29,
+        "90d": 33.06,
+        "1y": 25.05
       }
     },
     {
@@ -2217,8 +2352,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.14,
-        "90d": 98.74,
+        "30d": 97.19,
+        "90d": 98.75,
         "1y": 99.36
       }
     },
@@ -2235,7 +2370,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -2243,21 +2378,21 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.01,
-        "90d": 98.01,
-        "1y": 98.01
+        "24h": 98.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
       }
     },
     {
-      "ip": "186.0.171.147",
+      "ip": "170.244.57.7",
       "version": 4,
       "country_code": "ar",
       "country": "Argentina",
       "continent_code": "sa",
       "continent": "South America",
-      "organization": "Grupo Servicios Junin S.A",
-      "domain": "147.171.0.186.acerca.com.ar",
+      "organization": "Internet Services S.A.",
+      "domain": "7-57-244-170.is.net.ar",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -2265,15 +2400,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 32.0,
-        "30d": 28.45,
-        "90d": 17.49,
-        "1y": 12.3
+        "24h": 42.0,
+        "30d": 38.2,
+        "90d": 37.11,
+        "1y": 33.78
       }
     },
     {
@@ -2293,14 +2428,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 70.59,
-        "30d": 91.2,
-        "90d": 77.03,
-        "1y": 71.16
+        "24h": 100.0,
+        "30d": 91.36,
+        "90d": 77.25,
+        "1y": 71.25
       }
     },
     {
@@ -2320,14 +2455,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -2351,10 +2486,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
+        "24h": 96.0,
+        "30d": 98.41,
+        "90d": 98.41,
+        "1y": 98.41
       }
     },
     {
@@ -2405,10 +2540,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
+        "24h": 98.0,
+        "30d": 98.57,
+        "90d": 98.57,
+        "1y": 98.57
       }
     },
     {
@@ -2424,18 +2559,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "24h": 98.0,
+        "30d": 99.52,
+        "90d": 99.52,
+        "1y": 99.52
       }
     },
     {
@@ -2454,15 +2589,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 62.0,
-        "30d": 57.57,
-        "90d": 54.8,
-        "1y": 54.44
+        "24h": 68.0,
+        "30d": 57.99,
+        "90d": 55.12,
+        "1y": 54.52
       }
     },
     {
@@ -2482,14 +2617,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.09,
-        "90d": 77.13,
-        "1y": 90.93
+        "30d": 95.18,
+        "90d": 77.91,
+        "1y": 90.96
       }
     },
     {
@@ -2509,12 +2644,12 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.55,
+        "30d": 97.59,
         "90d": 98.93,
         "1y": 99.42
       }
@@ -2532,18 +2667,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 29.41,
-        "30d": 52.1,
-        "90d": 56.55,
-        "1y": 54.54
+        "24h": 42.86,
+        "30d": 52.16,
+        "90d": 56.82,
+        "1y": 54.56
       }
     },
     {
@@ -2559,18 +2694,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.84,
-        "90d": 97.84,
-        "1y": 97.84
+        "24h": 98.0,
+        "30d": 97.77,
+        "90d": 97.77,
+        "1y": 97.77
       }
     },
     {
@@ -2591,13 +2726,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.78,
-        "90d": 68.12,
-        "1y": 17.76
+        "30d": 95.1,
+        "90d": 70.69,
+        "1y": 18.23
       }
     },
     {
@@ -2618,13 +2753,40 @@
       "blocking": {
         "ads": false,
         "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 96.0,
+        "30d": 97.45,
+        "90d": 93.98,
+        "1y": 96.1
+      }
+    },
+    {
+      "ip": "186.5.211.1",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Asociacion De Cooperativas RED Digital SUR Limitada",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 92.16,
-        "30d": 97.48,
-        "90d": 93.88,
-        "1y": 96.1
+        "24h": 84.0,
+        "30d": 71.96,
+        "90d": 74.15,
+        "1y": 63.75
       }
     },
     {
@@ -2640,7 +2802,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -2649,9 +2811,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.67,
-        "90d": 99.67,
-        "1y": 99.67
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
       }
     },
     {
@@ -2672,13 +2834,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -2702,10 +2864,64 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "24h": 98.0,
+        "30d": 99.68,
+        "90d": 99.68,
+        "1y": 99.68
+      }
+    },
+    {
+      "ip": "190.111.207.83",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "CPS",
+      "domain": "host83.207.111.190.cps.com.ar",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 66.0,
+        "30d": 61.41,
+        "90d": 59.87,
+        "1y": 57.72
+      }
+    },
+    {
+      "ip": "200.55.240.238",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Servicios y Telecomunicaciones S.A",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 36.0,
+        "30d": 82.13,
+        "90d": 61.26,
+        "1y": 65.34
       }
     },
     {
@@ -2730,19 +2946,19 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
-      "ip": "45.228.19.18",
+      "ip": "138.97.177.27",
       "version": 4,
       "country_code": "ar",
       "country": "Argentina",
       "continent_code": "sa",
       "continent": "South America",
-      "organization": "COOPERATIVA DE AGUA, ENERGIA Y OTROS SERVICIOS COMUNITARIOS DE DOS DE MAYO LTDA",
+      "organization": "Cable Televisora Color",
       "domain": null,
       "trusted": false,
       "anycast": false,
@@ -2752,14 +2968,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 58.82,
-        "30d": 52.32,
-        "90d": 54.76,
-        "1y": 52.06
+        "24h": 26.0,
+        "30d": 28.34,
+        "90d": 39.56,
+        "1y": 54.84
       }
     },
     {
@@ -2779,14 +2995,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 76.47,
-        "30d": 65.4,
-        "90d": 59.27,
-        "1y": 78.15
+        "24h": 80.0,
+        "30d": 65.53,
+        "90d": 59.5,
+        "1y": 78.14
       }
     },
     {
@@ -2805,15 +3021,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 82.35,
-        "30d": 75.64,
-        "90d": 76.22,
-        "1y": 75.32
+        "24h": 93.88,
+        "30d": 75.98,
+        "90d": 76.41,
+        "1y": 75.39
       }
     },
     {
@@ -2844,6 +3060,33 @@
       }
     },
     {
+      "ip": "168.197.201.34",
+      "version": 4,
+      "country_code": "ar",
+      "country": "Argentina",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Ugalde Juan Ignacio",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 68.0,
+        "30d": 62.81,
+        "90d": 62.0,
+        "1y": 38.43
+      }
+    },
+    {
       "ip": "161.0.75.127",
       "version": 4,
       "country_code": "ar",
@@ -2864,10 +3107,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.01,
-        "90d": 98.01,
-        "1y": 98.01
+        "24h": 98.0,
+        "30d": 97.93,
+        "90d": 97.93,
+        "1y": 97.93
       }
     },
     {
@@ -2887,14 +3130,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.84,
-        "90d": 97.84,
-        "1y": 97.84
+        "24h": 98.0,
+        "30d": 97.77,
+        "90d": 97.77,
+        "1y": 97.77
       }
     },
     {
@@ -2914,14 +3157,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     },
     {
@@ -2940,14 +3183,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 80.0,
-        "30d": 65.51,
-        "90d": 66.77,
+        "24h": 70.0,
+        "30d": 65.13,
+        "90d": 66.74,
         "1y": 61.02
       }
     },
@@ -2964,18 +3207,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.67,
-        "90d": 98.67,
-        "1y": 98.67
+        "24h": 98.0,
+        "30d": 98.57,
+        "90d": 98.57,
+        "1y": 98.57
       }
     },
     {
@@ -2994,15 +3237,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.34,
-        "90d": 98.34,
-        "1y": 98.34
+        "24h": 98.0,
+        "30d": 98.25,
+        "90d": 98.25,
+        "1y": 98.25
       }
     },
     {
@@ -3027,9 +3270,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.83,
-        "90d": 99.83,
-        "1y": 99.83
+        "30d": 99.84,
+        "90d": 99.84,
+        "1y": 99.84
       }
     }
   ]

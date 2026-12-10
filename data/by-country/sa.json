@@ -4,8 +4,8 @@
     "country_name": "Saudi Arabia",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-09T18:02:32Z",
-    "total_servers": 5
+    "generated_at": "2026-12-10T06:21:27Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -51,14 +51,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.9,
-        "90d": 99.11,
+        "90d": 99.12,
         "1y": 99.67
       }
     },
@@ -90,33 +90,6 @@
       }
     },
     {
-      "ip": "212.26.7.10",
-      "version": 4,
-      "country_code": "sa",
-      "country": "Saudi Arabia",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Security Forces Hospital",
-      "domain": "dns3.sfh.med.sa",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 88.24,
-        "30d": 97.24,
-        "90d": 97.45,
-        "1y": 66.93
-      }
-    },
-    {
       "ip": "85.194.70.174",
       "version": 4,
       "country_code": "sa",
@@ -132,15 +105,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 99.49,
-        "90d": 99.26,
-        "1y": 99.7
+        "24h": 98.0,
+        "30d": 99.4,
+        "90d": 99.23,
+        "1y": 99.69
       }
     }
   ]

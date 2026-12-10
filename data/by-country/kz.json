@@ -4,8 +4,8 @@
     "country_name": "Kazakhstan",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-09T18:02:32Z",
-    "total_servers": 8
+    "generated_at": "2026-12-10T06:21:27Z",
+    "total_servers": 11
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 82.0,
-        "30d": 84.56,
-        "90d": 82.39,
-        "1y": 84.54
+        "24h": 94.0,
+        "30d": 84.72,
+        "90d": 82.54,
+        "1y": 84.57
       }
     },
     {
@@ -51,15 +51,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 64.0,
-        "30d": 69.22,
-        "90d": 68.93,
-        "1y": 65.94
+        "24h": 76.0,
+        "30d": 69.25,
+        "90d": 69.03,
+        "1y": 65.99
       }
     },
     {
@@ -75,7 +75,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -83,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 42.0,
-        "30d": 55.32,
-        "90d": 63.94,
-        "1y": 60.61
+        "24h": 58.0,
+        "30d": 55.38,
+        "90d": 63.97,
+        "1y": 60.63
       }
     },
     {
@@ -105,15 +105,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 98.0,
-        "30d": 93.15,
-        "90d": 81.1,
-        "1y": 78.31
+        "24h": 94.0,
+        "30d": 93.07,
+        "90d": 81.26,
+        "1y": 78.35
+      }
+    },
+    {
+      "ip": "109.248.157.118",
+      "version": 4,
+      "country_code": "kz",
+      "country": "Kazakhstan",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Uplink LLC",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.0,
+        "30d": 23.9,
+        "90d": 16.85,
+        "1y": 13.42
       }
     },
     {
@@ -133,14 +160,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 90.2,
-        "30d": 94.78,
-        "90d": 93.28,
-        "1y": 90.64
+        "24h": 98.0,
+        "30d": 94.87,
+        "90d": 93.42,
+        "1y": 90.67
       }
     },
     {
@@ -161,13 +188,13 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 86.0,
-        "30d": 88.34,
-        "90d": 83.02,
-        "1y": 81.66
+        "24h": 90.0,
+        "30d": 88.44,
+        "90d": 83.17,
+        "1y": 81.7
       }
     },
     {
@@ -191,10 +218,64 @@
         "adult": true
       },
       "uptime": {
-        "24h": 98.04,
-        "30d": 94.27,
-        "90d": 96.57,
-        "1y": 97.45
+        "24h": 100.0,
+        "30d": 94.37,
+        "90d": 96.58,
+        "1y": 97.46
+      }
+    },
+    {
+      "ip": "212.154.228.178",
+      "version": 4,
+      "country_code": "kz",
+      "country": "Kazakhstan",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Kazakhmys",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 32.0,
+        "30d": 39.6,
+        "90d": 51.37,
+        "1y": 51.37
+      }
+    },
+    {
+      "ip": "178.22.173.166",
+      "version": 4,
+      "country_code": "kz",
+      "country": "Kazakhstan",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Transtelecom Uralsk Network",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 56.0,
+        "30d": 42.55,
+        "90d": 52.97,
+        "1y": 55.38
       }
     },
     {
@@ -210,18 +291,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 50.98,
-        "30d": 82.29,
-        "90d": 78.95,
-        "1y": 69.13
+        "24h": 30.0,
+        "30d": 80.5,
+        "90d": 78.39,
+        "1y": 68.97
       }
     }
   ]
