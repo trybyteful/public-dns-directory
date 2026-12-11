@@ -4,8 +4,8 @@
     "country_name": "Morocco",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-11T06:21:13Z",
-    "total_servers": 6
+    "generated_at": "2026-12-11T18:02:44Z",
+    "total_servers": 5
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 89.06,
-        "30d": 92.74,
-        "90d": 92.4,
-        "1y": 94.58
+        "24h": 79.37,
+        "30d": 92.11,
+        "90d": 92.28,
+        "1y": 94.51
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
+        "24h": 98.41,
         "30d": 94.87,
-        "90d": 92.94,
-        "1y": 83.12
+        "90d": 92.98,
+        "1y": 83.26
       }
     },
     {
@@ -74,7 +74,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
@@ -83,37 +83,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 96.88,
-        "30d": 88.48,
-        "90d": 80.83,
-        "1y": 61.25
-      }
-    },
-    {
-      "ip": "81.192.193.223",
-      "version": 4,
-      "country_code": "ma",
-      "country": "Morocco",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "IAM",
-      "domain": "adsl-223-193-192-81.adsl.iam.net.ma",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 59.38,
-        "30d": 40.29,
-        "90d": 36.62,
-        "1y": 17.41
+        "24h": 96.83,
+        "30d": 88.83,
+        "90d": 81.54,
+        "1y": 62.29
       }
     },
     {
@@ -134,13 +107,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.44,
-        "30d": 94.0,
-        "90d": 90.99,
-        "1y": 84.98
+        "24h": 95.24,
+        "30d": 93.82,
+        "90d": 90.98,
+        "1y": 85.01
       }
     },
     {
@@ -160,14 +133,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 98.44,
-        "30d": 90.13,
-        "90d": 89.29,
-        "1y": 95.56
+        "24h": 96.83,
+        "30d": 90.21,
+        "90d": 89.3,
+        "1y": 95.55
       }
     }
   ]
