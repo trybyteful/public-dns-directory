@@ -4,7 +4,7 @@
     "country_name": "New Zealand",
     "continent_code": "oc",
     "continent_name": "Oceania",
-    "generated_at": "2026-12-11T18:02:44Z",
+    "generated_at": "2026-12-12T06:18:58Z",
     "total_servers": 2
   },
   "resolvers": [
@@ -26,13 +26,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 49.21,
-        "30d": 73.86,
-        "90d": 85.63,
-        "1y": 91.3
+        "24h": 95.0,
+        "30d": 74.23,
+        "90d": 85.76,
+        "1y": 91.33
       }
     },
     {
@@ -48,18 +48,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 76.19,
-        "30d": 80.13,
-        "90d": 81.79,
-        "1y": 84.89
+        "24h": 85.0,
+        "30d": 80.22,
+        "90d": 81.91,
+        "1y": 84.91
       }
     }
   ]
