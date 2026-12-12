@@ -4,7 +4,7 @@
     "country_name": "Mozambique",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-12T06:18:58Z",
+    "generated_at": "2026-12-12T18:02:19Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": true
+        "malware": true,
+        "adult": false
       },
       "uptime": {
-        "24h": 71.67,
-        "30d": 65.04,
-        "90d": 60.78,
-        "1y": 54.04
+        "24h": 77.05,
+        "30d": 65.8,
+        "90d": 61.29,
+        "1y": 54.25
       }
     }
   ]
