@@ -4,7 +4,7 @@
     "country_name": "French Polynesia",
     "continent_code": "oc",
     "continent_name": "Oceania",
-    "generated_at": "2026-12-12T18:02:19Z",
+    "generated_at": "2026-12-13T06:19:10Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -20,19 +20,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
-        "validating": true
+        "aware": false,
+        "validating": false
       },
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 95.08,
-        "30d": 85.4,
-        "90d": 71.53,
-        "1y": 74.81
+        "24h": 80.65,
+        "30d": 85.79,
+        "90d": 71.31,
+        "1y": 74.76
       }
     }
   ]

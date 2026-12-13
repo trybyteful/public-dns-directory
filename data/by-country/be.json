@@ -4,7 +4,7 @@
     "country_name": "Belgium",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-12T18:02:19Z",
+    "generated_at": "2026-12-13T06:19:10Z",
     "total_servers": 3
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 63.53,
-        "90d": 82.88,
-        "1y": 93.54
+        "30d": 65.12,
+        "90d": 82.99,
+        "1y": 93.56
       }
     },
     {
@@ -53,13 +53,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.36,
-        "30d": 97.41,
-        "90d": 94.76,
-        "1y": 97.19
+        "24h": 100.0,
+        "30d": 97.72,
+        "90d": 94.79,
+        "1y": 97.2
       }
     },
     {
@@ -79,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 95.08,
-        "30d": 88.91,
-        "90d": 88.6,
-        "1y": 92.85
+        "24h": 91.94,
+        "30d": 89.07,
+        "90d": 88.65,
+        "1y": 92.84
       }
     }
   ]
