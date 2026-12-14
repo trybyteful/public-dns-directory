@@ -4,7 +4,7 @@
     "country_name": "Azerbaijan",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-13T06:19:10Z",
+    "generated_at": "2026-12-14T06:28:36Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": false
+        "ads": false,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 32.26,
-        "30d": 61.84,
-        "90d": 51.36,
-        "1y": 39.96
+        "24h": 57.63,
+        "30d": 62.57,
+        "90d": 51.58,
+        "1y": 40.13
       }
     }
   ]

@@ -4,10 +4,37 @@
     "country_name": "Rwanda",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-13T18:02:58Z",
-    "total_servers": 1
+    "generated_at": "2026-12-14T06:28:36Z",
+    "total_servers": 2
   },
   "resolvers": [
+    {
+      "ip": "41.215.248.143",
+      "version": 4,
+      "country_code": "rw",
+      "country": "Rwanda",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "LTR",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 27.12,
+        "30d": 30.14,
+        "90d": 19.68,
+        "1y": 15.01
+      }
+    },
     {
       "ip": "197.243.90.62",
       "version": 4,
@@ -25,14 +52,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 78.33,
-        "30d": 59.69,
-        "90d": 59.61,
-        "1y": 40.85
+        "24h": 69.49,
+        "30d": 59.91,
+        "90d": 59.6,
+        "1y": 40.95
       }
     }
   ]

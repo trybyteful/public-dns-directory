@@ -4,8 +4,8 @@
     "country_name": "Greece",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-13T18:02:58Z",
-    "total_servers": 23
+    "generated_at": "2026-12-14T06:28:36Z",
+    "total_servers": 20
   },
   "resolvers": [
     {
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 49.65,
-        "90d": 33.26,
-        "1y": 23.46
+        "24h": 96.61,
+        "30d": 50.91,
+        "90d": 34.07,
+        "1y": 23.81
       }
     },
     {
@@ -51,15 +51,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 96.67,
-        "30d": 87.34,
-        "90d": 75.17,
-        "1y": 69.02
+        "24h": 91.53,
+        "30d": 87.26,
+        "90d": 75.43,
+        "1y": 69.09
       }
     },
     {
@@ -84,36 +84,36 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 72.92,
-        "90d": 43.96,
-        "1y": 37.58
+        "30d": 74.32,
+        "90d": 44.49,
+        "1y": 37.81
       }
     },
     {
-      "ip": "79.129.93.46",
+      "ip": "79.129.204.120",
       "version": 4,
       "country_code": "gr",
       "country": "Greece",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "OTEnet",
-      "domain": "ocv8o9.static.otenet.gr",
+      "organization": "OTEnet S.A.",
+      "domain": "dtri28.static.otenet.gr",
       "trusted": false,
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 90.0,
-        "30d": 88.06,
-        "90d": 87.9,
-        "1y": 82.92
+        "24h": 54.24,
+        "30d": 32.76,
+        "90d": 29.8,
+        "1y": 38.54
       }
     },
     {
@@ -137,10 +137,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 88.69,
-        "90d": 89.37,
-        "1y": 90.45
+        "24h": 98.31,
+        "30d": 88.76,
+        "90d": 89.43,
+        "1y": 90.48
       }
     },
     {
@@ -156,18 +156,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 78.33,
-        "30d": 71.72,
-        "90d": 75.45,
-        "1y": 61.55
+        "24h": 71.19,
+        "30d": 71.59,
+        "90d": 75.29,
+        "1y": 61.58
       }
     },
     {
@@ -187,14 +187,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.33,
-        "30d": 97.4,
-        "90d": 89.73,
-        "1y": 91.04
+        "24h": 100.0,
+        "30d": 97.47,
+        "90d": 89.8,
+        "1y": 91.07
       }
     },
     {
@@ -215,13 +215,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 93.33,
-        "30d": 83.66,
-        "90d": 82.59,
-        "1y": 83.0
+        "24h": 84.75,
+        "30d": 83.36,
+        "90d": 82.48,
+        "1y": 82.98
       }
     },
     {
@@ -236,6 +236,33 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 65.64,
+        "90d": 43.49,
+        "1y": 37.11
+      }
+    },
+    {
+      "ip": "79.129.58.166",
+      "version": 4,
+      "country_code": "gr",
+      "country": "Greece",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "OTEnet S.A.",
+      "domain": "o17rvr.static.otenet.gr",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
         "aware": true,
         "validating": true
       },
@@ -245,10 +272,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 64.62,
-        "90d": 42.61,
-        "1y": 36.87
+        "24h": 49.15,
+        "30d": 45.8,
+        "90d": 33.9,
+        "1y": 33.83
       }
     },
     {
@@ -267,42 +294,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 68.09,
-        "90d": 49.44,
-        "1y": 36.13
-      }
-    },
-    {
-      "ip": "62.74.216.213",
-      "version": 4,
-      "country_code": "gr",
-      "country": "Greece",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "KepaAnem",
-      "domain": "dumy213.panafonet.gr",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 55.0,
-        "30d": 56.32,
-        "90d": 58.51,
-        "1y": 73.86
+        "30d": 68.77,
+        "90d": 50.02,
+        "1y": 36.43
       }
     },
     {
@@ -322,14 +322,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.19,
-        "90d": 96.96,
-        "1y": 98.62
+        "30d": 99.2,
+        "90d": 96.98,
+        "1y": 98.63
       }
     },
     {
@@ -345,16 +345,16 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.33,
-        "30d": 98.39,
+        "24h": 98.31,
+        "30d": 98.41,
         "90d": 99.37,
         "1y": 99.75
       }
@@ -375,42 +375,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 95.0,
-        "30d": 76.12,
-        "90d": 79.13,
-        "1y": 78.38
-      }
-    },
-    {
-      "ip": "80.107.92.133",
-      "version": 4,
-      "country_code": "gr",
-      "country": "Greece",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Ote SA",
-      "domain": "triaridi.static.otenet.gr",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 50.0,
-        "30d": 40.48,
-        "90d": 30.7,
-        "1y": 27.97
+        "24h": 91.53,
+        "30d": 76.37,
+        "90d": 79.11,
+        "1y": 78.4
       }
     },
     {
@@ -430,68 +403,41 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 90.57,
-        "90d": 74.31,
-        "1y": 42.45
+        "30d": 91.72,
+        "90d": 76.47,
+        "1y": 44.83
       }
     },
     {
-      "ip": "94.67.127.88",
+      "ip": "79.129.102.118",
       "version": 4,
       "country_code": "gr",
       "country": "Greece",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "OTEnet S.A.",
-      "domain": "host8.eunice.ondsl.gr",
+      "organization": "Ote SA (Hellenic Telecommunications Organisation)",
+      "domain": "hell18.static.otenet.gr",
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 38.33,
-        "30d": 35.57,
-        "90d": 29.57,
-        "1y": 26.72
-      }
-    },
-    {
-      "ip": "2.85.181.242",
-      "version": 4,
-      "country_code": "gr",
-      "country": "Greece",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Ote SA",
-      "domain": "242.181.85.2.static.otenet.gr",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.33,
-        "30d": 84.83,
-        "90d": 70.45,
-        "1y": 65.36
+        "24h": 52.54,
+        "30d": 35.13,
+        "90d": 27.81,
+        "1y": 23.35
       }
     },
     {
@@ -515,37 +461,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
+        "24h": 98.31,
         "30d": 93.36,
-        "90d": 86.33,
-        "1y": 79.54
-      }
-    },
-    {
-      "ip": "62.74.157.85",
-      "version": 4,
-      "country_code": "gr",
-      "country": "Greece",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Trastor",
-      "domain": "dyn85.xan1.nas.panafonet.gr",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 56.67,
-        "30d": 58.53,
-        "90d": 43.29,
-        "1y": 41.34
+        "90d": 86.37,
+        "1y": 79.63
       }
     },
     {
@@ -570,25 +489,25 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.22,
-        "90d": 98.15,
+        "30d": 97.26,
+        "90d": 98.16,
         "1y": 99.14
       }
     },
     {
-      "ip": "195.167.86.34",
+      "ip": "212.251.32.202",
       "version": 4,
       "country_code": "gr",
       "country": "Greece",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Ote SA (Hellenic Telecommunications Organisation)",
-      "domain": "34.86.167.195.static.otenet.gr",
+      "organization": "Forthnet",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
-        "validating": true
+        "aware": true,
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -596,10 +515,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 96.67,
-        "30d": 76.48,
-        "90d": 74.06,
-        "1y": 74.17
+        "24h": 86.44,
+        "30d": 94.52,
+        "90d": 89.48,
+        "1y": 85.36
       }
     },
     {
@@ -618,15 +537,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 95.0,
-        "30d": 92.73,
-        "90d": 90.94,
-        "1y": 88.09
+        "24h": 94.92,
+        "30d": 92.83,
+        "90d": 90.96,
+        "1y": 88.11
       }
     }
   ]

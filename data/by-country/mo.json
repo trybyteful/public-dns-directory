@@ -4,8 +4,8 @@
     "country_name": "Macao",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-13T18:02:58Z",
-    "total_servers": 4
+    "generated_at": "2026-12-14T06:28:36Z",
+    "total_servers": 5
   },
   "resolvers": [
     {
@@ -21,12 +21,12 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": false
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 96.67,
-        "30d": 91.74,
-        "90d": 84.88,
-        "1y": 85.34
+        "24h": 96.61,
+        "30d": 91.95,
+        "90d": 85.05,
+        "1y": 85.4
       }
     },
     {
@@ -80,13 +80,40 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.1,
-        "90d": 98.5,
-        "1y": 97.93
+        "30d": 99.2,
+        "90d": 98.51,
+        "1y": 97.94
+      }
+    },
+    {
+      "ip": "182.93.25.100",
+      "version": 4,
+      "country_code": "mo",
+      "country": "Macao",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "CTM Internet Service",
+      "domain": "n18293z25l100.static.ctmip.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 49.15,
+        "30d": 70.27,
+        "90d": 78.28,
+        "1y": 80.63
       }
     },
     {
@@ -107,13 +134,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 61.67,
-        "30d": 79.62,
-        "90d": 79.44,
-        "1y": 89.93
+        "24h": 69.49,
+        "30d": 79.29,
+        "90d": 79.32,
+        "1y": 89.88
       }
     }
   ]
