@@ -4,10 +4,37 @@
     "country_name": "Namibia",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-15T06:21:39Z",
-    "total_servers": 2
+    "generated_at": "2026-12-15T18:03:11Z",
+    "total_servers": 3
   },
   "resolvers": [
+    {
+      "ip": "77.220.1.124",
+      "version": 4,
+      "country_code": "na",
+      "country": "Namibia",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Witel",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 64.0,
+        "30d": 67.38,
+        "90d": 76.64,
+        "1y": 81.71
+      }
+    },
     {
       "ip": "41.218.90.154",
       "version": 4,
@@ -24,15 +51,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
+        "24h": 98.0,
         "30d": 95.59,
-        "90d": 88.34,
-        "1y": 93.44
+        "90d": 88.65,
+        "1y": 93.45
       }
     },
     {
@@ -56,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.82,
-        "90d": 92.38,
-        "1y": 74.29
+        "24h": 98.0,
+        "30d": 98.75,
+        "90d": 92.56,
+        "1y": 74.7
       }
     }
   ]

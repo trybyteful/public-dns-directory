@@ -4,8 +4,8 @@
     "country_name": "Macao",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-15T06:21:39Z",
-    "total_servers": 6
+    "generated_at": "2026-12-15T18:03:11Z",
+    "total_servers": 8
   },
   "resolvers": [
     {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 50.0,
-        "30d": 66.64,
-        "90d": 78.95,
-        "1y": 81.79
+        "24h": 88.0,
+        "30d": 66.98,
+        "90d": 79.23,
+        "1y": 81.84
       }
     },
     {
@@ -51,8 +51,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
@@ -79,13 +79,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 42.59,
-        "30d": 69.14,
-        "90d": 79.77,
+        "24h": 80.0,
+        "30d": 69.18,
+        "90d": 79.88,
         "1y": 81.82
       }
     },
@@ -106,14 +106,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": false
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 92.59,
-        "30d": 91.96,
-        "90d": 85.7,
-        "1y": 85.44
+        "24h": 98.0,
+        "30d": 92.21,
+        "90d": 85.97,
+        "1y": 85.48
       }
     },
     {
@@ -138,9 +138,36 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.22,
-        "90d": 98.52,
+        "30d": 99.32,
+        "90d": 98.53,
         "1y": 97.95
+      }
+    },
+    {
+      "ip": "182.93.25.100",
+      "version": 4,
+      "country_code": "mo",
+      "country": "Macao",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "CTM Internet Service",
+      "domain": "n18293z25l100.static.ctmip.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 74.0,
+        "30d": 68.49,
+        "90d": 77.75,
+        "1y": 80.39
       }
     },
     {
@@ -160,14 +187,41 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 42.59,
-        "30d": 66.98,
-        "90d": 78.02,
-        "1y": 80.58
+        "24h": 78.0,
+        "30d": 67.04,
+        "90d": 78.13,
+        "1y": 80.59
+      }
+    },
+    {
+      "ip": "202.175.113.124",
+      "version": 4,
+      "country_code": "mo",
+      "country": "Macao",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "CTM Internet Service",
+      "domain": "z113l124.static.ctm.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 74.0,
+        "30d": 78.42,
+        "90d": 79.08,
+        "1y": 89.73
       }
     }
   ]

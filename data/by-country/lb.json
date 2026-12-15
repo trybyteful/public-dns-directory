@@ -4,8 +4,8 @@
     "country_name": "Lebanon",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-15T06:21:39Z",
-    "total_servers": 4
+    "generated_at": "2026-12-15T18:03:11Z",
+    "total_servers": 5
   },
   "resolvers": [
     {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 42.59,
-        "30d": 54.97,
-        "90d": 52.76,
-        "1y": 60.26
+        "24h": 52.0,
+        "30d": 54.79,
+        "90d": 52.85,
+        "1y": 60.25
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 33.33,
-        "30d": 53.59,
-        "90d": 70.05,
-        "1y": 72.31
+        "24h": 32.0,
+        "30d": 52.83,
+        "90d": 69.86,
+        "1y": 72.13
       }
     },
     {
@@ -74,19 +74,46 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 53.7,
-        "30d": 67.24,
-        "90d": 56.35,
-        "1y": 47.49
+        "24h": 44.0,
+        "30d": 67.21,
+        "90d": 56.47,
+        "1y": 47.53
+      }
+    },
+    {
+      "ip": "212.28.238.145",
+      "version": 4,
+      "country_code": "lb",
+      "country": "Lebanon",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "dsl1M",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 26.0,
+        "30d": 34.62,
+        "90d": 23.15,
+        "1y": 15.5
       }
     },
     {
@@ -105,15 +132,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 22.22,
-        "30d": 51.1,
-        "90d": 37.49,
-        "1y": 26.49
+        "24h": 38.0,
+        "30d": 51.35,
+        "90d": 37.73,
+        "1y": 26.58
       }
     }
   ]
