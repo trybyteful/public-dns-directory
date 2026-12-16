@@ -4,10 +4,37 @@
     "country_name": "Honduras",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-15T18:03:11Z",
+    "generated_at": "2026-12-16T06:15:54Z",
     "total_servers": 3
   },
   "resolvers": [
+    {
+      "ip": "190.124.166.45",
+      "version": 4,
+      "country_code": "hn",
+      "country": "Honduras",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "REYTEL",
+      "domain": "block166-static45.reytelhn.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 77.08,
+        "30d": 69.26,
+        "90d": 76.32,
+        "1y": 76.39
+      }
+    },
     {
       "ip": "190.11.225.2",
       "version": 4,
@@ -30,9 +57,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.57,
-        "90d": 97.16,
-        "1y": 93.36
+        "30d": 99.58,
+        "90d": 97.2,
+        "1y": 93.38
       }
     },
     {
@@ -51,42 +78,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 90.0,
-        "30d": 93.66,
-        "90d": 85.22,
-        "1y": 93.73
-      }
-    },
-    {
-      "ip": "190.5.81.230",
-      "version": 4,
-      "country_code": "hn",
-      "country": "Honduras",
-      "continent_code": "na",
-      "continent": "North America",
-      "organization": "LIBERTY NETWORKS HONDURAS, SOCIEDAD DE RESPONSABILIDAD LIMITADA",
-      "domain": "190.5.81.230.multidatahn.net",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 40.0,
-        "30d": 62.33,
-        "90d": 61.6,
-        "1y": 59.5
+        "24h": 91.67,
+        "30d": 93.63,
+        "90d": 85.3,
+        "1y": 93.72
       }
     }
   ]

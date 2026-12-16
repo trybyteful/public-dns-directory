@@ -4,7 +4,7 @@
     "country_name": "Montenegro",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-15T18:03:11Z",
+    "generated_at": "2026-12-16T06:15:54Z",
     "total_servers": 2
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 64.0,
-        "30d": 66.35,
-        "90d": 66.87,
-        "1y": 63.11
+        "24h": 60.42,
+        "30d": 66.3,
+        "90d": 66.95,
+        "1y": 63.13
       }
     },
     {
@@ -56,10 +56,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 95.72,
-        "90d": 89.01,
-        "1y": 76.35
+        "24h": 95.83,
+        "30d": 95.59,
+        "90d": 89.05,
+        "1y": 76.39
       }
     }
   ]
