@@ -4,8 +4,8 @@
     "country_name": "Maldives",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-16T06:15:54Z",
-    "total_servers": 2
+    "generated_at": "2026-12-16T18:02:24Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -25,25 +25,25 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 52.08,
-        "30d": 67.3,
-        "90d": 67.12,
-        "1y": 64.99
+        "24h": 47.83,
+        "30d": 67.02,
+        "90d": 66.99,
+        "1y": 64.93
       }
     },
     {
-      "ip": "123.176.4.39",
+      "ip": "123.176.27.94",
       "version": 4,
       "country_code": "mv",
       "country": "Maldives",
       "continent_code": "as",
       "continent": "Asia",
-      "organization": "Dhiraagu",
-      "domain": "123-176-4-39.7642.net.mv",
+      "organization": "Dhiraagu Leased",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -51,15 +51,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 43.75,
-        "30d": 41.9,
-        "90d": 47.84,
-        "1y": 50.6
+        "24h": 26.09,
+        "30d": 30.23,
+        "90d": 28.66,
+        "1y": 21.66
+      }
+    },
+    {
+      "ip": "216.183.210.171",
+      "version": 4,
+      "country_code": "mv",
+      "country": "Maldives",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Ooredoo Maldives Plc",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.96,
+        "30d": 31.2,
+        "90d": 22.28,
+        "1y": 21.23
       }
     }
   ]

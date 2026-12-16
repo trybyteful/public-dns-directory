@@ -4,10 +4,37 @@
     "country_name": "Guinea",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-15T06:21:39Z",
-    "total_servers": 1
+    "generated_at": "2026-12-16T18:02:24Z",
+    "total_servers": 2
   },
   "resolvers": [
+    {
+      "ip": "41.191.220.77",
+      "version": 4,
+      "country_code": "gn",
+      "country": "Guinea",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "ETI SA",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 63.04,
+        "30d": 62.22,
+        "90d": 58.27,
+        "1y": 57.78
+      }
+    },
     {
       "ip": "41.79.237.84",
       "version": 4,
@@ -24,15 +51,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 50.0,
-        "30d": 35.14,
-        "90d": 54.92,
-        "1y": 61.38
+        "24h": 21.74,
+        "30d": 34.2,
+        "90d": 54.3,
+        "1y": 61.11
       }
     }
   ]
