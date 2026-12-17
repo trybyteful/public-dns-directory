@@ -4,35 +4,35 @@
     "country_name": "Nepal",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-17T06:16:27Z",
+    "generated_at": "2026-12-17T18:02:09Z",
     "total_servers": 2
   },
   "resolvers": [
     {
-      "ip": "110.44.112.19",
+      "ip": "103.137.10.193",
       "version": 4,
       "country_code": "np",
       "country": "Nepal",
       "continent_code": "as",
       "continent": "Asia",
-      "organization": "Vianet Communications Pvt. Ltd",
-      "domain": "jmp.vianet.com.np",
+      "organization": "Prime Network Pvt.ltd",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 91.49,
-        "30d": 76.29,
-        "90d": 74.11,
-        "1y": 87.33
+        "24h": 65.45,
+        "30d": 72.45,
+        "90d": 68.44,
+        "1y": 45.4
       }
     },
     {
@@ -53,13 +53,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.76,
-        "90d": 96.85,
-        "1y": 95.95
+        "30d": 94.87,
+        "90d": 96.87,
+        "1y": 95.97
       }
     }
   ]
