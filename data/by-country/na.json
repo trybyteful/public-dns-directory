@@ -4,7 +4,7 @@
     "country_name": "Namibia",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-16T18:02:24Z",
+    "generated_at": "2026-12-17T06:16:27Z",
     "total_servers": 2
   },
   "resolvers": [
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 86.96,
-        "30d": 95.24,
-        "90d": 88.65,
-        "1y": 93.4
+        "30d": 94.92,
+        "90d": 88.51,
+        "1y": 93.36
       }
     },
     {
@@ -47,7 +47,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
@@ -57,9 +57,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.9,
-        "90d": 92.96,
-        "1y": 75.59
+        "30d": 99.02,
+        "90d": 93.12,
+        "1y": 76.03
       }
     }
   ]
