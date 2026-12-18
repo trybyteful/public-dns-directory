@@ -4,8 +4,8 @@
     "country_name": "Trinidad and Tobago",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-17T18:02:09Z",
-    "total_servers": 5
+    "generated_at": "2026-12-18T06:16:12Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -24,7 +24,7 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
@@ -51,14 +51,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.25,
-        "90d": 95.22,
+        "30d": 96.4,
+        "90d": 95.25,
         "1y": 98.32
       }
     },
@@ -106,7 +106,7 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
@@ -114,33 +114,6 @@
         "30d": 99.84,
         "90d": 99.93,
         "1y": 99.94
-      }
-    },
-    {
-      "ip": "200.1.104.36",
-      "version": 4,
-      "country_code": "tt",
-      "country": "Trinidad and Tobago",
-      "continent_code": "na",
-      "continent": "North America",
-      "organization": "Columbus Communications Trinidad Limited",
-      "domain": "ns2.flowtrinidad.com",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 94.55,
-        "30d": 96.49,
-        "90d": 95.08,
-        "1y": 98.26
       }
     }
   ]
