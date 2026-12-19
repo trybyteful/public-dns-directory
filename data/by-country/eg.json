@@ -4,10 +4,37 @@
     "country_name": "Egypt",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-18T18:02:35Z",
-    "total_servers": 3
+    "generated_at": "2026-12-19T06:14:11Z",
+    "total_servers": 4
   },
   "resolvers": [
+    {
+      "ip": "195.246.42.210",
+      "version": 4,
+      "country_code": "eg",
+      "country": "Egypt",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Egyptian Universities Network",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 68.33,
+        "30d": 93.79,
+        "90d": 89.28,
+        "1y": 94.69
+      }
+    },
     {
       "ip": "196.216.252.65",
       "version": 4,
@@ -24,14 +51,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": false
+        "ads": false,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 95.16,
-        "30d": 88.83,
-        "90d": 90.05,
+        "24h": 93.33,
+        "30d": 88.98,
+        "90d": 90.0,
         "1y": 85.54
       }
     },
@@ -56,20 +83,20 @@
         "adult": false
       },
       "uptime": {
-        "24h": 87.1,
-        "30d": 81.83,
-        "90d": 89.75,
-        "1y": 78.18
+        "24h": 88.33,
+        "30d": 82.08,
+        "90d": 89.81,
+        "1y": 78.25
       }
     },
     {
-      "ip": "213.212.214.58",
+      "ip": "156.200.116.73",
       "version": 4,
       "country_code": "eg",
       "country": "Egypt",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "vodafone Data",
+      "organization": "TE Data",
       "domain": null,
       "trusted": false,
       "anycast": false,
@@ -78,15 +105,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 62.9,
-        "30d": 79.62,
-        "90d": 80.64,
-        "1y": 75.99
+        "24h": 65.0,
+        "30d": 49.35,
+        "90d": 40.92,
+        "1y": 24.47
       }
     }
   ]
