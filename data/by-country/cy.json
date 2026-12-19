@@ -4,8 +4,8 @@
     "country_name": "Cyprus",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-19T06:14:11Z",
-    "total_servers": 15
+    "generated_at": "2026-12-19T18:02:23Z",
+    "total_servers": 17
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 73.33,
-        "30d": 65.17,
-        "90d": 66.83,
-        "1y": 62.87
+        "24h": 74.14,
+        "30d": 65.46,
+        "90d": 67.02,
+        "1y": 62.9
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 38.33,
-        "30d": 46.47,
-        "90d": 45.68,
-        "1y": 47.04
+        "24h": 46.55,
+        "30d": 46.93,
+        "90d": 45.82,
+        "1y": 47.05
       }
     },
     {
@@ -79,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 66.67,
-        "30d": 73.47,
-        "90d": 75.07,
-        "1y": 55.53
+        "24h": 74.14,
+        "30d": 74.21,
+        "90d": 75.28,
+        "1y": 55.61
       }
     },
     {
@@ -105,15 +105,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.14,
-        "90d": 96.06,
-        "1y": 95.7
+        "30d": 98.16,
+        "90d": 96.21,
+        "1y": 95.71
       }
     },
     {
@@ -129,7 +129,7 @@
       "anycast": true,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -141,6 +141,33 @@
         "30d": 100.0,
         "90d": 99.37,
         "1y": 99.78
+      }
+    },
+    {
+      "ip": "109.110.238.65",
+      "version": 4,
+      "country_code": "cy",
+      "country": "Cyprus",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "WAVESPEED",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 68.97,
+        "30d": 70.09,
+        "90d": 74.49,
+        "1y": 74.74
       }
     },
     {
@@ -160,14 +187,41 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 99.54,
         "1y": 99.79
+      }
+    },
+    {
+      "ip": "81.4.149.154",
+      "version": 4,
+      "country_code": "cy",
+      "country": "Cyprus",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Cytanet",
+      "domain": "nb29-154.static.cytanet.com.cy",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 44.83,
+        "30d": 59.05,
+        "90d": 62.64,
+        "1y": 61.21
       }
     },
     {
@@ -188,7 +242,7 @@
       "blocking": {
         "ads": true,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
@@ -247,7 +301,7 @@
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
-        "90d": 99.4,
+        "90d": 99.41,
         "1y": 99.75
       }
     },
@@ -291,7 +345,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
@@ -299,9 +353,9 @@
         "adult": false
       },
       "uptime": {
-        "24h": 95.0,
-        "30d": 98.91,
-        "90d": 96.33,
+        "24h": 96.55,
+        "30d": 98.93,
+        "90d": 96.48,
         "1y": 98.28
       }
     },
@@ -318,7 +372,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -326,10 +380,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 75.0,
-        "30d": 77.11,
-        "90d": 83.75,
-        "1y": 76.24
+        "24h": 86.21,
+        "30d": 77.82,
+        "90d": 83.9,
+        "1y": 76.31
       }
     },
     {
@@ -349,14 +403,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 75.0,
-        "30d": 71.35,
-        "90d": 73.68,
-        "1y": 71.72
+        "24h": 62.07,
+        "30d": 71.63,
+        "90d": 73.7,
+        "1y": 71.68
       }
     },
     {
@@ -372,18 +426,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 33.33,
-        "30d": 49.96,
-        "90d": 70.27,
-        "1y": 80.65
+        "24h": 50.0,
+        "30d": 49.88,
+        "90d": 70.18,
+        "1y": 80.57
       }
     },
     {
@@ -408,8 +462,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.68,
-        "90d": 96.69,
+        "30d": 98.7,
+        "90d": 96.84,
         "1y": 98.06
       }
     }

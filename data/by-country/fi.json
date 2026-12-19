@@ -4,8 +4,8 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-19T06:14:11Z",
-    "total_servers": 5
+    "generated_at": "2026-12-19T18:02:23Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -20,46 +20,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 90.0,
-        "30d": 95.11,
-        "90d": 95.17,
-        "1y": 96.9
-      }
-    },
-    {
-      "ip": "84.249.85.95",
-      "version": 4,
-      "country_code": "fi",
-      "country": "Finland",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TeliaSonera Finland Oyj",
-      "domain": "dsl-tkubng12-54f955-95.dhcp.inet.fi",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 40.0,
-        "30d": 53.69,
-        "90d": 52.95,
-        "1y": 53.61
+        "24h": 93.1,
+        "30d": 95.32,
+        "90d": 95.23,
+        "1y": 96.89
       }
     },
     {
@@ -84,36 +57,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.67,
-        "90d": 98.61,
+        "30d": 97.7,
+        "90d": 98.65,
         "1y": 99.26
-      }
-    },
-    {
-      "ip": "89.236.106.156",
-      "version": 4,
-      "country_code": "fi",
-      "country": "Finland",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "TNNet Oy",
-      "domain": "89-236-106-156.net.tnnet.fi",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 73.33,
-        "30d": 68.5,
-        "90d": 77.89,
-        "1y": 82.51
       }
     },
     {
@@ -137,10 +83,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 86.67,
-        "30d": 92.55,
+        "24h": 93.1,
+        "30d": 92.56,
         "90d": 93.35,
-        "1y": 92.99
+        "1y": 93.0
       }
     }
   ]
