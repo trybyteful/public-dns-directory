@@ -4,7 +4,7 @@
     "country_name": "Guam",
     "continent_code": "oc",
     "continent_name": "Oceania",
-    "generated_at": "2026-12-20T06:14:26Z",
+    "generated_at": "2026-12-20T18:02:15Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,17 +21,17 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 89.29,
-        "30d": 93.71,
-        "90d": 87.42,
+        "24h": 92.59,
+        "30d": 93.63,
+        "90d": 87.39,
         "1y": 83.3
       }
     }
