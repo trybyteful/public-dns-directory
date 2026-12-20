@@ -4,8 +4,8 @@
     "country_name": "Singapore",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-19T18:02:23Z",
-    "total_servers": 52
+    "generated_at": "2026-12-20T06:14:26Z",
+    "total_servers": 56
   },
   "resolvers": [
     {
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.35,
-        "90d": 57.92,
-        "1y": 39.32
+        "30d": 94.41,
+        "90d": 58.45,
+        "1y": 39.61
       }
     },
     {
@@ -48,17 +48,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 98.85,
-        "90d": 97.04,
+        "24h": 96.43,
+        "30d": 98.79,
+        "90d": 97.02,
         "1y": 97.99
       }
     },
@@ -75,18 +75,45 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 85.11,
-        "90d": 85.11,
-        "1y": 85.11
+        "24h": 69.64,
+        "30d": 84.2,
+        "90d": 84.2,
+        "1y": 84.2
+      }
+    },
+    {
+      "ip": "20.44.248.67",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Microsoft Azure Cloud (southeastasia)",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 50.0,
+        "30d": 49.96,
+        "90d": 58.27,
+        "1y": 56.4
       }
     },
     {
@@ -105,15 +132,42 @@
         "validating": true
       },
       "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 97.8,
+        "90d": 95.74,
+        "1y": 95.38
+      }
+    },
+    {
+      "ip": "42.61.73.150",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Singtel",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
         "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.78,
-        "90d": 95.72,
-        "1y": 95.36
+        "24h": 76.79,
+        "30d": 90.36,
+        "90d": 92.2,
+        "1y": 95.66
       }
     },
     {
@@ -128,19 +182,46 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 62.5,
+        "30d": 57.77,
+        "90d": 58.37,
+        "1y": 62.54
+      }
+    },
+    {
+      "ip": "42.61.19.26",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Singtel",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
         "aware": true,
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 72.41,
-        "30d": 58.05,
-        "90d": 58.43,
-        "1y": 62.57
+        "24h": 96.43,
+        "30d": 97.12,
+        "90d": 94.5,
+        "1y": 95.82
       }
     },
     {
@@ -164,10 +245,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 89.66,
-        "30d": 96.32,
-        "90d": 91.71,
-        "1y": 94.49
+        "24h": 92.86,
+        "30d": 96.36,
+        "90d": 91.81,
+        "1y": 94.51
       }
     },
     {
@@ -183,18 +264,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 96.55,
-        "30d": 59.61,
-        "90d": 63.07,
-        "1y": 78.16
+        "24h": 100.0,
+        "30d": 60.97,
+        "90d": 63.55,
+        "1y": 78.23
       }
     },
     {
@@ -209,7 +290,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
@@ -218,10 +299,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 86.21,
+        "24h": 87.5,
         "30d": 85.36,
         "90d": 85.36,
         "1y": 85.36
+      }
+    },
+    {
+      "ip": "151.192.44.238",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Singtel",
+      "domain": "bb151-192-44-238.singnet.com.sg",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 85.71,
+        "30d": 96.74,
+        "90d": 91.39,
+        "1y": 93.62
       }
     },
     {
@@ -245,9 +353,9 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 98.7,
-        "90d": 98.12,
+        "24h": 100.0,
+        "30d": 98.71,
+        "90d": 98.17,
         "1y": 98.95
       }
     },
@@ -264,18 +372,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 96.55,
-        "30d": 97.55,
-        "90d": 95.56,
-        "1y": 96.9
+        "24h": 98.21,
+        "30d": 97.72,
+        "90d": 95.61,
+        "1y": 96.91
       }
     },
     {
@@ -294,26 +402,26 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 96.63,
-        "90d": 95.92,
+        "24h": 98.25,
+        "30d": 96.74,
+        "90d": 95.94,
         "1y": 97.69
       }
     },
     {
-      "ip": "192.221.176.0",
+      "ip": "139.180.210.235",
       "version": 4,
       "country_code": "sg",
       "country": "Singapore",
       "continent_code": "as",
       "continent": "Asia",
-      "organization": "Level 3, LLC",
-      "domain": "cns2.Singapore3.Level3.net",
+      "organization": "SGP VULTR",
+      "domain": "osc-host-1.coofis.com",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -321,15 +429,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 31.03,
-        "30d": 16.89,
-        "90d": 17.55,
-        "1y": 26.66
+        "24h": 87.5,
+        "30d": 92.39,
+        "90d": 92.39,
+        "1y": 92.39
       }
     },
     {
@@ -354,9 +462,63 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.47,
-        "90d": 93.68,
-        "1y": 95.37
+        "30d": 97.65,
+        "90d": 93.71,
+        "1y": 95.38
+      }
+    },
+    {
+      "ip": "124.155.197.234",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "StarHub Internet Pte Ltd",
+      "domain": "124.155.197-234.unknown.starhub.net.sg",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 48.21,
+        "30d": 66.02,
+        "90d": 64.15,
+        "1y": 62.81
+      }
+    },
+    {
+      "ip": "103.25.202.2",
+      "version": 4,
+      "country_code": "sg",
+      "country": "Singapore",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "SimplerCloud Pte Ltd",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 67.86,
+        "30d": 76.93,
+        "90d": 80.48,
+        "1y": 74.21
       }
     },
     {
@@ -376,12 +538,12 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.31,
+        "30d": 99.32,
         "90d": 99.21,
         "1y": 99.34
       }
@@ -436,8 +598,8 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.85,
-        "90d": 98.16,
-        "1y": 98.42
+        "90d": 98.23,
+        "1y": 98.43
       }
     },
     {
@@ -458,12 +620,12 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 98.77,
-        "90d": 99.24,
+        "24h": 94.64,
+        "30d": 98.79,
+        "90d": 99.25,
         "1y": 99.37
       }
     },
@@ -488,10 +650,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 96.93,
-        "90d": 93.38,
-        "1y": 94.36
+        "24h": 96.43,
+        "30d": 96.97,
+        "90d": 93.42,
+        "1y": 94.38
       }
     },
     {
@@ -510,13 +672,13 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": false
+        "ads": false,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 98.62,
+        "24h": 98.21,
+        "30d": 98.63,
         "90d": 98.98,
         "1y": 99.25
       }
@@ -537,15 +699,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 87.93,
-        "30d": 93.79,
-        "90d": 85.55,
-        "1y": 86.63
+        "24h": 87.72,
+        "30d": 93.7,
+        "90d": 85.62,
+        "1y": 86.64
       }
     },
     {
@@ -569,10 +731,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 91.38,
-        "30d": 94.87,
-        "90d": 94.87,
-        "1y": 94.87
+        "24h": 92.86,
+        "30d": 94.65,
+        "90d": 94.65,
+        "1y": 94.65
       }
     },
     {
@@ -593,12 +755,12 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.62,
-        "90d": 93.78,
+        "24h": 98.21,
+        "30d": 97.73,
+        "90d": 93.81,
         "1y": 95.08
       }
     },
@@ -615,17 +777,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 96.55,
-        "30d": 99.46,
-        "90d": 97.76,
+        "24h": 98.21,
+        "30d": 99.47,
+        "90d": 97.81,
         "1y": 98.69
       }
     },
@@ -651,8 +813,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.31,
-        "90d": 97.33,
+        "30d": 99.32,
+        "90d": 97.38,
         "1y": 98.1
       }
     },
@@ -669,18 +831,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 98.7,
-        "90d": 96.05,
-        "1y": 97.08
+        "24h": 96.43,
+        "30d": 98.71,
+        "90d": 96.13,
+        "1y": 97.09
       }
     },
     {
@@ -728,40 +890,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.92,
         "90d": 99.92,
         "1y": 99.92
-      }
-    },
-    {
-      "ip": "139.162.49.7",
-      "version": 4,
-      "country_code": "sg",
-      "country": "Singapore",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Linode",
-      "domain": "139-162-49-7.ip.linodeusercontent.com",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 94.83,
-        "30d": 94.18,
-        "90d": 94.18,
-        "1y": 94.18
       }
     },
     {
@@ -812,10 +947,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 79.31,
-        "30d": 78.43,
-        "90d": 78.43,
-        "1y": 78.43
+        "24h": 66.07,
+        "30d": 77.75,
+        "90d": 77.75,
+        "1y": 77.75
       }
     },
     {
@@ -836,13 +971,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.97,
-        "90d": 98.97,
-        "1y": 98.97
+        "30d": 99.0,
+        "90d": 99.0,
+        "1y": 99.0
       }
     },
     {
@@ -861,15 +996,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 93.1,
-        "30d": 63.45,
-        "90d": 63.45,
-        "1y": 63.45
+        "24h": 85.71,
+        "30d": 66.28,
+        "90d": 66.28,
+        "1y": 66.28
       }
     },
     {
@@ -888,15 +1023,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 86.21,
-        "30d": 83.2,
-        "90d": 79.12,
-        "1y": 88.6
+        "24h": 94.64,
+        "30d": 83.39,
+        "90d": 79.42,
+        "1y": 88.61
       }
     },
     {
@@ -921,9 +1056,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.86,
-        "90d": 96.74,
-        "1y": 98.52
+        "30d": 96.89,
+        "90d": 96.76,
+        "1y": 98.53
       }
     },
     {
@@ -947,10 +1082,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 92.94,
-        "90d": 77.42,
-        "1y": 76.85
+        "24h": 98.21,
+        "30d": 93.03,
+        "90d": 77.54,
+        "1y": 76.91
       }
     },
     {
@@ -966,18 +1101,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 93.1,
-        "30d": 92.62,
-        "90d": 92.62,
-        "1y": 92.62
+        "24h": 82.14,
+        "30d": 92.28,
+        "90d": 92.28,
+        "1y": 92.28
       }
     },
     {
@@ -1001,10 +1136,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 96.55,
-        "30d": 96.86,
-        "90d": 93.02,
-        "1y": 95.09
+        "24h": 98.21,
+        "30d": 96.97,
+        "90d": 93.09,
+        "1y": 95.1
       }
     },
     {
@@ -1020,18 +1155,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": false
+        "malware": false,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.06,
-        "90d": 99.06,
-        "1y": 99.06
+        "30d": 99.08,
+        "90d": 99.08,
+        "1y": 99.08
       }
     },
     {
@@ -1052,13 +1187,13 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 50.0,
-        "30d": 51.73,
-        "90d": 54.34,
-        "1y": 52.0
+        "24h": 39.29,
+        "30d": 51.25,
+        "90d": 54.27,
+        "1y": 51.95
       }
     },
     {
@@ -1074,7 +1209,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -1082,10 +1217,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 95.94,
-        "90d": 90.13,
-        "1y": 83.85
+        "24h": 96.43,
+        "30d": 95.91,
+        "90d": 90.17,
+        "1y": 83.88
       }
     },
     {
@@ -1109,10 +1244,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 91.38,
-        "30d": 93.48,
-        "90d": 87.46,
-        "1y": 91.34
+        "24h": 91.07,
+        "30d": 93.56,
+        "90d": 87.52,
+        "1y": 91.35
       }
     },
     {
@@ -1132,14 +1267,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 46.55,
-        "30d": 54.14,
-        "90d": 59.35,
-        "1y": 58.94
+        "24h": 46.43,
+        "30d": 53.68,
+        "90d": 59.15,
+        "1y": 58.88
       }
     },
     {
@@ -1213,11 +1348,11 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 96.55,
+        "24h": 96.43,
         "30d": 96.49,
         "90d": 96.49,
         "1y": 96.49
@@ -1240,41 +1375,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 96.55,
-        "30d": 98.62,
-        "90d": 95.46,
-        "1y": 92.99
-      }
-    },
-    {
-      "ip": "165.173.3.212",
-      "version": 4,
-      "country_code": "sg",
-      "country": "Singapore",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Myrepublic Limited",
-      "domain": "165-173-3-212.myrepublic.com.sg",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 34.48,
-        "30d": 51.34,
-        "90d": 38.37,
-        "1y": 32.76
+        "24h": 98.25,
+        "30d": 98.63,
+        "90d": 95.6,
+        "1y": 93.03
       }
     },
     {
@@ -1290,17 +1398,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.77,
-        "90d": 97.43,
+        "90d": 97.45,
         "1y": 97.71
       }
     },
@@ -1320,8 +1428,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -1353,9 +1461,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.57,
-        "90d": 99.57,
-        "1y": 99.57
+        "30d": 99.58,
+        "90d": 99.58,
+        "1y": 99.58
       }
     },
     {
@@ -1371,7 +1479,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -1380,8 +1488,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.93,
-        "90d": 98.12,
+        "30d": 98.94,
+        "90d": 98.13,
         "1y": 98.32
       }
     },
@@ -1406,10 +1514,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 89.66,
-        "30d": 98.08,
-        "90d": 96.35,
-        "1y": 98.12
+        "24h": 94.64,
+        "30d": 98.1,
+        "90d": 96.46,
+        "1y": 98.13
       }
     }
   ]

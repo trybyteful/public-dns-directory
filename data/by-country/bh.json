@@ -4,10 +4,37 @@
     "country_name": "Bahrain",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-19T18:02:23Z",
-    "total_servers": 3
+    "generated_at": "2026-12-20T06:14:26Z",
+    "total_servers": 4
   },
   "resolvers": [
+    {
+      "ip": "81.22.26.6",
+      "version": 4,
+      "country_code": "bh",
+      "country": "Bahrain",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Kalaam Telcom",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 92.98,
+        "30d": 95.83,
+        "90d": 98.07,
+        "1y": 98.83
+      }
+    },
     {
       "ip": "89.148.55.251",
       "version": 4,
@@ -21,18 +48,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 89.66,
-        "30d": 87.81,
-        "90d": 88.74,
-        "1y": 81.67
+        "24h": 89.29,
+        "30d": 87.72,
+        "90d": 88.73,
+        "1y": 81.68
       }
     },
     {
@@ -48,7 +75,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -56,10 +83,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 75.86,
-        "30d": 44.8,
-        "90d": 45.28,
-        "1y": 68.59
+        "24h": 73.21,
+        "30d": 45.58,
+        "90d": 45.6,
+        "1y": 68.62
       }
     },
     {
@@ -80,13 +107,13 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 65.52,
-        "30d": 53.5,
-        "90d": 49.09,
-        "1y": 42.9
+        "24h": 42.86,
+        "30d": 53.34,
+        "90d": 48.99,
+        "1y": 42.86
       }
     }
   ]

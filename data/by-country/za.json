@@ -4,8 +4,8 @@
     "country_name": "South Africa",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-19T18:02:23Z",
-    "total_servers": 45
+    "generated_at": "2026-12-20T06:14:26Z",
+    "total_servers": 49
   },
   "resolvers": [
     {
@@ -26,13 +26,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 98.14,
+        "90d": 92.52,
+        "1y": 77.21
+      }
+    },
+    {
+      "ip": "102.216.223.14",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Krypton Web",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 98.09,
-        "90d": 92.27,
-        "1y": 76.78
+        "24h": 75.0,
+        "30d": 76.29,
+        "90d": 80.41,
+        "1y": 78.86
       }
     },
     {
@@ -56,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 87.93,
-        "30d": 94.25,
-        "90d": 93.22,
-        "1y": 94.54
+        "24h": 85.71,
+        "30d": 94.16,
+        "90d": 93.15,
+        "1y": 94.51
       }
     },
     {
@@ -78,31 +105,31 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.92,
-        "90d": 97.89,
+        "90d": 98.0,
         "1y": 98.93
       }
     },
     {
-      "ip": "102.33.47.78",
+      "ip": "41.23.184.40",
       "version": 4,
       "country_code": "za",
       "country": "South Africa",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "MFN TO",
-      "domain": null,
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-184-40.umts.vodacom.co.za",
       "trusted": false,
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
@@ -110,10 +137,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 78.99,
-        "90d": 83.61,
-        "1y": 88.66
+        "24h": 94.64,
+        "30d": 93.33,
+        "90d": 87.9,
+        "1y": 83.07
       }
     },
     {
@@ -132,15 +159,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.94,
-        "90d": 97.56,
-        "1y": 97.14
+        "30d": 95.0,
+        "90d": 97.58,
+        "1y": 97.15
       }
     },
     {
@@ -161,13 +188,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 96.55,
-        "30d": 90.95,
-        "90d": 92.85,
-        "1y": 94.87
+        "24h": 96.49,
+        "30d": 91.14,
+        "90d": 92.9,
+        "1y": 94.88
       }
     },
     {
@@ -192,9 +219,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 84.62,
-        "90d": 68.11,
-        "1y": 38.53
+        "30d": 86.06,
+        "90d": 70.57,
+        "1y": 41.3
       }
     },
     {
@@ -205,7 +232,7 @@
       "continent_code": "af",
       "continent": "Africa",
       "organization": "Grid",
-      "domain": "pre43-win1.wadns.net",
+      "domain": "jointuress.com",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -219,9 +246,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 92.31,
-        "90d": 80.17,
-        "1y": 91.24
+        "30d": 92.99,
+        "90d": 81.23,
+        "1y": 91.29
       }
     },
     {
@@ -241,14 +268,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 86.73,
-        "90d": 85.66,
-        "1y": 86.75
+        "24h": 92.98,
+        "30d": 86.95,
+        "90d": 85.73,
+        "1y": 86.78
       }
     },
     {
@@ -264,6 +291,60 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 51.79,
+        "30d": 66.94,
+        "90d": 76.55,
+        "1y": 71.36
+      }
+    },
+    {
+      "ip": "41.23.114.62",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-114-62.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 93.33,
+        "30d": 66.83,
+        "90d": 86.55,
+        "1y": 90.29
+      }
+    },
+    {
+      "ip": "105.243.178.76",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom ENS",
+      "domain": "vc-gp-n-105-243-178-76.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
         "validating": false
       },
       "blocking": {
@@ -272,10 +353,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 55.17,
-        "30d": 67.31,
-        "90d": 76.79,
-        "1y": 71.45
+        "24h": 71.43,
+        "30d": 82.62,
+        "90d": 78.91,
+        "1y": 59.4
       }
     },
     {
@@ -299,10 +380,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 80.07,
-        "90d": 75.71,
-        "1y": 73.64
+        "24h": 89.29,
+        "30d": 80.11,
+        "90d": 75.78,
+        "1y": 73.7
+      }
+    },
+    {
+      "ip": "197.91.185.58",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Dimension Data",
+      "domain": "197-91-185-58.mweb.ipv4.as20011.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 41.07,
+        "30d": 65.66,
+        "90d": 67.93,
+        "1y": 46.09
       }
     },
     {
@@ -322,14 +430,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": false
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 92.94,
-        "90d": 92.68,
-        "1y": 93.8
+        "24h": 92.86,
+        "30d": 93.03,
+        "90d": 92.72,
+        "1y": 93.81
       }
     },
     {
@@ -353,10 +461,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 75.86,
-        "30d": 72.39,
-        "90d": 74.14,
-        "1y": 74.16
+        "24h": 66.07,
+        "30d": 72.18,
+        "90d": 74.12,
+        "1y": 74.13
       }
     },
     {
@@ -376,14 +484,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 67.24,
-        "30d": 72.78,
-        "90d": 73.83,
-        "1y": 72.62
+        "24h": 73.21,
+        "30d": 72.86,
+        "90d": 73.87,
+        "1y": 72.64
       }
     },
     {
@@ -407,10 +515,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 93.1,
-        "30d": 91.03,
-        "90d": 92.17,
-        "1y": 91.76
+        "24h": 91.07,
+        "30d": 90.9,
+        "90d": 92.11,
+        "1y": 91.74
       }
     },
     {
@@ -431,13 +539,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.39,
-        "90d": 90.52,
-        "1y": 86.96
+        "30d": 97.42,
+        "90d": 90.64,
+        "1y": 87.0
       }
     },
     {
@@ -458,13 +566,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 89.66,
-        "30d": 91.05,
-        "90d": 91.27,
-        "1y": 93.59
+        "24h": 92.86,
+        "30d": 91.3,
+        "90d": 91.38,
+        "1y": 93.61
       }
     },
     {
@@ -483,15 +591,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 76.87,
-        "90d": 80.91,
-        "1y": 82.38
+        "24h": 92.86,
+        "30d": 77.17,
+        "90d": 80.99,
+        "1y": 82.4
+      }
+    },
+    {
+      "ip": "41.23.114.29",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-114-29.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 62.5,
+        "30d": 73.09,
+        "90d": 70.17,
+        "1y": 73.02
       }
     },
     {
@@ -510,14 +645,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 87.93,
-        "30d": 87.63,
-        "90d": 89.25,
+        "24h": 92.86,
+        "30d": 87.62,
+        "90d": 89.3,
         "1y": 90.44
       }
     },
@@ -534,45 +669,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.47,
-        "90d": 72.11,
-        "1y": 84.82
-      }
-    },
-    {
-      "ip": "105.247.182.102",
-      "version": 4,
-      "country_code": "za",
-      "country": "South Africa",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Vodacom ENS",
-      "domain": "vc-vb-105-247-182-102.ens.vodacom.co.za",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 29.31,
-        "30d": 50.23,
-        "90d": 41.24,
-        "1y": 37.38
+        "24h": 98.21,
+        "30d": 97.42,
+        "90d": 72.29,
+        "1y": 84.86
       }
     },
     {
@@ -588,17 +696,17 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 92.79,
-        "90d": 92.1,
+        "24h": 94.64,
+        "30d": 92.8,
+        "90d": 92.04,
         "1y": 89.01
       }
     },
@@ -620,23 +728,23 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 91.1,
-        "90d": 87.69,
-        "1y": 90.84
+        "24h": 98.25,
+        "30d": 91.27,
+        "90d": 88.1,
+        "1y": 90.86
       }
     },
     {
-      "ip": "196.33.103.134",
+      "ip": "196.216.134.71",
       "version": 4,
       "country_code": "za",
       "country": "South Africa",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "Dimension Data",
+      "organization": "Herotel",
       "domain": null,
       "trusted": false,
       "anycast": false,
@@ -645,15 +753,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 68.97,
-        "30d": 71.93,
-        "90d": 73.21,
-        "1y": 72.65
+        "24h": 92.86,
+        "30d": 90.67,
+        "90d": 87.28,
+        "1y": 85.57
       }
     },
     {
@@ -674,13 +782,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 84.53,
-        "90d": 86.39,
-        "1y": 85.88
+        "24h": 98.21,
+        "30d": 84.83,
+        "90d": 86.57,
+        "1y": 85.95
       }
     },
     {
@@ -704,10 +812,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 65.52,
-        "30d": 91.59,
-        "90d": 91.78,
-        "1y": 92.27
+        "24h": 96.43,
+        "30d": 91.69,
+        "90d": 91.86,
+        "1y": 92.3
       }
     },
     {
@@ -726,14 +834,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.23,
-        "90d": 98.98,
+        "24h": 98.21,
+        "30d": 98.18,
+        "90d": 98.95,
         "1y": 93.86
       }
     },
@@ -754,14 +862,68 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 96.55,
-        "90d": 95.46,
+        "24h": 98.21,
+        "30d": 96.51,
+        "90d": 95.48,
         "1y": 96.51
+      }
+    },
+    {
+      "ip": "41.23.253.31",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-253-31.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 51.79,
+        "30d": 84.53,
+        "90d": 88.93,
+        "1y": 88.26
+      }
+    },
+    {
+      "ip": "41.23.184.193",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-184-193.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 77.19,
+        "30d": 78.98,
+        "90d": 80.35,
+        "1y": 82.65
       }
     },
     {
@@ -777,7 +939,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -785,10 +947,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 92.1,
-        "90d": 88.65,
-        "1y": 90.51
+        "24h": 80.36,
+        "30d": 91.51,
+        "90d": 88.41,
+        "1y": 90.41
       }
     },
     {
@@ -809,13 +971,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 67.24,
-        "30d": 60.16,
-        "90d": 55.85,
-        "1y": 51.71
+        "24h": 66.07,
+        "30d": 59.92,
+        "90d": 55.88,
+        "1y": 51.75
       }
     },
     {
@@ -839,10 +1001,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.28,
-        "30d": 96.44,
-        "90d": 91.86,
-        "1y": 89.78
+        "24h": 98.21,
+        "30d": 96.59,
+        "90d": 92.03,
+        "1y": 89.82
       }
     },
     {
@@ -861,42 +1023,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 93.1,
-        "30d": 93.4,
-        "90d": 92.2,
-        "1y": 93.19
-      }
-    },
-    {
-      "ip": "41.173.23.150",
-      "version": 4,
-      "country_code": "za",
-      "country": "South Africa",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Liquid Telecommunications Operations Limited",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 36.21,
-        "30d": 44.25,
-        "90d": 45.36,
-        "1y": 44.75
+        "24h": 91.07,
+        "30d": 93.4,
+        "90d": 92.2,
+        "1y": 93.17
       }
     },
     {
@@ -920,10 +1055,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 86.21,
-        "30d": 92.99,
-        "90d": 66.51,
-        "1y": 63.15
+        "24h": 89.29,
+        "30d": 92.98,
+        "90d": 66.79,
+        "1y": 63.25
+      }
+    },
+    {
+      "ip": "41.23.234.37",
+      "version": 4,
+      "country_code": "za",
+      "country": "South Africa",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Vodacom UMTS Midrand TP Southern Gauteng INTERNET APN",
+      "domain": "vc-41-23-234-37.umts.vodacom.co.za",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 96.43,
+        "30d": 93.93,
+        "90d": 93.55,
+        "1y": 94.78
       }
     },
     {
@@ -939,18 +1101,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 82.76,
-        "30d": 73.54,
-        "90d": 79.58,
-        "1y": 82.76
+        "24h": 80.36,
+        "30d": 73.69,
+        "90d": 79.65,
+        "1y": 82.77
       }
     },
     {
@@ -971,13 +1133,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.47,
+        "30d": 98.48,
         "90d": 99.08,
-        "1y": 93.59
+        "1y": 93.61
       }
     },
     {
@@ -998,24 +1160,24 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 93.1,
-        "30d": 91.56,
-        "90d": 91.97,
-        "1y": 93.64
+        "24h": 94.64,
+        "30d": 91.66,
+        "90d": 91.98,
+        "1y": 93.63
       }
     },
     {
-      "ip": "41.75.107.2",
+      "ip": "197.90.203.50",
       "version": 4,
       "country_code": "za",
       "country": "South Africa",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "Voffice WAN",
-      "domain": null,
+      "organization": "Dimension Data",
+      "domain": "197-90-203-50.mweb.ipv4.as20011.net",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -1028,10 +1190,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 44.83,
-        "30d": 42.75,
-        "90d": 56.52,
-        "1y": 57.65
+        "24h": 67.86,
+        "30d": 65.1,
+        "90d": 66.07,
+        "1y": 61.1
       }
     },
     {
@@ -1055,10 +1217,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 75.86,
-        "30d": 83.05,
-        "90d": 82.83,
-        "1y": 72.85
+        "24h": 80.36,
+        "30d": 83.08,
+        "90d": 82.63,
+        "1y": 72.77
       }
     },
     {
@@ -1079,40 +1241,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 65.52,
-        "30d": 62.12,
-        "90d": 59.33,
-        "1y": 53.89
-      }
-    },
-    {
-      "ip": "102.66.3.96",
-      "version": 4,
-      "country_code": "za",
-      "country": "South Africa",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Herotel",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 70.69,
-        "30d": 78.76,
-        "90d": 74.61,
-        "1y": 64.33
+        "24h": 69.64,
+        "30d": 62.77,
+        "90d": 59.38,
+        "1y": 53.94
       }
     },
     {
@@ -1131,14 +1266,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 93.1,
-        "30d": 92.87,
-        "90d": 92.56,
+        "24h": 92.86,
+        "30d": 93.17,
+        "90d": 92.63,
         "1y": 94.79
       }
     },
@@ -1155,45 +1290,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 94.83,
-        "30d": 89.8,
-        "90d": 89.3,
-        "1y": 90.95
-      }
-    },
-    {
-      "ip": "154.65.118.255",
-      "version": 4,
-      "country_code": "za",
-      "country": "South Africa",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Ecoband Networks Ltd.",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 51.72,
-        "30d": 51.0,
-        "90d": 69.35,
-        "1y": 73.07
+        "24h": 94.64,
+        "30d": 89.92,
+        "90d": 89.29,
+        "1y": 90.96
       }
     },
     {
@@ -1209,18 +1317,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.23,
-        "90d": 98.91,
-        "1y": 99.58
+        "30d": 98.26,
+        "90d": 98.95,
+        "1y": 99.59
       }
     }
   ]
