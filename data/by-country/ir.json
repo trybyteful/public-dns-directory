@@ -4,7 +4,7 @@
     "country_name": "Iran",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-20T18:02:15Z",
+    "generated_at": "2026-12-21T06:21:48Z",
     "total_servers": 9
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 77.78,
-        "90d": 76.58,
-        "1y": 68.45
+        "30d": 78.4,
+        "90d": 76.71,
+        "1y": 68.66
       }
     },
     {
@@ -48,11 +48,11 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
@@ -78,13 +78,13 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.55,
+        "30d": 99.63,
         "90d": 99.71,
         "1y": 99.15
       }
@@ -105,15 +105,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 74.66,
-        "90d": 85.73,
-        "1y": 92.92
+        "30d": 75.17,
+        "90d": 85.91,
+        "1y": 92.94
       }
     },
     {
@@ -134,13 +134,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.43,
-        "90d": 97.96,
-        "1y": 78.11
+        "30d": 98.51,
+        "90d": 98.33,
+        "1y": 78.18
       }
     },
     {
@@ -161,11 +161,11 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.02,
+        "30d": 99.11,
         "90d": 99.48,
         "1y": 99.54
       }
@@ -186,14 +186,14 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.92,
-        "90d": 99.93,
+        "30d": 99.93,
+        "90d": 99.94,
         "1y": 99.95
       }
     },
@@ -214,14 +214,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 91.42,
-        "90d": 91.71,
-        "1y": 91.71
+        "30d": 91.88,
+        "90d": 91.85,
+        "1y": 91.85
       }
     },
     {
@@ -242,7 +242,7 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
