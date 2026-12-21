@@ -4,7 +4,7 @@
     "country_name": "Afghanistan",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-21T06:21:48Z",
+    "generated_at": "2026-12-21T18:02:23Z",
     "total_servers": 2
   },
   "resolvers": [
@@ -20,19 +20,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 98.0,
-        "30d": 90.87,
-        "90d": 95.75,
-        "1y": 93.01
+        "24h": 97.96,
+        "30d": 91.01,
+        "90d": 95.77,
+        "1y": 93.03
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 90.02,
-        "90d": 73.65,
-        "1y": 91.0
+        "30d": 90.33,
+        "90d": 74.31,
+        "1y": 91.04
       }
     }
   ]
