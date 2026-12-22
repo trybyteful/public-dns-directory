@@ -4,19 +4,19 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-22T06:17:02Z",
-    "total_servers": 2
+    "generated_at": "2026-12-22T18:02:39Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
-      "ip": "84.249.85.95",
+      "ip": "85.23.204.137",
       "version": 4,
       "country_code": "fi",
       "country": "Finland",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "TeliaSonera Finland Oyj",
-      "domain": "dsl-tkubng12-54f955-95.dhcp.inet.fi",
+      "organization": "DNA Oy",
+      "domain": "85-23-204-137.bb.dnainternet.fi",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 44.68,
-        "30d": 52.81,
-        "90d": 52.3,
-        "1y": 53.44
+        "24h": 90.91,
+        "30d": 95.16,
+        "90d": 95.16,
+        "1y": 96.84
       }
     },
     {
@@ -51,15 +51,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.25,
-        "90d": 98.68,
+        "30d": 98.77,
+        "90d": 98.69,
         "1y": 99.27
+      }
+    },
+    {
+      "ip": "195.140.195.21",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TREX Regional Exchanges Oy",
+      "domain": "resolver1.dns.trex.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 77.27,
+        "30d": 92.85,
+        "90d": 92.98,
+        "1y": 92.92
       }
     }
   ]

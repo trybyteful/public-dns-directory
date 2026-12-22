@@ -4,7 +4,7 @@
     "country_name": "Papua New Guinea",
     "continent_code": "oc",
     "continent_name": "Oceania",
-    "generated_at": "2026-12-22T06:17:02Z",
+    "generated_at": "2026-12-22T18:02:39Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,12 +21,12 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,

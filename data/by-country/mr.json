@@ -4,8 +4,8 @@
     "country_name": "Mauritania",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-22T06:17:02Z",
-    "total_servers": 1
+    "generated_at": "2026-12-22T18:02:39Z",
+    "total_servers": 2
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.56,
-        "90d": 95.48,
-        "1y": 94.1
+        "30d": 99.57,
+        "90d": 95.5,
+        "1y": 94.11
+      }
+    },
+    {
+      "ip": "82.151.66.178",
+      "version": 4,
+      "country_code": "mr",
+      "country": "Mauritania",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "Moov-mauritel #MVMY1-AFRINIC",
+      "domain": "cdisrv.cdi.mr",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 11.36,
+        "30d": 86.73,
+        "90d": 84.82,
+        "1y": 78.24
       }
     }
   ]
