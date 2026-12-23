@@ -4,7 +4,7 @@
     "country_name": "Venezuela",
     "continent_code": "sa",
     "continent_name": "South America",
-    "generated_at": "2026-12-22T18:02:39Z",
+    "generated_at": "2026-12-23T06:16:23Z",
     "total_servers": 7
   },
   "resolvers": [
@@ -24,14 +24,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 88.37,
+        "24h": 94.87,
         "30d": 85.83,
-        "90d": 84.3,
+        "90d": 84.37,
         "1y": 89.35
       }
     },
@@ -51,14 +51,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 95.35,
-        "30d": 93.56,
-        "90d": 92.82,
+        "24h": 94.87,
+        "30d": 94.1,
+        "90d": 92.81,
         "1y": 96.96
       }
     },
@@ -80,40 +80,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 58.14,
-        "30d": 62.04,
-        "90d": 62.74,
-        "1y": 61.39
-      }
-    },
-    {
-      "ip": "190.202.135.58",
-      "version": 4,
-      "country_code": "ve",
-      "country": "Venezuela",
-      "continent_code": "sa",
-      "continent": "South America",
-      "organization": "CANTV Servicios, Venezuela",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 59.09,
-        "30d": 64.35,
-        "90d": 67.7,
-        "1y": 74.49
+        "24h": 74.36,
+        "30d": 62.16,
+        "90d": 62.79,
+        "1y": 61.42
       }
     },
     {
@@ -128,7 +101,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
@@ -137,10 +110,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 54.55,
-        "30d": 55.89,
-        "90d": 47.96,
-        "1y": 38.17
+        "24h": 57.89,
+        "30d": 55.61,
+        "90d": 48.05,
+        "1y": 38.19
       }
     },
     {
@@ -159,14 +132,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 61.36,
-        "30d": 56.91,
-        "90d": 65.17,
+        "24h": 78.95,
+        "30d": 56.98,
+        "90d": 65.25,
         "1y": 72.1
       }
     },
@@ -195,6 +168,33 @@
         "30d": 99.57,
         "90d": 99.23,
         "1y": 99.25
+      }
+    },
+    {
+      "ip": "190.6.31.100",
+      "version": 4,
+      "country_code": "ve",
+      "country": "Venezuela",
+      "continent_code": "sa",
+      "continent": "South America",
+      "organization": "Net Uno, C.A",
+      "domain": "host-190-6-31-100.NET-UNO.NET",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 74.36,
+        "30d": 71.65,
+        "90d": 74.78,
+        "1y": 71.31
       }
     }
   ]

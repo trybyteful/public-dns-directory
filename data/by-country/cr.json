@@ -4,8 +4,8 @@
     "country_name": "Costa Rica",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-22T18:02:39Z",
-    "total_servers": 8
+    "generated_at": "2026-12-23T06:16:23Z",
+    "total_servers": 9
   },
   "resolvers": [
     {
@@ -26,7 +26,7 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -53,13 +53,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.49,
+        "30d": 99.5,
         "90d": 99.58,
-        "1y": 93.28
+        "1y": 93.29
       }
     },
     {
@@ -78,15 +78,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 70.45,
-        "30d": 67.03,
-        "90d": 69.56,
-        "1y": 53.72
+        "24h": 73.68,
+        "30d": 66.83,
+        "90d": 69.53,
+        "1y": 53.74
       }
     },
     {
@@ -107,13 +107,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 65.91,
-        "30d": 67.03,
-        "90d": 53.29,
-        "1y": 53.9
+        "24h": 76.92,
+        "30d": 67.19,
+        "90d": 53.4,
+        "1y": 53.96
       }
     },
     {
@@ -134,13 +134,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 53.49,
-        "30d": 67.32,
-        "90d": 57.34,
-        "1y": 65.23
+        "24h": 51.28,
+        "30d": 66.59,
+        "90d": 57.05,
+        "1y": 65.15
       }
     },
     {
@@ -161,13 +161,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 54.55,
-        "30d": 67.38,
-        "90d": 48.99,
-        "1y": 27.69
+        "24h": 76.92,
+        "30d": 67.55,
+        "90d": 49.21,
+        "1y": 27.82
       }
     },
     {
@@ -186,15 +186,42 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 92.11,
+        "30d": 94.96,
+        "90d": 89.87,
+        "1y": 89.63
+      }
+    },
+    {
+      "ip": "181.193.94.94",
+      "version": 4,
+      "country_code": "cr",
+      "country": "Costa Rica",
+      "continent_code": "na",
+      "continent": "North America",
+      "organization": "ALAJUELA",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 95.45,
-        "30d": 95.16,
-        "90d": 89.94,
-        "1y": 89.65
+        "24h": 68.42,
+        "30d": 61.08,
+        "90d": 45.9,
+        "1y": 47.4
       }
     },
     {
@@ -215,12 +242,12 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 55.81,
-        "30d": 57.7,
-        "90d": 61.13,
+        "24h": 55.26,
+        "30d": 57.63,
+        "90d": 61.16,
         "1y": 62.04
       }
     }
