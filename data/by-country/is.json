@@ -4,8 +4,8 @@
     "country_name": "Iceland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-23T18:02:30Z",
-    "total_servers": 1
+    "generated_at": "2026-12-24T06:16:15Z",
+    "total_servers": 2
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 94.44,
-        "30d": 91.06,
-        "90d": 91.26,
-        "1y": 90.22
+        "24h": 94.59,
+        "30d": 91.13,
+        "90d": 91.28,
+        "1y": 90.24
+      }
+    },
+    {
+      "ip": "82.148.69.71",
+      "version": 4,
+      "country_code": "is",
+      "country": "Iceland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Fsnet",
+      "domain": "kvenno-7.fsnet.is",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 51.35,
+        "30d": 66.03,
+        "90d": 63.57,
+        "1y": 84.56
       }
     }
   ]
