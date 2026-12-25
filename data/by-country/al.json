@@ -4,8 +4,8 @@
     "country_name": "Albania",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-25T06:16:26Z",
-    "total_servers": 9
+    "generated_at": "2026-12-25T18:02:23Z",
+    "total_servers": 13
   },
   "resolvers": [
     {
@@ -20,8 +20,35 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 95.38,
+        "30d": 86.49,
+        "90d": 89.35,
+        "1y": 85.09
+      }
+    },
+    {
+      "ip": "82.114.67.150",
+      "version": 4,
+      "country_code": "al",
+      "country": "Albania",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "AlbaQeramika",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -29,10 +56,37 @@
         "adult": true
       },
       "uptime": {
-        "24h": 98.25,
-        "30d": 86.38,
-        "90d": 89.34,
-        "1y": 85.05
+        "24h": 80.0,
+        "30d": 68.92,
+        "90d": 71.72,
+        "1y": 68.34
+      }
+    },
+    {
+      "ip": "146.0.23.67",
+      "version": 4,
+      "country_code": "al",
+      "country": "Albania",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "ITCOM PPPoE bussiness",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 64.62,
+        "30d": 64.93,
+        "90d": 66.68,
+        "1y": 66.88
       }
     },
     {
@@ -53,13 +107,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 91.23,
-        "30d": 81.64,
-        "90d": 84.59,
-        "1y": 82.22
+        "24h": 83.08,
+        "30d": 81.69,
+        "90d": 84.51,
+        "1y": 82.21
       }
     },
     {
@@ -80,13 +134,40 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 87.72,
-        "30d": 70.91,
-        "90d": 72.26,
-        "1y": 65.86
+        "24h": 87.69,
+        "30d": 71.22,
+        "90d": 72.27,
+        "1y": 65.92
+      }
+    },
+    {
+      "ip": "84.20.68.210",
+      "version": 4,
+      "country_code": "al",
+      "country": "Albania",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "ProNet Albania",
+      "domain": "210.68.20.84.in-addr.arpa",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 36.92,
+        "30d": 31.78,
+        "90d": 23.65,
+        "1y": 17.94
       }
     },
     {
@@ -105,15 +186,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 87.72,
-        "30d": 80.4,
-        "90d": 86.16,
-        "1y": 80.56
+        "24h": 93.85,
+        "30d": 80.8,
+        "90d": 86.23,
+        "1y": 80.62
       }
     },
     {
@@ -132,15 +213,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 87.72,
-        "30d": 81.79,
-        "90d": 85.53,
-        "1y": 87.54
+        "24h": 92.31,
+        "30d": 82.16,
+        "90d": 85.57,
+        "1y": 87.56
       }
     },
     {
@@ -156,18 +237,45 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 80.0,
+        "30d": 78.92,
+        "90d": 83.07,
+        "1y": 83.48
+      }
+    },
+    {
+      "ip": "77.247.95.14",
+      "version": 4,
+      "country_code": "al",
+      "country": "Albania",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Teleco Eighth",
+      "domain": "mx2.voip-albania.biz",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 85.96,
-        "30d": 79.02,
-        "90d": 83.23,
-        "1y": 83.58
+        "24h": 58.46,
+        "30d": 50.2,
+        "90d": 64.3,
+        "1y": 63.21
       }
     },
     {
@@ -183,7 +291,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -191,10 +299,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 84.21,
-        "30d": 55.56,
-        "90d": 71.98,
-        "1y": 80.0
+        "24h": 76.92,
+        "30d": 55.85,
+        "90d": 71.92,
+        "1y": 79.96
       }
     },
     {
@@ -213,15 +321,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": false
+        "ads": false,
+        "malware": false,
+        "adult": true
       },
       "uptime": {
-        "24h": 87.72,
-        "30d": 74.29,
+        "24h": 86.15,
+        "30d": 74.48,
         "90d": 77.2,
-        "1y": 75.1
+        "1y": 75.14
       }
     },
     {
@@ -240,15 +348,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.25,
-        "30d": 93.81,
-        "90d": 93.77,
-        "1y": 90.39
+        "24h": 98.46,
+        "30d": 94.05,
+        "90d": 93.82,
+        "1y": 90.43
       }
     }
   ]

@@ -4,8 +4,8 @@
     "country_name": "Nigeria",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-25T06:16:26Z",
-    "total_servers": 5
+    "generated_at": "2026-12-25T18:02:23Z",
+    "total_servers": 6
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.87,
-        "90d": 97.7,
-        "1y": 98.12
+        "30d": 97.97,
+        "90d": 97.72,
+        "1y": 98.13
+      }
+    },
+    {
+      "ip": "102.141.234.6",
+      "version": 4,
+      "country_code": "ng",
+      "country": "Nigeria",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "FederalUniversity",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 30.77,
+        "30d": 18.33,
+        "90d": 16.37,
+        "1y": 13.81
       }
     },
     {
@@ -58,8 +85,35 @@
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
-        "90d": 99.12,
+        "90d": 99.13,
         "1y": 99.65
+      }
+    },
+    {
+      "ip": "102.214.14.13",
+      "version": 4,
+      "country_code": "ng",
+      "country": "Nigeria",
+      "continent_code": "af",
+      "continent": "Africa",
+      "organization": "WOW Networks Limited",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 35.38,
+        "30d": 35.95,
+        "90d": 36.98,
+        "1y": 29.19
       }
     },
     {
@@ -80,40 +134,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.86,
-        "90d": 98.52,
+        "90d": 98.53,
         "1y": 99.45
-      }
-    },
-    {
-      "ip": "154.113.65.122",
-      "version": 4,
-      "country_code": "ng",
-      "country": "Nigeria",
-      "continent_code": "af",
-      "continent": "Africa",
-      "organization": "Ipngn",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": true,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 35.09,
-        "30d": 34.59,
-        "90d": 35.8,
-        "1y": 27.7
       }
     },
     {
@@ -134,13 +161,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 96.49,
-        "30d": 64.1,
-        "90d": 70.22,
-        "1y": 67.83
+        "24h": 93.85,
+        "30d": 64.71,
+        "90d": 70.3,
+        "1y": 67.9
       }
     }
   ]
