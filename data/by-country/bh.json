@@ -4,8 +4,8 @@
     "country_name": "Bahrain",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-26T06:14:50Z",
-    "total_servers": 3
+    "generated_at": "2026-12-26T18:02:34Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -24,14 +24,14 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 92.42,
-        "30d": 96.68,
-        "90d": 97.67,
+        "24h": 95.52,
+        "30d": 96.74,
+        "90d": 97.69,
         "1y": 98.69
       }
     },
@@ -52,14 +52,41 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 93.94,
-        "30d": 89.16,
-        "90d": 89.05,
-        "1y": 82.02
+        "24h": 97.01,
+        "30d": 89.36,
+        "90d": 89.16,
+        "1y": 82.09
+      }
+    },
+    {
+      "ip": "77.69.141.243",
+      "version": 4,
+      "country_code": "bh",
+      "country": "Bahrain",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Bahrain Telcommunication Company",
+      "domain": "static.ip.77.69.141.243.batelco.com.bh",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 67.16,
+        "30d": 50.74,
+        "90d": 47.59,
+        "1y": 68.49
       }
     },
     {
@@ -80,13 +107,13 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 74.24,
-        "30d": 56.74,
-        "90d": 51.06,
-        "1y": 43.67
+        "24h": 74.63,
+        "30d": 56.98,
+        "90d": 51.27,
+        "1y": 43.77
       }
     }
   ]

@@ -4,8 +4,8 @@
     "country_name": "Oman",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-26T06:14:50Z",
-    "total_servers": 16
+    "generated_at": "2026-12-26T18:02:34Z",
+    "total_servers": 18
   },
   "resolvers": [
     {
@@ -21,7 +21,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -30,9 +30,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 90.3,
-        "90d": 92.43,
-        "1y": 73.45
+        "30d": 90.47,
+        "90d": 92.49,
+        "1y": 73.55
       }
     },
     {
@@ -47,7 +47,7 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
@@ -57,9 +57,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.8,
-        "90d": 97.61,
-        "1y": 77.32
+        "30d": 98.83,
+        "90d": 97.63,
+        "1y": 77.4
       }
     },
     {
@@ -75,7 +75,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
@@ -83,10 +83,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 84.85,
-        "30d": 78.06,
-        "90d": 78.73,
-        "1y": 68.89
+        "24h": 82.09,
+        "30d": 78.2,
+        "90d": 78.79,
+        "1y": 69.02
       }
     },
     {
@@ -102,18 +102,45 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 95.52,
+        "30d": 90.73,
+        "90d": 93.66,
+        "1y": 61.96
+      }
+    },
+    {
+      "ip": "46.40.218.15",
+      "version": 4,
+      "country_code": "om",
+      "country": "Oman",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Nawras (Oman)",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 84.85,
-        "30d": 90.36,
-        "90d": 93.61,
-        "1y": 61.8
+        "24h": 49.25,
+        "30d": 47.65,
+        "90d": 47.41,
+        "1y": 43.04
       }
     },
     {
@@ -129,18 +156,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.31,
-        "90d": 86.88,
-        "1y": 63.84
+        "30d": 95.54,
+        "90d": 87.47,
+        "1y": 65.05
       }
     },
     {
@@ -156,7 +183,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -165,9 +192,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.87,
-        "90d": 96.96,
-        "1y": 63.53
+        "30d": 98.89,
+        "90d": 96.98,
+        "1y": 63.68
       }
     },
     {
@@ -183,7 +210,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -194,7 +221,7 @@
         "24h": 100.0,
         "30d": 99.87,
         "90d": 99.91,
-        "1y": 89.98
+        "1y": 90.02
       }
     },
     {
@@ -213,19 +240,46 @@
         "validating": true
       },
       "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 90.99,
+        "90d": 91.07,
+        "1y": 59.11
+      }
+    },
+    {
+      "ip": "5.21.243.47",
+      "version": 4,
+      "country_code": "om",
+      "country": "Oman",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Nawras ISP (Oman)",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
         "ads": false,
         "malware": false,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 90.82,
-        "90d": 91.01,
-        "1y": 58.89
+        "30d": 98.04,
+        "90d": 97.66,
+        "1y": 78.19
       }
     },
     {
-      "ip": "5.21.243.47",
+      "ip": "5.21.242.97",
       "version": 4,
       "country_code": "om",
       "country": "Oman",
@@ -246,36 +300,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.01,
-        "90d": 97.64,
-        "1y": 78.1
-      }
-    },
-    {
-      "ip": "5.21.242.97",
-      "version": 4,
-      "country_code": "om",
-      "country": "Oman",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Nawras ISP (Oman)",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 100.0,
-        "30d": 99.07,
-        "90d": 97.52,
-        "1y": 64.08
+        "30d": 99.09,
+        "90d": 97.54,
+        "1y": 64.22
       }
     },
     {
@@ -294,15 +321,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.87,
+        "30d": 97.91,
         "90d": 98.95,
-        "1y": 77.55
+        "1y": 77.63
       }
     },
     {
@@ -318,18 +345,45 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 93.94,
-        "30d": 94.88,
-        "90d": 95.81,
-        "1y": 55.44
+        "24h": 98.51,
+        "30d": 95.17,
+        "90d": 95.84,
+        "1y": 55.65
+      }
+    },
+    {
+      "ip": "46.40.227.57",
+      "version": 4,
+      "country_code": "om",
+      "country": "Oman",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Nawras (Oman)",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 91.04,
+        "30d": 98.07,
+        "90d": 98.82,
+        "1y": 88.41
       }
     },
     {
@@ -345,18 +399,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.53,
-        "90d": 99.53,
-        "1y": 86.15
+        "30d": 99.54,
+        "90d": 99.54,
+        "1y": 86.2
       }
     },
     {
@@ -376,14 +430,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 98.48,
-        "30d": 99.4,
-        "90d": 98.45,
-        "1y": 76.68
+        "24h": 100.0,
+        "30d": 99.41,
+        "90d": 98.46,
+        "1y": 76.78
       }
     },
     {
@@ -402,15 +456,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 98.48,
-        "30d": 94.55,
-        "90d": 95.6,
-        "1y": 61.95
+        "24h": 98.51,
+        "30d": 94.78,
+        "90d": 95.63,
+        "1y": 62.1
       }
     },
     {
@@ -426,10 +480,10 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
@@ -437,7 +491,7 @@
         "24h": 100.0,
         "30d": 99.8,
         "90d": 99.66,
-        "1y": 78.99
+        "1y": 79.07
       }
     }
   ]
