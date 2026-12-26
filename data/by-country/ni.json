@@ -4,7 +4,7 @@
     "country_name": "Nicaragua",
     "continent_code": "na",
     "continent_name": "North America",
-    "generated_at": "2026-12-25T18:02:23Z",
+    "generated_at": "2026-12-26T06:14:50Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 93.85,
-        "30d": 88.99,
-        "90d": 88.47,
-        "1y": 86.87
+        "24h": 96.97,
+        "30d": 89.63,
+        "90d": 88.55,
+        "1y": 86.92
       }
     }
   ]

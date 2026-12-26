@@ -4,8 +4,8 @@
     "country_name": "Hungary",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-25T18:02:23Z",
-    "total_servers": 26
+    "generated_at": "2026-12-26T06:14:50Z",
+    "total_servers": 36
   },
   "resolvers": [
     {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 87.69,
-        "30d": 76.35,
-        "90d": 75.64,
-        "1y": 73.49
+        "24h": 90.91,
+        "30d": 76.88,
+        "90d": 75.72,
+        "1y": 73.55
       }
     },
     {
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 92.31,
-        "30d": 93.78,
-        "90d": 93.35,
-        "1y": 95.3
+        "24h": 95.45,
+        "30d": 93.82,
+        "90d": 93.36,
+        "1y": 95.31
       }
     },
     {
@@ -84,9 +84,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.55,
-        "90d": 90.73,
-        "1y": 72.96
+        "30d": 99.25,
+        "90d": 90.93,
+        "1y": 73.41
       }
     },
     {
@@ -102,18 +102,45 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 81.82,
+        "30d": 74.73,
+        "90d": 77.24,
+        "1y": 75.31
+      }
+    },
+    {
+      "ip": "85.90.160.69",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Opcnet Core",
+      "domain": "host-160-69.opticon.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
         "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 83.08,
-        "30d": 74.32,
-        "90d": 77.2,
-        "1y": 75.26
+        "24h": 87.88,
+        "30d": 81.66,
+        "90d": 73.15,
+        "1y": 66.44
       }
     },
     {
@@ -132,15 +159,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 96.92,
-        "30d": 95.95,
-        "90d": 97.75,
-        "1y": 98.91
+        "24h": 93.94,
+        "30d": 95.81,
+        "90d": 97.67,
+        "1y": 98.88
       }
     },
     {
@@ -164,10 +191,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 84.62,
-        "30d": 65.2,
-        "90d": 68.89,
-        "1y": 67.21
+        "24h": 77.27,
+        "30d": 65.56,
+        "90d": 68.91,
+        "1y": 67.26
       }
     },
     {
@@ -192,9 +219,36 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.66,
-        "90d": 97.77,
+        "30d": 99.67,
+        "90d": 97.79,
         "1y": 98.79
+      }
+    },
+    {
+      "ip": "89.134.183.229",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "One Hungary Ltd",
+      "domain": "catv-89-134-183-229.catv.fixed.one.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 45.45,
+        "30d": 49.2,
+        "90d": 60.74,
+        "1y": 62.59
       }
     },
     {
@@ -214,14 +268,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 95.38,
-        "30d": 95.81,
-        "90d": 95.72,
-        "1y": 95.9
+        "24h": 92.42,
+        "30d": 95.88,
+        "90d": 95.69,
+        "1y": 95.88
       }
     },
     {
@@ -240,15 +294,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.42,
-        "90d": 98.03,
-        "1y": 98.97
+        "30d": 96.48,
+        "90d": 98.05,
+        "1y": 98.98
       }
     },
     {
@@ -267,15 +321,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 93.85,
-        "30d": 92.91,
+        "24h": 93.94,
+        "30d": 92.89,
         "90d": 92.5,
-        "1y": 90.83
+        "1y": 90.84
       }
     },
     {
@@ -291,7 +345,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": true,
@@ -299,9 +353,9 @@
         "adult": true
       },
       "uptime": {
-        "24h": 89.23,
-        "30d": 73.72,
-        "90d": 75.08,
+        "24h": 81.82,
+        "30d": 73.82,
+        "90d": 75.04,
         "1y": 77.03
       }
     },
@@ -318,18 +372,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 80.0,
-        "30d": 67.91,
-        "90d": 79.95,
-        "1y": 78.76
+        "24h": 81.82,
+        "30d": 68.62,
+        "90d": 80.03,
+        "1y": 78.81
       }
     },
     {
@@ -348,15 +402,42 @@
         "validating": false
       },
       "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 84.85,
+        "30d": 75.47,
+        "90d": 78.47,
+        "1y": 84.91
+      }
+    },
+    {
+      "ip": "78.131.88.3",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "DIGI",
+      "domain": "78-131-88-3.static.hdsnet.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
         "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 86.15,
-        "30d": 74.92,
-        "90d": 78.43,
-        "1y": 84.9
+        "24h": 53.03,
+        "30d": 44.03,
+        "90d": 39.8,
+        "1y": 52.11
       }
     },
     {
@@ -380,10 +461,37 @@
         "adult": true
       },
       "uptime": {
-        "24h": 52.31,
-        "30d": 47.77,
-        "90d": 64.93,
-        "1y": 74.64
+        "24h": 53.03,
+        "30d": 47.81,
+        "90d": 64.59,
+        "1y": 74.52
+      }
+    },
+    {
+      "ip": "195.228.189.230",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Magyar Telekom",
+      "domain": "lotus.digitalcity.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 34.85,
+        "30d": 46.31,
+        "90d": 37.82,
+        "1y": 28.46
       }
     },
     {
@@ -402,15 +510,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 92.31,
-        "30d": 78.18,
-        "90d": 80.32,
-        "1y": 79.04
+        "24h": 86.36,
+        "30d": 78.41,
+        "90d": 80.28,
+        "1y": 79.06
       }
     },
     {
@@ -430,14 +538,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.19,
-        "90d": 94.47,
-        "1y": 97.46
+        "30d": 99.2,
+        "90d": 94.51,
+        "1y": 97.47
       }
     },
     {
@@ -457,14 +565,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 93.85,
-        "30d": 74.66,
-        "90d": 75.33,
-        "1y": 75.28
+        "24h": 81.82,
+        "30d": 74.67,
+        "90d": 75.19,
+        "1y": 75.24
       }
     },
     {
@@ -480,18 +588,45 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 80.3,
+        "30d": 79.87,
+        "90d": 59.53,
+        "1y": 42.67
+      }
+    },
+    {
+      "ip": "92.249.219.159",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "HDSNET",
+      "domain": "92-249-219-159.static.hdsnet.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
         "validating": false
       },
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 75.38,
-        "30d": 79.59,
-        "90d": 59.12,
-        "1y": 42.5
+        "24h": 45.45,
+        "30d": 46.38,
+        "90d": 41.97,
+        "1y": 53.17
       }
     },
     {
@@ -510,15 +645,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 67.69,
-        "30d": 51.76,
-        "90d": 54.56,
-        "1y": 54.32
+        "24h": 62.12,
+        "30d": 51.8,
+        "90d": 54.48,
+        "1y": 54.34
       }
     },
     {
@@ -537,15 +672,69 @@
         "validating": true
       },
       "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 77.27,
+        "30d": 77.21,
+        "90d": 84.19,
+        "1y": 86.42
+      }
+    },
+    {
+      "ip": "81.183.212.194",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "T-Online Co",
+      "domain": "dsl51B7D4C2.fixip.t-online.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
         "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 83.08,
-        "30d": 77.16,
-        "90d": 84.32,
-        "1y": 86.45
+        "24h": 50.0,
+        "30d": 43.88,
+        "90d": 43.86,
+        "1y": 41.35
+      }
+    },
+    {
+      "ip": "195.228.81.117",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "C3 Foundation",
+      "domain": "dslC3E45175.fixip.t-online.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 48.48,
+        "30d": 50.83,
+        "90d": 48.62,
+        "1y": 49.29
       }
     },
     {
@@ -565,14 +754,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 97.57,
-        "90d": 94.94,
-        "1y": 96.99
+        "30d": 97.61,
+        "90d": 94.98,
+        "1y": 97.0
       }
     },
     {
@@ -591,26 +780,26 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.33,
-        "90d": 95.73,
-        "1y": 97.6
+        "30d": 95.41,
+        "90d": 95.76,
+        "1y": 97.61
       }
     },
     {
-      "ip": "81.183.224.48",
+      "ip": "81.183.223.33",
       "version": 4,
       "country_code": "hu",
       "country": "Hungary",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Magyar Telekom",
-      "domain": "mail.teszt1.hu",
+      "organization": "T-Online Co",
+      "domain": "dsl51B7DF21.fixip.t-online.hu",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -618,15 +807,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 32.31,
-        "30d": 33.18,
-        "90d": 33.73,
-        "1y": 31.54
+        "24h": 34.85,
+        "30d": 34.68,
+        "90d": 32.74,
+        "1y": 30.35
       }
     },
     {
@@ -637,7 +826,34 @@
       "continent_code": "eu",
       "continent": "Europe",
       "organization": "Magyar Telekom",
-      "domain": "newborn.scale.hu",
+      "domain": "51B6F494.dsl.pool.telekom.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 78.79,
+        "30d": 74.49,
+        "90d": 77.89,
+        "1y": 59.78
+      }
+    },
+    {
+      "ip": "81.183.216.211",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "T-Online Co",
+      "domain": "dsl51B7D8D3.fixip.t-online.hu",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -650,10 +866,10 @@
         "adult": true
       },
       "uptime": {
-        "24h": 80.0,
-        "30d": 74.19,
-        "90d": 77.92,
-        "1y": 59.68
+        "24h": 59.09,
+        "30d": 70.61,
+        "90d": 73.15,
+        "1y": 69.51
       }
     },
     {
@@ -673,14 +889,68 @@
       },
       "blocking": {
         "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 81.82,
+        "30d": 80.65,
+        "90d": 71.94,
+        "1y": 66.03
+      }
+    },
+    {
+      "ip": "81.183.233.205",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Magyar Telekom",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 75.76,
+        "30d": 73.67,
+        "90d": 76.78,
+        "1y": 79.61
+      }
+    },
+    {
+      "ip": "195.228.39.166",
+      "version": 4,
+      "country_code": "hu",
+      "country": "Hungary",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Magyar Telekom",
+      "domain": "mail.premieroutlets.hu",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 73.85,
-        "30d": 80.14,
-        "90d": 71.74,
-        "1y": 65.93
+        "24h": 77.27,
+        "30d": 75.47,
+        "90d": 73.55,
+        "1y": 74.81
       }
     },
     {
@@ -696,18 +966,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 70.88,
-        "90d": 79.77,
-        "1y": 73.75
+        "24h": 89.39,
+        "30d": 71.3,
+        "90d": 79.87,
+        "1y": 73.89
       }
     }
   ]

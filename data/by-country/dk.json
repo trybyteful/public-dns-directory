@@ -4,7 +4,7 @@
     "country_name": "Denmark",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-25T18:02:23Z",
+    "generated_at": "2026-12-26T06:14:50Z",
     "total_servers": 23
   },
   "resolvers": [
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 65.44,
-        "90d": 44.95,
-        "1y": 19.73
+        "30d": 72.78,
+        "90d": 53.02,
+        "1y": 25.36
       }
     },
     {
@@ -52,13 +52,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 94.8,
-        "90d": 97.06,
+        "30d": 94.88,
+        "90d": 97.09,
         "1y": 98.45
       }
     },
@@ -83,10 +83,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.46,
-        "30d": 99.59,
-        "90d": 94.85,
-        "1y": 96.71
+        "24h": 98.48,
+        "30d": 99.6,
+        "90d": 94.91,
+        "1y": 96.72
       }
     },
     {
@@ -101,19 +101,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 79.73,
-        "90d": 79.89,
-        "1y": 88.67
+        "24h": 83.33,
+        "30d": 79.93,
+        "90d": 79.84,
+        "1y": 88.65
       }
     },
     {
@@ -133,14 +133,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.78,
-        "90d": 96.1,
-        "1y": 97.2
+        "30d": 98.8,
+        "90d": 96.12,
+        "1y": 97.21
       }
     },
     {
@@ -164,10 +164,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 43.75,
-        "30d": 36.78,
-        "90d": 33.77,
-        "1y": 28.31
+        "24h": 37.88,
+        "30d": 36.42,
+        "90d": 33.53,
+        "1y": 28.22
       }
     },
     {
@@ -191,10 +191,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 96.92,
-        "30d": 97.16,
-        "90d": 85.61,
-        "1y": 78.5
+        "24h": 96.97,
+        "30d": 97.07,
+        "90d": 85.74,
+        "1y": 78.67
       }
     },
     {
@@ -215,13 +215,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 84.86,
-        "90d": 75.63,
-        "1y": 37.51
+        "30d": 85.17,
+        "90d": 76.23,
+        "1y": 37.79
       }
     },
     {
@@ -240,15 +240,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 95.38,
-        "30d": 92.64,
-        "90d": 89.54,
-        "1y": 89.06
+        "24h": 96.97,
+        "30d": 92.89,
+        "90d": 89.64,
+        "1y": 89.11
       }
     },
     {
@@ -264,7 +264,7 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
@@ -272,10 +272,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 78.46,
-        "30d": 64.05,
-        "90d": 46.65,
-        "1y": 22.41
+        "24h": 95.45,
+        "30d": 64.76,
+        "90d": 47.32,
+        "1y": 22.77
       }
     },
     {
@@ -300,8 +300,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.92,
-        "90d": 96.41,
+        "30d": 98.94,
+        "90d": 96.43,
         "1y": 97.84
       }
     },
@@ -321,15 +321,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 93.85,
-        "30d": 87.77,
-        "90d": 89.57,
-        "1y": 88.55
+        "24h": 98.48,
+        "30d": 88.1,
+        "90d": 89.67,
+        "1y": 88.59
+      }
+    },
+    {
+      "ip": "95.209.144.148",
+      "version": 4,
+      "country_code": "dk",
+      "country": "Denmark",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Hi3G Access AB",
+      "domain": "95.209.144.148.3.dk",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 46.97,
+        "30d": 39.67,
+        "90d": 34.06,
+        "1y": 21.21
       }
     },
     {
@@ -348,15 +375,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.72,
-        "90d": 96.19,
-        "1y": 97.37
+        "30d": 98.74,
+        "90d": 96.22,
+        "1y": 97.38
       }
     },
     {
@@ -375,42 +402,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.05,
-        "90d": 97.41,
-        "1y": 98.56
-      }
-    },
-    {
-      "ip": "82.192.169.38",
-      "version": 4,
-      "country_code": "dk",
-      "country": "Denmark",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "Globalconnect P2P",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
-        "validating": true
-      },
-      "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 87.69,
-        "30d": 81.32,
-        "90d": 82.23,
-        "1y": 82.72
+        "30d": 99.07,
+        "90d": 97.43,
+        "1y": 98.57
       }
     },
     {
@@ -429,15 +429,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.85,
-        "90d": 95.97,
-        "1y": 97.02
+        "30d": 98.87,
+        "90d": 96.0,
+        "1y": 97.03
       }
     },
     {
@@ -453,18 +453,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 96.92,
-        "30d": 93.58,
-        "90d": 91.53,
-        "1y": 55.36
+        "24h": 96.97,
+        "30d": 93.62,
+        "90d": 91.57,
+        "1y": 55.6
       }
     },
     {
@@ -483,15 +483,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.46,
-        "30d": 93.06,
-        "90d": 90.38,
-        "1y": 87.16
+        "24h": 96.97,
+        "30d": 93.04,
+        "90d": 90.65,
+        "1y": 87.18
       }
     },
     {
@@ -517,8 +517,8 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.8,
-        "90d": 97.81,
-        "1y": 92.54
+        "90d": 97.83,
+        "1y": 92.56
       }
     },
     {
@@ -537,15 +537,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.46,
-        "30d": 97.84,
-        "90d": 98.19,
-        "1y": 99.06
+        "24h": 100.0,
+        "30d": 97.87,
+        "90d": 98.2,
+        "1y": 99.07
       }
     },
     {
@@ -565,14 +565,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.92,
-        "90d": 96.6,
-        "1y": 97.08
+        "30d": 98.94,
+        "90d": 96.62,
+        "1y": 97.09
       }
     },
     {
@@ -597,9 +597,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.78,
-        "90d": 96.53,
-        "1y": 96.89
+        "30d": 98.8,
+        "90d": 96.56,
+        "1y": 96.9
       }
     },
     {
@@ -618,15 +618,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 89.23,
-        "30d": 81.42,
-        "90d": 75.36,
-        "1y": 58.65
+        "24h": 86.36,
+        "30d": 81.59,
+        "90d": 75.47,
+        "1y": 58.81
       }
     }
   ]

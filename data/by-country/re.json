@@ -4,7 +4,7 @@
     "country_name": "Réunion",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2026-12-25T18:02:23Z",
+    "generated_at": "2026-12-26T06:14:50Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -20,19 +20,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
         "ads": true,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 87.69,
-        "30d": 77.16,
-        "90d": 82.23,
-        "1y": 85.84
+        "24h": 81.82,
+        "30d": 77.34,
+        "90d": 82.17,
+        "1y": 85.83
       }
     }
   ]
