@@ -4,8 +4,8 @@
     "country_name": "Slovakia",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-27T06:14:44Z",
-    "total_servers": 19
+    "generated_at": "2026-12-27T18:02:32Z",
+    "total_servers": 23
   },
   "resolvers": [
     {
@@ -26,13 +26,40 @@
       "blocking": {
         "ads": false,
         "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 97.06,
+        "30d": 98.43,
+        "90d": 99.15,
+        "1y": 99.14
+      }
+    },
+    {
+      "ip": "87.244.225.197",
+      "version": 4,
+      "country_code": "sk",
+      "country": "Slovakia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Caly IT 0003 Engt",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 95.59,
-        "30d": 98.4,
-        "90d": 99.14,
-        "1y": 99.14
+        "24h": 60.29,
+        "30d": 50.13,
+        "90d": 47.07,
+        "1y": 37.27
       }
     },
     {
@@ -57,7 +84,7 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.49,
+        "30d": 99.5,
         "90d": 99.76,
         "1y": 99.53
       }
@@ -80,13 +107,13 @@
       "blocking": {
         "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 73.53,
-        "30d": 79.12,
-        "90d": 80.81,
-        "1y": 85.59
+        "24h": 69.12,
+        "30d": 79.09,
+        "90d": 80.8,
+        "1y": 85.58
       }
     },
     {
@@ -112,8 +139,35 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.62,
-        "90d": 97.86,
-        "1y": 98.95
+        "90d": 97.88,
+        "1y": 98.96
+      }
+    },
+    {
+      "ip": "87.197.176.189",
+      "version": 4,
+      "country_code": "sk",
+      "country": "Slovakia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Slovak Telekom, a.s.",
+      "domain": "static-bband-189.87-197-176.telecom.sk",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 91.18,
+        "30d": 77.34,
+        "90d": 79.16,
+        "1y": 79.16
       }
     },
     {
@@ -137,10 +191,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 98.53,
-        "30d": 91.74,
-        "90d": 83.47,
-        "1y": 76.93
+        "24h": 92.65,
+        "30d": 91.62,
+        "90d": 83.53,
+        "1y": 76.97
       }
     },
     {
@@ -159,15 +213,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.55,
+        "30d": 99.56,
         "90d": 99.36,
-        "1y": 99.06
+        "1y": 99.07
       }
     },
     {
@@ -186,15 +240,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.62,
-        "90d": 98.47,
-        "1y": 99.18
+        "90d": 98.48,
+        "1y": 99.19
       }
     },
     {
@@ -240,15 +294,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 92.65,
-        "30d": 78.54,
-        "90d": 80.72,
-        "1y": 77.94
+        "24h": 94.12,
+        "30d": 78.97,
+        "90d": 80.86,
+        "1y": 78.02
       }
     },
     {
@@ -273,8 +327,8 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.74,
-        "90d": 98.47,
+        "30d": 99.75,
+        "90d": 98.48,
         "1y": 99.25
       }
     },
@@ -300,9 +354,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.1,
-        "90d": 97.59,
-        "1y": 98.33
+        "30d": 99.12,
+        "90d": 97.6,
+        "1y": 98.34
       }
     },
     {
@@ -317,19 +371,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
-        "24h": 80.88,
-        "30d": 57.66,
-        "90d": 60.79,
-        "1y": 56.72
+        "24h": 61.76,
+        "30d": 57.12,
+        "90d": 60.56,
+        "1y": 56.64
       }
     },
     {
@@ -349,14 +403,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 92.65,
-        "30d": 95.13,
-        "90d": 94.87,
-        "1y": 92.1
+        "24h": 97.06,
+        "30d": 95.27,
+        "90d": 94.93,
+        "1y": 92.15
       }
     },
     {
@@ -381,7 +435,7 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.04,
+        "30d": 99.06,
         "90d": 99.51,
         "1y": 99.68
       }
@@ -399,18 +453,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 48.53,
-        "30d": 52.91,
+        "24h": 55.88,
+        "30d": 52.8,
         "90d": 48.04,
-        "1y": 37.05
+        "1y": 37.08
       }
     },
     {
@@ -429,15 +483,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 96.8,
-        "90d": 84.02,
-        "1y": 76.58
+        "30d": 97.24,
+        "90d": 84.16,
+        "1y": 76.67
       }
     },
     {
@@ -462,9 +516,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 99.17,
-        "90d": 98.84,
-        "1y": 98.29
+        "30d": 99.18,
+        "90d": 98.85,
+        "1y": 98.3
       }
     },
     {
@@ -484,14 +538,41 @@
       },
       "blocking": {
         "ads": false,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 98.53,
+        "30d": 97.48,
+        "90d": 98.57,
+        "1y": 98.99
+      }
+    },
+    {
+      "ip": "87.244.225.209",
+      "version": 4,
+      "country_code": "sk",
+      "country": "Slovakia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Caly IT 0003 Engt",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 97.5,
-        "90d": 98.59,
-        "1y": 99.0
+        "24h": 61.76,
+        "30d": 52.02,
+        "90d": 48.56,
+        "1y": 37.55
       }
     },
     {
@@ -515,10 +596,37 @@
         "adult": false
       },
       "uptime": {
-        "24h": 75.0,
-        "30d": 92.18,
-        "90d": 88.0,
-        "1y": 92.22
+        "24h": 58.82,
+        "30d": 91.49,
+        "90d": 87.7,
+        "1y": 92.1
+      }
+    },
+    {
+      "ip": "90.176.22.74",
+      "version": 4,
+      "country_code": "sk",
+      "country": "Slovakia",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "O2bs Static",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": false,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 26.47,
+        "30d": 34.28,
+        "90d": 48.83,
+        "1y": 59.76
       }
     }
   ]
