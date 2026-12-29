@@ -4,8 +4,8 @@
     "country_name": "Laos",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-29T06:16:56Z",
-    "total_servers": 2
+    "generated_at": "2026-12-29T18:02:13Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
         "24h": 95.31,
-        "30d": 93.11,
-        "90d": 95.61,
-        "1y": 96.98
+        "30d": 93.03,
+        "90d": 95.53,
+        "1y": 96.95
       }
     },
     {
@@ -57,9 +57,36 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 95.99,
-        "90d": 97.23,
-        "1y": 95.65
+        "30d": 96.04,
+        "90d": 97.24,
+        "1y": 95.66
+      }
+    },
+    {
+      "ip": "202.123.179.205",
+      "version": 4,
+      "country_code": "la",
+      "country": "Laos",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "Sky Telecom State Company",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 92.19,
+        "30d": 93.68,
+        "90d": 92.86,
+        "1y": 96.51
       }
     }
   ]

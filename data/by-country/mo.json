@@ -4,7 +4,7 @@
     "country_name": "Macao",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-29T06:16:56Z",
+    "generated_at": "2026-12-29T18:02:13Z",
     "total_servers": 4
   },
   "resolvers": [
@@ -21,7 +21,7 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
@@ -52,14 +52,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 95.31,
-        "30d": 92.27,
-        "90d": 88.79,
-        "1y": 85.97
+        "24h": 90.62,
+        "30d": 92.21,
+        "90d": 89.0,
+        "1y": 85.98
       }
     },
     {
@@ -84,9 +84,9 @@
       },
       "uptime": {
         "24h": 95.31,
-        "30d": 98.68,
-        "90d": 98.32,
-        "1y": 97.94
+        "30d": 98.7,
+        "90d": 98.35,
+        "1y": 97.95
       }
     },
     {
@@ -106,14 +106,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
         "24h": 70.31,
-        "30d": 78.97,
-        "90d": 78.24,
-        "1y": 88.67
+        "30d": 79.04,
+        "90d": 78.42,
+        "1y": 88.64
       }
     }
   ]

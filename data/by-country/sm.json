@@ -4,7 +4,7 @@
     "country_name": "San Marino",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-29T06:16:56Z",
+    "generated_at": "2026-12-29T18:02:13Z",
     "total_servers": 1
   },
   "resolvers": [
@@ -21,18 +21,18 @@
       "anycast": true,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.32,
-        "90d": 97.61,
-        "1y": 92.44
+        "24h": 98.44,
+        "30d": 98.35,
+        "90d": 97.79,
+        "1y": 92.46
       }
     }
   ]

@@ -4,8 +4,8 @@
     "country_name": "Andorra",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-29T06:16:56Z",
-    "total_servers": 4
+    "generated_at": "2026-12-29T18:02:13Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 89.06,
-        "30d": 78.19,
-        "90d": 80.91,
-        "1y": 79.54
+        "24h": 84.38,
+        "30d": 78.16,
+        "90d": 80.97,
+        "1y": 79.53
       }
     },
     {
@@ -48,45 +48,18 @@
       "anycast": false,
       "dnssec": {
         "aware": false,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
-      },
-      "uptime": {
-        "24h": 56.25,
-        "30d": 45.72,
-        "90d": 44.15,
-        "1y": 44.8
-      }
-    },
-    {
-      "ip": "85.94.179.243",
-      "version": 4,
-      "country_code": "ad",
-      "country": "Andorra",
-      "continent_code": "eu",
-      "continent": "Europe",
-      "organization": "ANDORRA TELECOM, S.A.U",
-      "domain": "m85-94-179-243.andorpac.ad",
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": false,
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 71.88,
-        "30d": 66.99,
-        "90d": 76.86,
-        "1y": 83.38
+        "24h": 51.56,
+        "30d": 45.55,
+        "90d": 44.28,
+        "1y": 44.76
       }
     },
     {
@@ -106,14 +79,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.88,
-        "90d": 97.19,
-        "1y": 95.67
+        "90d": 97.2,
+        "1y": 95.68
       }
     }
   ]
