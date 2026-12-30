@@ -4,8 +4,8 @@
     "country_name": "Macao",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-30T06:16:35Z",
-    "total_servers": 3
+    "generated_at": "2026-12-30T18:02:27Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -47,19 +47,19 @@
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": false,
+        "aware": true,
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
-        "adult": true
+        "ads": false,
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 92.15,
-        "90d": 89.16,
-        "1y": 86.0
+        "24h": 89.23,
+        "30d": 92.06,
+        "90d": 89.37,
+        "1y": 86.01
       }
     },
     {
@@ -84,9 +84,36 @@
       },
       "uptime": {
         "24h": 93.85,
-        "30d": 98.49,
-        "90d": 98.24,
+        "30d": 98.5,
+        "90d": 98.25,
         "1y": 97.92
+      }
+    },
+    {
+      "ip": "202.175.113.124",
+      "version": 4,
+      "country_code": "mo",
+      "country": "Macao",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "CTM Internet Service",
+      "domain": "z113l124.static.ctm.net",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": false,
+        "malware": false,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 72.31,
+        "30d": 78.95,
+        "90d": 78.39,
+        "1y": 88.52
       }
     }
   ]
