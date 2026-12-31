@@ -4,8 +4,8 @@
     "country_name": "Tajikistan",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-30T18:02:27Z",
-    "total_servers": 6
+    "generated_at": "2026-12-31T06:16:35Z",
+    "total_servers": 5
   },
   "resolvers": [
     {
@@ -25,13 +25,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.94,
-        "90d": 99.82,
+        "90d": 99.85,
         "1y": 99.74
       }
     },
@@ -51,15 +51,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": true,
+        "ads": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
         "24h": 87.69,
-        "30d": 80.91,
-        "90d": 62.41,
-        "1y": 47.53
+        "30d": 81.17,
+        "90d": 62.91,
+        "1y": 47.73
       }
     },
     {
@@ -85,7 +85,7 @@
       "uptime": {
         "24h": 100.0,
         "30d": 99.83,
-        "90d": 99.82,
+        "90d": 99.85,
         "1y": 99.67
       }
     },
@@ -105,42 +105,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
         "24h": 83.08,
-        "30d": 85.57,
-        "90d": 76.65,
-        "1y": 55.62
-      }
-    },
-    {
-      "ip": "85.9.131.165",
-      "version": 4,
-      "country_code": "tj",
-      "country": "Tajikistan",
-      "continent_code": "as",
-      "continent": "Asia",
-      "organization": "Tacom Network",
-      "domain": null,
-      "trusted": false,
-      "anycast": false,
-      "dnssec": {
-        "aware": true,
-        "validating": false
-      },
-      "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
-      },
-      "uptime": {
-        "24h": 95.38,
-        "30d": 86.54,
-        "90d": 87.72,
-        "1y": 87.02
+        "30d": 85.42,
+        "90d": 77.18,
+        "1y": 55.76
       }
     },
     {
@@ -159,15 +132,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 72.31,
-        "30d": 66.99,
-        "90d": 65.87,
-        "1y": 56.81
+        "24h": 66.15,
+        "30d": 66.55,
+        "90d": 65.95,
+        "1y": 56.82
       }
     }
   ]

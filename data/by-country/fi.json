@@ -4,8 +4,8 @@
     "country_name": "Finland",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2026-12-30T18:02:27Z",
-    "total_servers": 3
+    "generated_at": "2026-12-31T06:16:35Z",
+    "total_servers": 4
   },
   "resolvers": [
     {
@@ -21,29 +21,29 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": false,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 90.77,
-        "30d": 95.57,
-        "90d": 95.41,
-        "1y": 96.81
+        "24h": 87.69,
+        "30d": 95.41,
+        "90d": 95.48,
+        "1y": 96.79
       }
     },
     {
-      "ip": "80.186.145.164",
+      "ip": "84.249.85.95",
       "version": 4,
       "country_code": "fi",
       "country": "Finland",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Elisa Oyj",
-      "domain": "80-186-145-164.elisa-mobile.fi",
+      "organization": "TeliaSonera Finland Oyj",
+      "domain": "dsl-tkubng12-54f955-95.dhcp.inet.fi",
       "trusted": false,
       "anycast": false,
       "dnssec": {
@@ -51,15 +51,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 63.08,
-        "30d": 54.0,
-        "90d": 67.64,
-        "1y": 80.86
+        "24h": 58.46,
+        "30d": 54.27,
+        "90d": 52.72,
+        "1y": 53.75
       }
     },
     {
@@ -79,7 +79,7 @@
       },
       "blocking": {
         "ads": false,
-        "malware": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
@@ -87,6 +87,33 @@
         "30d": 99.25,
         "90d": 98.79,
         "1y": 99.31
+      }
+    },
+    {
+      "ip": "195.140.195.21",
+      "version": 4,
+      "country_code": "fi",
+      "country": "Finland",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "TREX Regional Exchanges Oy",
+      "domain": "resolver1.dns.trex.fi",
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": true,
+        "malware": true,
+        "adult": true
+      },
+      "uptime": {
+        "24h": 84.62,
+        "30d": 92.37,
+        "90d": 92.59,
+        "1y": 92.86
       }
     }
   ]
