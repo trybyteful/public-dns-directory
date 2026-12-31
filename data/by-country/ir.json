@@ -4,7 +4,7 @@
     "country_name": "Iran",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2026-12-31T06:16:35Z",
+    "generated_at": "2026-12-31T18:02:21Z",
     "total_servers": 8
   },
   "resolvers": [
@@ -21,11 +21,11 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -51,15 +51,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": true
+        "ads": true,
+        "malware": true,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.77,
         "90d": 99.68,
-        "1y": 99.16
+        "1y": 99.17
       }
     },
     {
@@ -79,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": false,
-        "adult": false
+        "malware": true,
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 84.39,
-        "90d": 87.3,
-        "1y": 93.37
+        "30d": 85.21,
+        "90d": 87.32,
+        "1y": 93.39
       }
     },
     {
@@ -106,14 +106,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.89,
-        "90d": 99.05,
-        "1y": 79.79
+        "90d": 99.06,
+        "1y": 79.88
       }
     },
     {
@@ -161,7 +161,7 @@
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -186,15 +186,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 93.85,
-        "30d": 92.77,
-        "90d": 92.96,
-        "1y": 92.96
+        "24h": 100.0,
+        "30d": 92.84,
+        "90d": 93.07,
+        "1y": 93.07
       }
     },
     {
@@ -213,7 +213,7 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
