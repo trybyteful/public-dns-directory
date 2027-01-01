@@ -4,8 +4,8 @@
     "country_name": "Kuwait",
     "continent_code": "as",
     "continent_name": "Asia",
-    "generated_at": "2027-01-01T06:16:55Z",
-    "total_servers": 2
+    "generated_at": "2027-01-01T18:02:32Z",
+    "total_servers": 3
   },
   "resolvers": [
     {
@@ -24,15 +24,42 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 100.0,
+        "30d": 98.12,
+        "90d": 97.41,
+        "1y": 97.58
+      }
+    },
+    {
+      "ip": "62.150.254.82",
+      "version": 4,
+      "country_code": "kw",
+      "country": "Kuwait",
+      "continent_code": "as",
+      "continent": "Asia",
+      "organization": "QualityNet General Trading & Contracting Co.",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": true
+      },
+      "blocking": {
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 100.0,
-        "30d": 98.06,
-        "90d": 97.41,
-        "1y": 97.57
+        "24h": 20.59,
+        "30d": 20.56,
+        "90d": 21.99,
+        "1y": 43.14
       }
     },
     {
@@ -52,14 +79,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": true
       },
       "uptime": {
-        "24h": 43.28,
-        "30d": 38.19,
-        "90d": 34.61,
-        "1y": 35.74
+        "24h": 45.59,
+        "30d": 38.3,
+        "90d": 34.73,
+        "1y": 35.79
       }
     }
   ]

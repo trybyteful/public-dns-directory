@@ -4,8 +4,8 @@
     "country_name": "Norway",
     "continent_code": "eu",
     "continent_name": "Europe",
-    "generated_at": "2027-01-01T06:16:55Z",
-    "total_servers": 25
+    "generated_at": "2027-01-01T18:02:32Z",
+    "total_servers": 26
   },
   "resolvers": [
     {
@@ -24,15 +24,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
-        "adult": true
+        "ads": false,
+        "malware": true,
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 93.31,
+        "30d": 93.55,
         "90d": 93.43,
-        "1y": 95.89
+        "1y": 95.9
       }
     },
     {
@@ -51,7 +51,7 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
@@ -105,15 +105,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": false
+        "adult": true
       },
       "uptime": {
         "24h": 100.0,
         "30d": 99.83,
         "90d": 99.85,
-        "1y": 99.91
+        "1y": 99.92
       }
     },
     {
@@ -129,18 +129,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": false,
+        "ads": false,
+        "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 83.58,
-        "30d": 66.5,
-        "90d": 69.38,
-        "1y": 72.44
+        "24h": 80.88,
+        "30d": 66.95,
+        "90d": 69.26,
+        "1y": 72.46
       }
     },
     {
@@ -156,18 +156,18 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": true
+        "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 80.6,
-        "30d": 73.76,
-        "90d": 73.71,
-        "1y": 75.87
+        "24h": 64.71,
+        "30d": 73.34,
+        "90d": 73.48,
+        "1y": 75.8
       }
     },
     {
@@ -177,7 +177,7 @@
       "country": "Norway",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Altibox",
+      "organization": "Lyse Tele AS",
       "domain": "164.79-161-9.customer.lyse.net",
       "trusted": false,
       "anycast": false,
@@ -186,15 +186,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 83.58,
-        "30d": 84.68,
-        "90d": 86.2,
-        "1y": 82.92
+        "24h": 92.65,
+        "30d": 85.22,
+        "90d": 86.22,
+        "1y": 82.98
       }
     },
     {
@@ -214,13 +214,13 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 98.51,
-        "30d": 88.34,
-        "90d": 88.45,
+        "24h": 92.65,
+        "30d": 88.3,
+        "90d": 88.49,
         "1y": 89.09
       }
     },
@@ -248,7 +248,7 @@
         "24h": 100.0,
         "30d": 99.94,
         "90d": 98.88,
-        "1y": 99.57
+        "1y": 99.58
       }
     },
     {
@@ -267,8 +267,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": true,
-        "malware": true,
+        "ads": false,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -299,10 +299,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 94.03,
-        "30d": 91.88,
-        "90d": 91.69,
-        "1y": 83.71
+        "24h": 97.06,
+        "30d": 91.84,
+        "90d": 91.76,
+        "1y": 83.76
       }
     },
     {
@@ -322,14 +322,41 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
-        "24h": 95.52,
-        "30d": 78.56,
-        "90d": 87.09,
-        "1y": 92.13
+        "24h": 85.29,
+        "30d": 78.37,
+        "90d": 86.84,
+        "1y": 92.04
+      }
+    },
+    {
+      "ip": "193.19.64.88",
+      "version": 4,
+      "country_code": "no",
+      "country": "Norway",
+      "continent_code": "eu",
+      "continent": "Europe",
+      "organization": "Itera Norge",
+      "domain": null,
+      "trusted": false,
+      "anycast": false,
+      "dnssec": {
+        "aware": true,
+        "validating": false
+      },
+      "blocking": {
+        "ads": true,
+        "malware": false,
+        "adult": false
+      },
+      "uptime": {
+        "24h": 50.0,
+        "30d": 92.24,
+        "90d": 91.05,
+        "1y": 94.4
       }
     },
     {
@@ -349,7 +376,7 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -380,10 +407,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 73.13,
-        "30d": 75.19,
-        "90d": 75.51,
-        "1y": 69.47
+        "24h": 83.82,
+        "30d": 75.97,
+        "90d": 75.68,
+        "1y": 69.55
       }
     },
     {
@@ -408,9 +435,9 @@
       },
       "uptime": {
         "24h": 100.0,
-        "30d": 98.68,
-        "90d": 96.97,
-        "1y": 97.9
+        "30d": 98.69,
+        "90d": 97.05,
+        "1y": 97.91
       }
     },
     {
@@ -429,15 +456,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
-        "adult": false
+        "ads": true,
+        "malware": true,
+        "adult": true
       },
       "uptime": {
-        "24h": 73.13,
-        "30d": 70.55,
-        "90d": 70.82,
-        "1y": 69.81
+        "24h": 85.29,
+        "30d": 71.12,
+        "90d": 70.97,
+        "1y": 69.91
       }
     },
     {
@@ -461,10 +488,10 @@
         "adult": false
       },
       "uptime": {
-        "24h": 89.55,
-        "30d": 76.96,
-        "90d": 78.72,
-        "1y": 66.58
+        "24h": 85.29,
+        "30d": 77.45,
+        "90d": 78.65,
+        "1y": 66.77
       }
     },
     {
@@ -484,7 +511,7 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
@@ -511,14 +538,14 @@
       },
       "blocking": {
         "ads": true,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 98.82,
-        "1y": 99.23
+        "1y": 99.24
       }
     },
     {
@@ -565,14 +592,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
+        "malware": false,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
-        "90d": 98.61,
-        "1y": 99.07
+        "90d": 98.62,
+        "1y": 99.08
       }
     },
     {
@@ -591,15 +618,15 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
         "24h": 100.0,
         "30d": 100.0,
         "90d": 98.32,
-        "1y": 99.25
+        "1y": 99.26
       }
     },
     {
@@ -620,13 +647,13 @@
       "blocking": {
         "ads": true,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 50.75,
-        "30d": 58.26,
-        "90d": 59.5,
-        "1y": 61.55
+        "24h": 55.88,
+        "30d": 58.33,
+        "90d": 59.36,
+        "1y": 61.57
       }
     },
     {
@@ -636,7 +663,7 @@
       "country": "Norway",
       "continent_code": "eu",
       "continent": "Europe",
-      "organization": "Netcom GSM",
+      "organization": "Telia Norge AS",
       "domain": "m2m-host-104-57.osl255.netcom.no",
       "trusted": false,
       "anycast": false,
@@ -645,15 +672,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
-        "24h": 49.25,
-        "30d": 50.43,
-        "90d": 59.86,
-        "1y": 58.59
+        "24h": 44.12,
+        "30d": 50.11,
+        "90d": 59.54,
+        "1y": 58.53
       }
     },
     {
@@ -672,8 +699,8 @@
         "validating": true
       },
       "blocking": {
-        "ads": false,
-        "malware": false,
+        "ads": true,
+        "malware": true,
         "adult": false
       },
       "uptime": {
