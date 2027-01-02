@@ -4,7 +4,7 @@
     "country_name": "Zimbabwe",
     "continent_code": "af",
     "continent_name": "Africa",
-    "generated_at": "2027-01-01T18:02:32Z",
+    "generated_at": "2027-01-02T06:14:15Z",
     "total_servers": 4
   },
   "resolvers": [
@@ -25,14 +25,14 @@
       },
       "blocking": {
         "ads": false,
-        "malware": true,
-        "adult": true
+        "malware": false,
+        "adult": false
       },
       "uptime": {
-        "24h": 88.24,
-        "30d": 70.49,
-        "90d": 57.1,
-        "1y": 64.94
+        "24h": 88.41,
+        "30d": 70.56,
+        "90d": 57.63,
+        "1y": 65.0
       }
     },
     {
@@ -42,7 +42,7 @@
       "country": "Zimbabwe",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "Zimbabwe Online",
+      "organization": "ZOL-AFRCOM",
       "domain": "521243.customer.zol.co.zw",
       "trusted": false,
       "anycast": false,
@@ -51,15 +51,15 @@
         "validating": false
       },
       "blocking": {
-        "ads": false,
+        "ads": true,
         "malware": true,
         "adult": false
       },
       "uptime": {
-        "24h": 75.0,
-        "30d": 63.07,
-        "90d": 62.49,
-        "1y": 76.81
+        "24h": 63.77,
+        "30d": 62.87,
+        "90d": 62.18,
+        "1y": 76.75
       }
     },
     {
@@ -75,12 +75,12 @@
       "anycast": false,
       "dnssec": {
         "aware": true,
-        "validating": false
+        "validating": true
       },
       "blocking": {
         "ads": false,
         "malware": true,
-        "adult": true
+        "adult": false
       },
       "uptime": {
         "24h": 100.0,
@@ -90,30 +90,30 @@
       }
     },
     {
-      "ip": "196.43.199.60",
+      "ip": "41.174.104.223",
       "version": 4,
       "country_code": "zw",
       "country": "Zimbabwe",
       "continent_code": "af",
       "continent": "Africa",
-      "organization": "Zimbabwe Open University",
-      "domain": "z0udns.zou.ac.zw",
+      "organization": "Neotel CDMA",
+      "domain": null,
       "trusted": false,
       "anycast": false,
       "dnssec": {
-        "aware": true,
+        "aware": false,
         "validating": false
       },
       "blocking": {
-        "ads": true,
+        "ads": false,
         "malware": true,
         "adult": true
       },
       "uptime": {
-        "24h": 86.76,
-        "30d": 91.1,
-        "90d": 90.78,
-        "1y": 87.66
+        "24h": 56.52,
+        "30d": 64.29,
+        "90d": 64.89,
+        "1y": 64.38
       }
     }
   ]
